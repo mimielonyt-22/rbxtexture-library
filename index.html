@@ -500,6 +500,40 @@ update()</code></pre>
     </div>
 
     <div class="tutorial-section">
+  <h2>4. Apply a texture to a Part</h2>
+
+  <p>
+    You can use a built-in Roblox texture with a
+    Texture instance. This example uses grid16.png,
+    like the texture shown in the screenshot.
+  </p>
+
+  <p>
+    Put this in a normal Script inside ServerScriptService.
+  </p>
+
+  <div class="code-container">
+    <button class="copy-code">Copy</button>
+    <pre><code>local part = workspace:WaitForChild("Baseplate")
+
+local texture = Instance.new("Texture")
+texture.Texture = "rbxasset://textures/grid16.png"
+texture.Face = Enum.NormalId.Top
+
+texture.StudsPerTileU = 2
+texture.StudsPerTileV = 2
+
+texture.Parent = part</code></pre>
+  </div>
+
+  <p class="note">
+    Replace "Baseplate" with your part's name if needed.
+    StudsPerTileU and StudsPerTileV control how often
+    the texture repeats across the part's surface.
+  </p>
+</div>
+
+    <div class="tutorial-section">
       <h2>Important notes</h2>
 
       <ul>
