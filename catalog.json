@@ -1,0 +1,7118 @@
+[
+  {
+    "name": "advancedMove.png",
+    "path": "textures2/advancedMove.png"
+  },
+  {
+    "name": "advancedMoveResize.png",
+    "path": "textures2/advancedMoveResize.png"
+  },
+  {
+    "name": "advancedMove_joint.png",
+    "path": "textures2/advancedMove_joint.png"
+  },
+  {
+    "name": "advancedMove_keysOnly.png",
+    "path": "textures2/advancedMove_keysOnly.png"
+  },
+  {
+    "name": "advancedMove_noJoint.png",
+    "path": "textures2/advancedMove_noJoint.png"
+  },
+  {
+    "name": "advClosed-hand-anchored.png",
+    "path": "textures2/advClosed-hand-anchored.png"
+  },
+  {
+    "name": "advClosed-hand-no-weld.png",
+    "path": "textures2/advClosed-hand-no-weld.png"
+  },
+  {
+    "name": "advClosed-hand-weld.png",
+    "path": "textures2/advClosed-hand-weld.png"
+  },
+  {
+    "name": "advClosed-hand.png",
+    "path": "textures2/advClosed-hand.png"
+  },
+  {
+    "name": "advCursor-default.png",
+    "path": "textures2/advCursor-default.png"
+  },
+  {
+    "name": "advCursor-openedHand.png",
+    "path": "textures2/advCursor-openedHand.png"
+  },
+  {
+    "name": "advCursor-white.png",
+    "path": "textures2/advCursor-white.png"
+  },
+  {
+    "name": "AnchorCursor.png",
+    "path": "textures2/AnchorCursor.png"
+  },
+  {
+    "name": "ArrowCursor.png",
+    "path": "textures2/ArrowCursor.png"
+  },
+  {
+    "name": "ArrowCursorDecalDrag.png",
+    "path": "textures2/ArrowCursorDecalDrag.png"
+  },
+  {
+    "name": "ArrowFarCursor.png",
+    "path": "textures2/ArrowFarCursor.png"
+  },
+  {
+    "name": "blackBkg_round.png",
+    "path": "textures2/blackBkg_round.png"
+  },
+  {
+    "name": "blackBkg_square.png",
+    "path": "textures2/blackBkg_square.png"
+  },
+  {
+    "name": "Blank.png",
+    "path": "textures2/Blank.png"
+  },
+  {
+    "name": "blockUpperLeft.png",
+    "path": "textures2/blockUpperLeft.png"
+  },
+  {
+    "name": "chatBubble_bot_notifyGray_dotDotDot.png",
+    "path": "textures2/chatBubble_bot_notifyGray_dotDotDot.png"
+  },
+  {
+    "name": "ClassImages.PNG",
+    "path": "textures2/ClassImages.PNG"
+  },
+  {
+    "name": "collapsibleArrowDown.png",
+    "path": "textures2/collapsibleArrowDown.png"
+  },
+  {
+    "name": "collapsibleArrowRight.png",
+    "path": "textures2/collapsibleArrowRight.png"
+  },
+  {
+    "name": "ConstraintCursor.png",
+    "path": "textures2/ConstraintCursor.png"
+  },
+  {
+    "name": "DarkThemeLoadingCircle.png",
+    "path": "textures2/DarkThemeLoadingCircle.png"
+  },
+  {
+    "name": "explosion.png",
+    "path": "textures2/explosion.png"
+  },
+  {
+    "name": "face.png",
+    "path": "textures2/face.png"
+  },
+  {
+    "name": "FillCursor.png",
+    "path": "textures2/FillCursor.png"
+  },
+  {
+    "name": "FlatCursor.png",
+    "path": "textures2/FlatCursor.png"
+  },
+  {
+    "name": "glow.png",
+    "path": "textures2/glow.png"
+  },
+  {
+    "name": "GlueCursor.png",
+    "path": "textures2/GlueCursor.png"
+  },
+  {
+    "name": "gradient.png",
+    "path": "textures2/gradient.png"
+  },
+  {
+    "name": "grid16.png",
+    "path": "textures2/grid16.png"
+  },
+  {
+    "name": "grid2.png",
+    "path": "textures2/grid2.png"
+  },
+  {
+    "name": "grid4.png",
+    "path": "textures2/grid4.png"
+  },
+  {
+    "name": "HingeCursor.png",
+    "path": "textures2/HingeCursor.png"
+  },
+  {
+    "name": "IBeamCursor.png",
+    "path": "textures2/IBeamCursor.png"
+  },
+  {
+    "name": "icon_ROBUX.png",
+    "path": "textures2/icon_ROBUX.png"
+  },
+  {
+    "name": "icon_ROBUX@2x.png",
+    "path": "textures2/icon_ROBUX@2x.png"
+  },
+  {
+    "name": "Icon_Stream_Off.png",
+    "path": "textures2/Icon_Stream_Off.png"
+  },
+  {
+    "name": "Icon_Stream_Off@2x.png",
+    "path": "textures2/Icon_Stream_Off@2x.png"
+  },
+  {
+    "name": "Icon_Stream_Off@3x.png",
+    "path": "textures2/Icon_Stream_Off@3x.png"
+  },
+  {
+    "name": "LightThemeLoadingCircle.png",
+    "path": "textures2/LightThemeLoadingCircle.png"
+  },
+  {
+    "name": "localizationExport.png",
+    "path": "textures2/localizationExport.png"
+  },
+  {
+    "name": "localizationImport.png",
+    "path": "textures2/localizationImport.png"
+  },
+  {
+    "name": "localizationTargetEnglish.png",
+    "path": "textures2/localizationTargetEnglish.png"
+  },
+  {
+    "name": "localizationTargetSpanish.png",
+    "path": "textures2/localizationTargetSpanish.png"
+  },
+  {
+    "name": "localizationTestingIcon.png",
+    "path": "textures2/localizationTestingIcon.png"
+  },
+  {
+    "name": "localizationUIScrapingOff.png",
+    "path": "textures2/localizationUIScrapingOff.png"
+  },
+  {
+    "name": "localizationUIScrapingOn.png",
+    "path": "textures2/localizationUIScrapingOn.png"
+  },
+  {
+    "name": "LockCursor.png",
+    "path": "textures2/LockCursor.png"
+  },
+  {
+    "name": "MaterialCursor.png",
+    "path": "textures2/MaterialCursor.png"
+  },
+  {
+    "name": "menuDownArrow.png",
+    "path": "textures2/menuDownArrow.png"
+  },
+  {
+    "name": "meshPartFallback.png",
+    "path": "textures2/meshPartFallback.png"
+  },
+  {
+    "name": "MotorCursor.png",
+    "path": "textures2/MotorCursor.png"
+  },
+  {
+    "name": "MouseLockedCursor.png",
+    "path": "textures2/MouseLockedCursor.png"
+  },
+  {
+    "name": "noise.dds",
+    "path": "textures2/noise.dds"
+  },
+  {
+    "name": "rotationArrow.png",
+    "path": "textures2/rotationArrow.png"
+  },
+  {
+    "name": "shadowblurmask.png",
+    "path": "textures2/shadowblurmask.png"
+  },
+  {
+    "name": "smallTriangle.png",
+    "path": "textures2/smallTriangle.png"
+  },
+  {
+    "name": "smallWhiteCircle.png",
+    "path": "textures2/smallWhiteCircle.png"
+  },
+  {
+    "name": "sparkle.png",
+    "path": "textures2/sparkle.png"
+  },
+  {
+    "name": "triangle.png",
+    "path": "textures2/triangle.png"
+  },
+  {
+    "name": "SurfacesDefault.png",
+    "path": "textures2/SurfacesDefault.png"
+  },
+  {
+    "name": "transformFiveDegrees.png",
+    "path": "textures2/transformFiveDegrees.png"
+  },
+  {
+    "name": "transformNinetyDegrees.png",
+    "path": "textures2/transformNinetyDegrees.png"
+  },
+  {
+    "name": "transformOneDegree.png",
+    "path": "textures2/transformOneDegree.png"
+  },
+  {
+    "name": "transformTwentyTwoDegrees.png",
+    "path": "textures2/transformTwentyTwoDegrees.png"
+  },
+  {
+    "name": "translateIcon.png",
+    "path": "textures2/translateIcon.png"
+  },
+  {
+    "name": "translateIconDark.png",
+    "path": "textures2/translateIconDark.png"
+  },
+  {
+    "name": "UnanchorCursor.png",
+    "path": "textures2/UnanchorCursor.png"
+  },
+  {
+    "name": "UnlockCursor.png",
+    "path": "textures2/UnlockCursor.png"
+  },
+  {
+    "name": "WeldCursor.png",
+    "path": "textures2/WeldCursor.png"
+  },
+  {
+    "name": "whiteCircle.png",
+    "path": "textures2/whiteCircle.png"
+  },
+  {
+    "name": "explorer.png",
+    "path": "textures2/AssetManager/explorer.png"
+  },
+  {
+    "name": "AvatarEditor.png",
+    "path": "textures2/AvatarEditorImages/AvatarEditor.png"
+  },
+  {
+    "name": "AvatarEditor_LightTheme.png",
+    "path": "textures2/AvatarEditorImages/AvatarEditor_LightTheme.png"
+  },
+  {
+    "name": "Catalog.png",
+    "path": "textures2/AvatarEditorImages/Catalog.png"
+  },
+  {
+    "name": "Catalog_LightTheme.png",
+    "path": "textures2/AvatarEditorImages/Catalog_LightTheme.png"
+  },
+  {
+    "name": "CircleCutoutLarge.png",
+    "path": "textures2/AvatarEditorImages/CircleCutoutLarge.png"
+  },
+  {
+    "name": "circle_blue.png",
+    "path": "textures2/AvatarEditorImages/circle_blue.png"
+  },
+  {
+    "name": "circle_blue@2x.png",
+    "path": "textures2/AvatarEditorImages/circle_blue@2x.png"
+  },
+  {
+    "name": "circle_blue@3x.png",
+    "path": "textures2/AvatarEditorImages/circle_blue@3x.png"
+  },
+  {
+    "name": "circle_gray4.png",
+    "path": "textures2/AvatarEditorImages/circle_gray4.png"
+  },
+  {
+    "name": "circle_gray4@2x.png",
+    "path": "textures2/AvatarEditorImages/circle_gray4@2x.png"
+  },
+  {
+    "name": "circle_gray4@3x.png",
+    "path": "textures2/AvatarEditorImages/circle_gray4@3x.png"
+  },
+  {
+    "name": "DarkPixel.png",
+    "path": "textures2/AvatarEditorImages/DarkPixel.png"
+  },
+  {
+    "name": "gr-selection-border.png",
+    "path": "textures2/AvatarEditorImages/gr-selection-border.png"
+  },
+  {
+    "name": "gr-selection-border@2x.png",
+    "path": "textures2/AvatarEditorImages/gr-selection-border@2x.png"
+  },
+  {
+    "name": "gr-selection-border@3x.png",
+    "path": "textures2/AvatarEditorImages/gr-selection-border@3x.png"
+  },
+  {
+    "name": "LightPixel.png",
+    "path": "textures2/AvatarEditorImages/LightPixel.png"
+  },
+  {
+    "name": "Sheet.png",
+    "path": "textures2/AvatarEditorImages/Sheet.png"
+  },
+  {
+    "name": "body-type-slider-background.png",
+    "path": "textures2/AvatarEditorImages/Sliders/body-type-slider-background.png"
+  },
+  {
+    "name": "body-type-slider-background@2x.png",
+    "path": "textures2/AvatarEditorImages/Sliders/body-type-slider-background@2x.png"
+  },
+  {
+    "name": "body-type-slider-background@3x.png",
+    "path": "textures2/AvatarEditorImages/Sliders/body-type-slider-background@3x.png"
+  },
+  {
+    "name": "gr-slide-bar-empty.png",
+    "path": "textures2/AvatarEditorImages/Sliders/gr-slide-bar-empty.png"
+  },
+  {
+    "name": "gr-slide-bar-empty@2x.png",
+    "path": "textures2/AvatarEditorImages/Sliders/gr-slide-bar-empty@2x.png"
+  },
+  {
+    "name": "gr-slide-bar-empty@3x.png",
+    "path": "textures2/AvatarEditorImages/Sliders/gr-slide-bar-empty@3x.png"
+  },
+  {
+    "name": "gr-slide-bar-fill.png",
+    "path": "textures2/AvatarEditorImages/Sliders/gr-slide-bar-fill.png"
+  },
+  {
+    "name": "gr-slide-bar-fill@2x.png",
+    "path": "textures2/AvatarEditorImages/Sliders/gr-slide-bar-fill@2x.png"
+  },
+  {
+    "name": "gr-slide-bar-fill@3x.png",
+    "path": "textures2/AvatarEditorImages/Sliders/gr-slide-bar-fill@3x.png"
+  },
+  {
+    "name": "gr-slider.png",
+    "path": "textures2/AvatarEditorImages/Sliders/gr-slider.png"
+  },
+  {
+    "name": "gr-slider@2x.png",
+    "path": "textures2/AvatarEditorImages/Sliders/gr-slider@2x.png"
+  },
+  {
+    "name": "gr-slider@3x.png",
+    "path": "textures2/AvatarEditorImages/Sliders/gr-slider@3x.png"
+  },
+  {
+    "name": "bar-empty-mid.png",
+    "path": "textures2/AvatarEditorImages/Stretch/bar-empty-mid.png"
+  },
+  {
+    "name": "bar-empty-mid@2x.png",
+    "path": "textures2/AvatarEditorImages/Stretch/bar-empty-mid@2x.png"
+  },
+  {
+    "name": "bar-empty-mid@3x.png",
+    "path": "textures2/AvatarEditorImages/Stretch/bar-empty-mid@3x.png"
+  },
+  {
+    "name": "bar-full-mid.png",
+    "path": "textures2/AvatarEditorImages/Stretch/bar-full-mid.png"
+  },
+  {
+    "name": "bar-full-mid@2x.png",
+    "path": "textures2/AvatarEditorImages/Stretch/bar-full-mid@2x.png"
+  },
+  {
+    "name": "bar-full-mid@3x.png",
+    "path": "textures2/AvatarEditorImages/Stretch/bar-full-mid@3x.png"
+  },
+  {
+    "name": "gr-tail.png",
+    "path": "textures2/AvatarEditorImages/Stretch/gr-tail.png"
+  },
+  {
+    "name": "gr-tail@2x.png",
+    "path": "textures2/AvatarEditorImages/Stretch/gr-tail@2x.png"
+  },
+  {
+    "name": "button_avatarType.png",
+    "path": "textures2/AvatarImporter/button_avatarType.png"
+  },
+  {
+    "name": "button_avatarType_border.png",
+    "path": "textures2/AvatarImporter/button_avatarType_border.png"
+  },
+  {
+    "name": "button_close.png",
+    "path": "textures2/AvatarImporter/button_close.png"
+  },
+  {
+    "name": "fbximportlogo.png",
+    "path": "textures2/AvatarImporter/fbximportlogo.png"
+  },
+  {
+    "name": "icon_AvatarImporter.png",
+    "path": "textures2/AvatarImporter/icon_AvatarImporter.png"
+  },
+  {
+    "name": "icon_error.png",
+    "path": "textures2/AvatarImporter/icon_error.png"
+  },
+  {
+    "name": "img_dark_custom.png",
+    "path": "textures2/AvatarImporter/img_dark_custom.png"
+  },
+  {
+    "name": "img_dark_R15.png",
+    "path": "textures2/AvatarImporter/img_dark_R15.png"
+  },
+  {
+    "name": "img_dark_Rthro.png",
+    "path": "textures2/AvatarImporter/img_dark_Rthro.png"
+  },
+  {
+    "name": "img_dark_RthroNarrow.png",
+    "path": "textures2/AvatarImporter/img_dark_RthroNarrow.png"
+  },
+  {
+    "name": "img_light_custom.png",
+    "path": "textures2/AvatarImporter/img_light_custom.png"
+  },
+  {
+    "name": "img_light_R15.png",
+    "path": "textures2/AvatarImporter/img_light_R15.png"
+  },
+  {
+    "name": "img_light_Rthro.png",
+    "path": "textures2/AvatarImporter/img_light_Rthro.png"
+  },
+  {
+    "name": "img_light_RthroNarrow.png",
+    "path": "textures2/AvatarImporter/img_light_RthroNarrow.png"
+  },
+  {
+    "name": "img_window_BG.png",
+    "path": "textures2/AvatarImporter/img_window_BG.png"
+  },
+  {
+    "name": "img_window_header.png",
+    "path": "textures2/AvatarImporter/img_window_header.png"
+  },
+  {
+    "name": "Preview Undock.png",
+    "path": "textures2/AvatarToolsShared/Preview Undock.png"
+  },
+  {
+    "name": "RoundedBackgroundLeft.png",
+    "path": "textures2/AvatarToolsShared/RoundedBackgroundLeft.png"
+  },
+  {
+    "name": "RoundedBackgroundRight.png",
+    "path": "textures2/AvatarToolsShared/RoundedBackgroundRight.png"
+  },
+  {
+    "name": "RoundedBorderLeft.png",
+    "path": "textures2/AvatarToolsShared/RoundedBorderLeft.png"
+  },
+  {
+    "name": "RoundedBorderRight.png",
+    "path": "textures2/AvatarToolsShared/RoundedBorderRight.png"
+  },
+  {
+    "name": "CrossMouseIcon.png",
+    "path": "textures2/Cursors/CrossMouseIcon.png"
+  },
+  {
+    "name": "FocusLocation.png",
+    "path": "textures2/Cursors/FocusLocation.png"
+  },
+  {
+    "name": "mouseIconCameraOrbit.png",
+    "path": "textures2/Cursors/mouseIconCameraOrbit.png"
+  },
+  {
+    "name": "mouseIconCameraTrack.png",
+    "path": "textures2/Cursors/mouseIconCameraTrack.png"
+  },
+  {
+    "name": "mouseIconCameraZoom.png",
+    "path": "textures2/Cursors/mouseIconCameraZoom.png"
+  },
+  {
+    "name": "ActivatedCursor.png",
+    "path": "textures2/Cursors/DragDetector/ActivatedCursor.png"
+  },
+  {
+    "name": "HoverCursor.png",
+    "path": "textures2/Cursors/DragDetector/HoverCursor.png"
+  },
+  {
+    "name": "IBeamCursor.png",
+    "path": "textures2/Cursors/Gamepad/IBeamCursor.png"
+  },
+  {
+    "name": "Pointer.png",
+    "path": "textures2/Cursors/Gamepad/Pointer.png"
+  },
+  {
+    "name": "Pointer@2x.png",
+    "path": "textures2/Cursors/Gamepad/Pointer@2x.png"
+  },
+  {
+    "name": "PointerOver.png",
+    "path": "textures2/Cursors/Gamepad/PointerOver.png"
+  },
+  {
+    "name": "PointerOver@2x.png",
+    "path": "textures2/Cursors/Gamepad/PointerOver@2x.png"
+  },
+  {
+    "name": "ArrowCursor.png",
+    "path": "textures2/Cursors/KeyboardMouse/ArrowCursor.png"
+  },
+  {
+    "name": "ArrowFarCursor.png",
+    "path": "textures2/Cursors/KeyboardMouse/ArrowFarCursor.png"
+  },
+  {
+    "name": "IBeamCursor.png",
+    "path": "textures2/Cursors/KeyboardMouse/IBeamCursor.png"
+  },
+  {
+    "name": "Arrow.png",
+    "path": "textures2/DevConsole/Arrow.png"
+  },
+  {
+    "name": "ArrowDown.png",
+    "path": "textures2/DevConsole/ArrowDown.png"
+  },
+  {
+    "name": "Clear.png",
+    "path": "textures2/DevConsole/Clear.png"
+  },
+  {
+    "name": "Close.png",
+    "path": "textures2/DevConsole/Close.png"
+  },
+  {
+    "name": "Error.png",
+    "path": "textures2/DevConsole/Error.png"
+  },
+  {
+    "name": "Filter-filled.png",
+    "path": "textures2/DevConsole/Filter-filled.png"
+  },
+  {
+    "name": "Filter-stroke.png",
+    "path": "textures2/DevConsole/Filter-stroke.png"
+  },
+  {
+    "name": "Info.png",
+    "path": "textures2/DevConsole/Info.png"
+  },
+  {
+    "name": "Maximize.png",
+    "path": "textures2/DevConsole/Maximize.png"
+  },
+  {
+    "name": "Minimize.png",
+    "path": "textures2/DevConsole/Minimize.png"
+  },
+  {
+    "name": "Search.png",
+    "path": "textures2/DevConsole/Search.png"
+  },
+  {
+    "name": "Sort.png",
+    "path": "textures2/DevConsole/Sort.png"
+  },
+  {
+    "name": "Warning.png",
+    "path": "textures2/DevConsole/Warning.png"
+  },
+  {
+    "name": "emulator.png",
+    "path": "textures2/DeviceEmulator/emulator.png"
+  },
+  {
+    "name": "sim_back.png",
+    "path": "textures2/DeviceEmulator/sim_back.png"
+  },
+  {
+    "name": "sim_back@32.png",
+    "path": "textures2/DeviceEmulator/sim_back@32.png"
+  },
+  {
+    "name": "sim_console.png",
+    "path": "textures2/DeviceEmulator/sim_console.png"
+  },
+  {
+    "name": "sim_console@32.png",
+    "path": "textures2/DeviceEmulator/sim_console@32.png"
+  },
+  {
+    "name": "sim_headset.png",
+    "path": "textures2/DeviceEmulator/sim_headset.png"
+  },
+  {
+    "name": "sim_headset@32.png",
+    "path": "textures2/DeviceEmulator/sim_headset@32.png"
+  },
+  {
+    "name": "sim_laptop.png",
+    "path": "textures2/DeviceEmulator/sim_laptop.png"
+  },
+  {
+    "name": "sim_laptop@32.png",
+    "path": "textures2/DeviceEmulator/sim_laptop@32.png"
+  },
+  {
+    "name": "sim_network_cellular_high@32.png",
+    "path": "textures2/DeviceEmulator/sim_network_cellular_high@32.png"
+  },
+  {
+    "name": "sim_network_cellular_low@32.png",
+    "path": "textures2/DeviceEmulator/sim_network_cellular_low@32.png"
+  },
+  {
+    "name": "sim_network_cellular_medium@32.png",
+    "path": "textures2/DeviceEmulator/sim_network_cellular_medium@32.png"
+  },
+  {
+    "name": "sim_orientation.png",
+    "path": "textures2/DeviceEmulator/sim_orientation.png"
+  },
+  {
+    "name": "sim_orientation@32.png",
+    "path": "textures2/DeviceEmulator/sim_orientation@32.png"
+  },
+  {
+    "name": "sim_phone.png",
+    "path": "textures2/DeviceEmulator/sim_phone.png"
+  },
+  {
+    "name": "sim_phone@12.png",
+    "path": "textures2/DeviceEmulator/sim_phone@12.png"
+  },
+  {
+    "name": "sim_phone@32.png",
+    "path": "textures2/DeviceEmulator/sim_phone@32.png"
+  },
+  {
+    "name": "sim_rotate.png",
+    "path": "textures2/DeviceEmulator/sim_rotate.png"
+  },
+  {
+    "name": "sim_rotate@32.png",
+    "path": "textures2/DeviceEmulator/sim_rotate@32.png"
+  },
+  {
+    "name": "sim_server.png",
+    "path": "textures2/DeviceEmulator/sim_server.png"
+  },
+  {
+    "name": "sim_server@32.png",
+    "path": "textures2/DeviceEmulator/sim_server@32.png"
+  },
+  {
+    "name": "sim_virtual_controller.png",
+    "path": "textures2/DeviceEmulator/sim_virtual_controller.png"
+  },
+  {
+    "name": "sim_virtual_controller@32.png",
+    "path": "textures2/DeviceEmulator/sim_virtual_controller@32.png"
+  },
+  {
+    "name": "deletedSource.png",
+    "path": "textures2/DraftsWidget/deletedSource.png"
+  },
+  {
+    "name": "newSource.png",
+    "path": "textures2/DraftsWidget/newSource.png"
+  },
+  {
+    "name": "checkbox_checked.png",
+    "path": "textures2/FaceControlsEditor/checkbox_checked.png"
+  },
+  {
+    "name": "checkbox_unchecked.png",
+    "path": "textures2/FaceControlsEditor/checkbox_unchecked.png"
+  },
+  {
+    "name": "face_frontView.png",
+    "path": "textures2/FaceControlsEditor/face_frontView.png"
+  },
+  {
+    "name": "face_sideView.png",
+    "path": "textures2/FaceControlsEditor/face_sideView.png"
+  },
+  {
+    "name": "cancelButton.png",
+    "path": "textures2/loading/cancelButton.png"
+  },
+  {
+    "name": "darkLoadingTexture.png",
+    "path": "textures2/loading/darkLoadingTexture.png"
+  },
+  {
+    "name": "loadingCircle.png",
+    "path": "textures2/loading/loadingCircle.png"
+  },
+  {
+    "name": "loadingTexture.png",
+    "path": "textures2/loading/loadingTexture.png"
+  },
+  {
+    "name": "loadingvignette.png",
+    "path": "textures2/loading/loadingvignette.png"
+  },
+  {
+    "name": "robloxlogo.png",
+    "path": "textures2/loading/robloxlogo.png"
+  },
+  {
+    "name": "robloxTilt.png",
+    "path": "textures2/loading/robloxTilt.png"
+  },
+  {
+    "name": "robloxTiltRed.png",
+    "path": "textures2/loading/robloxTiltRed.png"
+  },
+  {
+    "name": "Grid.png",
+    "path": "textures2/MaterialFramework/Grid.png"
+  },
+  {
+    "name": "List.png",
+    "path": "textures2/MaterialFramework/List.png"
+  },
+  {
+    "name": "PlasticWithBorder.png",
+    "path": "textures2/MaterialFramework/PlasticWithBorder.png"
+  },
+  {
+    "name": "Material.png",
+    "path": "textures2/MaterialFramework/Dark/Material.png"
+  },
+  {
+    "name": "Material.png",
+    "path": "textures2/MaterialFramework/Light/Material.png"
+  },
+  {
+    "name": "divider.png",
+    "path": "textures2/MenuBar/divider.png"
+  },
+  {
+    "name": "icon_chat.png",
+    "path": "textures2/MenuBar/icon_chat.png"
+  },
+  {
+    "name": "icon_emote.png",
+    "path": "textures2/MenuBar/icon_emote.png"
+  },
+  {
+    "name": "icon_home.png",
+    "path": "textures2/MenuBar/icon_home.png"
+  },
+  {
+    "name": "icon_leaderboard.png",
+    "path": "textures2/MenuBar/icon_leaderboard.png"
+  },
+  {
+    "name": "icon_leave.png",
+    "path": "textures2/MenuBar/icon_leave.png"
+  },
+  {
+    "name": "icon_maximize.png",
+    "path": "textures2/MenuBar/icon_maximize.png"
+  },
+  {
+    "name": "icon_menu.png",
+    "path": "textures2/MenuBar/icon_menu.png"
+  },
+  {
+    "name": "icon_minimize.png",
+    "path": "textures2/MenuBar/icon_minimize.png"
+  },
+  {
+    "name": "icon__backpack.png",
+    "path": "textures2/MenuBar/icon__backpack.png"
+  },
+  {
+    "name": "common_alpha.dds",
+    "path": "textures2/particles/common_alpha.dds"
+  },
+  {
+    "name": "explosion01_core_alpha.png",
+    "path": "textures2/particles/explosion01_core_alpha.png"
+  },
+  {
+    "name": "explosion01_core_main.dds",
+    "path": "textures2/particles/explosion01_core_main.dds"
+  },
+  {
+    "name": "explosion01_implosion_color.png",
+    "path": "textures2/particles/explosion01_implosion_color.png"
+  },
+  {
+    "name": "explosion01_implosion_main.dds",
+    "path": "textures2/particles/explosion01_implosion_main.dds"
+  },
+  {
+    "name": "explosion01_shockwave_main.dds",
+    "path": "textures2/particles/explosion01_shockwave_main.dds"
+  },
+  {
+    "name": "explosion01_smoke_alpha.dds",
+    "path": "textures2/particles/explosion01_smoke_alpha.dds"
+  },
+  {
+    "name": "explosion01_smoke_color_new.dds",
+    "path": "textures2/particles/explosion01_smoke_color_new.dds"
+  },
+  {
+    "name": "explosion01_smoke_main.dds",
+    "path": "textures2/particles/explosion01_smoke_main.dds"
+  },
+  {
+    "name": "explosion_alpha.dds",
+    "path": "textures2/particles/explosion_alpha.dds"
+  },
+  {
+    "name": "explosion_color.dds",
+    "path": "textures2/particles/explosion_color.dds"
+  },
+  {
+    "name": "fire_alpha.dds",
+    "path": "textures2/particles/fire_alpha.dds"
+  },
+  {
+    "name": "fire_color.dds",
+    "path": "textures2/particles/fire_color.dds"
+  },
+  {
+    "name": "fire_main.dds",
+    "path": "textures2/particles/fire_main.dds"
+  },
+  {
+    "name": "fire_sparks_color.dds",
+    "path": "textures2/particles/fire_sparks_color.dds"
+  },
+  {
+    "name": "fire_sparks_main.dds",
+    "path": "textures2/particles/fire_sparks_main.dds"
+  },
+  {
+    "name": "forcefield_alpha.dds",
+    "path": "textures2/particles/forcefield_alpha.dds"
+  },
+  {
+    "name": "forcefield_glow_alpha.dds",
+    "path": "textures2/particles/forcefield_glow_alpha.dds"
+  },
+  {
+    "name": "forcefield_glow_color.dds",
+    "path": "textures2/particles/forcefield_glow_color.dds"
+  },
+  {
+    "name": "forcefield_glow_main.dds",
+    "path": "textures2/particles/forcefield_glow_main.dds"
+  },
+  {
+    "name": "forcefield_vortex_color.dds",
+    "path": "textures2/particles/forcefield_vortex_color.dds"
+  },
+  {
+    "name": "forcefield_vortex_main.dds",
+    "path": "textures2/particles/forcefield_vortex_main.dds"
+  },
+  {
+    "name": "legacy_fire_alpha_color.dds",
+    "path": "textures2/particles/legacy_fire_alpha_color.dds"
+  },
+  {
+    "name": "smoke_color.dds",
+    "path": "textures2/particles/smoke_color.dds"
+  },
+  {
+    "name": "smoke_main.dds",
+    "path": "textures2/particles/smoke_main.dds"
+  },
+  {
+    "name": "sparkles_color.dds",
+    "path": "textures2/particles/sparkles_color.dds"
+  },
+  {
+    "name": "sparkles_main.dds",
+    "path": "textures2/particles/sparkles_main.dds"
+  },
+  {
+    "name": "SquareParticle.png",
+    "path": "textures2/particles/SquareParticle.png"
+  },
+  {
+    "name": "Control_Point.png",
+    "path": "textures2/PathEditor/Control_Point.png"
+  },
+  {
+    "name": "Control_Point_Hover.png",
+    "path": "textures2/PathEditor/Control_Point_Hover.png"
+  },
+  {
+    "name": "Control_Point_Selected.png",
+    "path": "textures2/PathEditor/Control_Point_Selected.png"
+  },
+  {
+    "name": "Tangent_Handle.png",
+    "path": "textures2/PathEditor/Tangent_Handle.png"
+  },
+  {
+    "name": "Tangent_Handle_Hover.png",
+    "path": "textures2/PathEditor/Tangent_Handle_Hover.png"
+  },
+  {
+    "name": "Tangent_Handle_Selected.png",
+    "path": "textures2/PathEditor/Tangent_Handle_Selected.png"
+  },
+  {
+    "name": "HoveredPivot.png",
+    "path": "textures2/PivotEditor/HoveredPivot.png"
+  },
+  {
+    "name": "PivotEditor.png",
+    "path": "textures2/PivotEditor/PivotEditor.png"
+  },
+  {
+    "name": "SelectedPivot.png",
+    "path": "textures2/PivotEditor/SelectedPivot.png"
+  },
+  {
+    "name": "SelfView_icon_camera_disabled.png",
+    "path": "textures2/SelfView/SelfView_icon_camera_disabled.png"
+  },
+  {
+    "name": "SelfView_icon_camera_enabled.png",
+    "path": "textures2/SelfView/SelfView_icon_camera_enabled.png"
+  },
+  {
+    "name": "SelfView_icon_close.png",
+    "path": "textures2/SelfView/SelfView_icon_close.png"
+  },
+  {
+    "name": "SelfView_icon_faceToggle_on.png",
+    "path": "textures2/SelfView/SelfView_icon_faceToggle_on.png"
+  },
+  {
+    "name": "SelfView_icon_indicator_off.png",
+    "path": "textures2/SelfView/SelfView_icon_indicator_off.png"
+  },
+  {
+    "name": "SelfView_icon_indicator_on.png",
+    "path": "textures2/SelfView/SelfView_icon_indicator_on.png"
+  },
+  {
+    "name": "SelfView_icon_mic_disabled.png",
+    "path": "textures2/SelfView/SelfView_icon_mic_disabled.png"
+  },
+  {
+    "name": "SelfView_icon_mic_enabled.png",
+    "path": "textures2/SelfView/SelfView_icon_mic_enabled.png"
+  },
+  {
+    "name": "whiteRect.png",
+    "path": "textures2/SelfView/whiteRect.png"
+  },
+  {
+    "name": "iconFocus.png",
+    "path": "textures2/StudioCameraUI/iconFocus.png"
+  },
+  {
+    "name": "iconFPS.png",
+    "path": "textures2/StudioCameraUI/iconFPS.png"
+  },
+  {
+    "name": "placeholder.png",
+    "path": "textures2/StudioConvertToPackagePlugin/placeholder.png"
+  },
+  {
+    "name": "player_emulator_32.png",
+    "path": "textures2/StudioPlayerEmulator/player_emulator_32.png"
+  },
+  {
+    "name": "alert_error.png",
+    "path": "textures2/StudioSharedUI/alert_error.png"
+  },
+  {
+    "name": "alert_error@2x.png",
+    "path": "textures2/StudioSharedUI/alert_error@2x.png"
+  },
+  {
+    "name": "alert_error_withbg.png",
+    "path": "textures2/StudioSharedUI/alert_error_withbg.png"
+  },
+  {
+    "name": "alert_info@2x.png",
+    "path": "textures2/StudioSharedUI/alert_info@2x.png"
+  },
+  {
+    "name": "alert_warning@2x.png",
+    "path": "textures2/StudioSharedUI/alert_warning@2x.png"
+  },
+  {
+    "name": "arrowSpritesheet.png",
+    "path": "textures2/StudioSharedUI/arrowSpritesheet.png"
+  },
+  {
+    "name": "audio.png",
+    "path": "textures2/StudioSharedUI/audio.png"
+  },
+  {
+    "name": "avatarMask.png",
+    "path": "textures2/StudioSharedUI/avatarMask.png"
+  },
+  {
+    "name": "clear-hover.png",
+    "path": "textures2/StudioSharedUI/clear-hover.png"
+  },
+  {
+    "name": "clear.png",
+    "path": "textures2/StudioSharedUI/clear.png"
+  },
+  {
+    "name": "close.png",
+    "path": "textures2/StudioSharedUI/close.png"
+  },
+  {
+    "name": "default_group.png",
+    "path": "textures2/StudioSharedUI/default_group.png"
+  },
+  {
+    "name": "default_user.png",
+    "path": "textures2/StudioSharedUI/default_user.png"
+  },
+  {
+    "name": "DEPRECATED_pending_withbg.png",
+    "path": "textures2/StudioSharedUI/DEPRECATED_pending_withbg.png"
+  },
+  {
+    "name": "dot.png",
+    "path": "textures2/StudioSharedUI/dot.png"
+  },
+  {
+    "name": "dropShadow.png",
+    "path": "textures2/StudioSharedUI/dropShadow.png"
+  },
+  {
+    "name": "filter.png",
+    "path": "textures2/StudioSharedUI/filter.png"
+  },
+  {
+    "name": "folder.png",
+    "path": "textures2/StudioSharedUI/folder.png"
+  },
+  {
+    "name": "grid.png",
+    "path": "textures2/StudioSharedUI/grid.png"
+  },
+  {
+    "name": "grid@2x.png",
+    "path": "textures2/StudioSharedUI/grid@2x.png"
+  },
+  {
+    "name": "Help.png",
+    "path": "textures2/StudioSharedUI/Help.png"
+  },
+  {
+    "name": "images.png",
+    "path": "textures2/StudioSharedUI/images.png"
+  },
+  {
+    "name": "import.png",
+    "path": "textures2/StudioSharedUI/import.png"
+  },
+  {
+    "name": "import@2x.png",
+    "path": "textures2/StudioSharedUI/import@2x.png"
+  },
+  {
+    "name": "KebabMenu.png",
+    "path": "textures2/StudioSharedUI/KebabMenu.png"
+  },
+  {
+    "name": "list.png",
+    "path": "textures2/StudioSharedUI/list.png"
+  },
+  {
+    "name": "list@2x.png",
+    "path": "textures2/StudioSharedUI/list@2x.png"
+  },
+  {
+    "name": "MeatballMenu.png",
+    "path": "textures2/StudioSharedUI/MeatballMenu.png"
+  },
+  {
+    "name": "menu.png",
+    "path": "textures2/StudioSharedUI/menu.png"
+  },
+  {
+    "name": "meshes.png",
+    "path": "textures2/StudioSharedUI/meshes.png"
+  },
+  {
+    "name": "models.png",
+    "path": "textures2/StudioSharedUI/models.png"
+  },
+  {
+    "name": "packages.png",
+    "path": "textures2/StudioSharedUI/packages.png"
+  },
+  {
+    "name": "pending-dark.png",
+    "path": "textures2/StudioSharedUI/pending-dark.png"
+  },
+  {
+    "name": "pending-light.png",
+    "path": "textures2/StudioSharedUI/pending-light.png"
+  },
+  {
+    "name": "pending.png",
+    "path": "textures2/StudioSharedUI/pending.png"
+  },
+  {
+    "name": "pending_withbg.png",
+    "path": "textures2/StudioSharedUI/pending_withbg.png"
+  },
+  {
+    "name": "places.png",
+    "path": "textures2/StudioSharedUI/places.png"
+  },
+  {
+    "name": "preview_clear.png",
+    "path": "textures2/StudioSharedUI/preview_clear.png"
+  },
+  {
+    "name": "preview_expand.png",
+    "path": "textures2/StudioSharedUI/preview_expand.png"
+  },
+  {
+    "name": "radio_selected_disabled_dot.png",
+    "path": "textures2/StudioSharedUI/radio_selected_disabled_dot.png"
+  },
+  {
+    "name": "radio_selected_disabled_dot_dark.png",
+    "path": "textures2/StudioSharedUI/radio_selected_disabled_dot_dark.png"
+  },
+  {
+    "name": "radio_selected_enabled_dark.png",
+    "path": "textures2/StudioSharedUI/radio_selected_enabled_dark.png"
+  },
+  {
+    "name": "ready.png",
+    "path": "textures2/StudioSharedUI/ready.png"
+  },
+  {
+    "name": "ready@2x.png",
+    "path": "textures2/StudioSharedUI/ready@2x.png"
+  },
+  {
+    "name": "ready@3x.png",
+    "path": "textures2/StudioSharedUI/ready@3x.png"
+  },
+  {
+    "name": "RoundedCenterBackground.png",
+    "path": "textures2/StudioSharedUI/RoundedCenterBackground.png"
+  },
+  {
+    "name": "RoundedCenterBorder.png",
+    "path": "textures2/StudioSharedUI/RoundedCenterBorder.png"
+  },
+  {
+    "name": "RoundedLeftBackground.png",
+    "path": "textures2/StudioSharedUI/RoundedLeftBackground.png"
+  },
+  {
+    "name": "RoundedLeftBorder.png",
+    "path": "textures2/StudioSharedUI/RoundedLeftBorder.png"
+  },
+  {
+    "name": "RoundedRightBackground.png",
+    "path": "textures2/StudioSharedUI/RoundedRightBackground.png"
+  },
+  {
+    "name": "RoundedRightBorder.png",
+    "path": "textures2/StudioSharedUI/RoundedRightBorder.png"
+  },
+  {
+    "name": "scripts.png",
+    "path": "textures2/StudioSharedUI/scripts.png"
+  },
+  {
+    "name": "ScrollBarBottom.png",
+    "path": "textures2/StudioSharedUI/ScrollBarBottom.png"
+  },
+  {
+    "name": "ScrollBarMiddle.png",
+    "path": "textures2/StudioSharedUI/ScrollBarMiddle.png"
+  },
+  {
+    "name": "ScrollBarTop.png",
+    "path": "textures2/StudioSharedUI/ScrollBarTop.png"
+  },
+  {
+    "name": "search-v2.png",
+    "path": "textures2/StudioSharedUI/search-v2.png"
+  },
+  {
+    "name": "search.png",
+    "path": "textures2/StudioSharedUI/search.png"
+  },
+  {
+    "name": "sort.png",
+    "path": "textures2/StudioSharedUI/sort.png"
+  },
+  {
+    "name": "spawn_withbg_24.png",
+    "path": "textures2/StudioSharedUI/spawn_withbg_24.png"
+  },
+  {
+    "name": "spawn_withbg_32.png",
+    "path": "textures2/StudioSharedUI/spawn_withbg_32.png"
+  },
+  {
+    "name": "spawn_withoutbg_24.png",
+    "path": "textures2/StudioSharedUI/spawn_withoutbg_24.png"
+  },
+  {
+    "name": "spawn_withoutbg_32.png",
+    "path": "textures2/StudioSharedUI/spawn_withoutbg_32.png"
+  },
+  {
+    "name": "statusSuccess.png",
+    "path": "textures2/StudioSharedUI/statusSuccess.png"
+  },
+  {
+    "name": "statusWarning.png",
+    "path": "textures2/StudioSharedUI/statusWarning.png"
+  },
+  {
+    "name": "TransparentWhiteImagePlaceholder.png",
+    "path": "textures2/StudioSharedUI/TransparentWhiteImagePlaceholder.png"
+  },
+  {
+    "name": "Undo.png",
+    "path": "textures2/StudioSharedUI/Undo.png"
+  },
+  {
+    "name": "videos.png",
+    "path": "textures2/StudioSharedUI/videos.png"
+  },
+  {
+    "name": "account_over13.png",
+    "path": "textures2/ui/account_over13.png"
+  },
+  {
+    "name": "account_under13.png",
+    "path": "textures2/ui/account_under13.png"
+  },
+  {
+    "name": "AvatarContextMenu_Arrow.png",
+    "path": "textures2/ui/AvatarContextMenu_Arrow.png"
+  },
+  {
+    "name": "Backpack_Close.png",
+    "path": "textures2/ui/Backpack_Close.png"
+  },
+  {
+    "name": "Backpack_Close@2x.png",
+    "path": "textures2/ui/Backpack_Close@2x.png"
+  },
+  {
+    "name": "Backpack_Open.png",
+    "path": "textures2/ui/Backpack_Open.png"
+  },
+  {
+    "name": "Backpack_Open@2x.png",
+    "path": "textures2/ui/Backpack_Open@2x.png"
+  },
+  {
+    "name": "BottomRoundedRect8px.png",
+    "path": "textures2/ui/BottomRoundedRect8px.png"
+  },
+  {
+    "name": "btn_grey.png",
+    "path": "textures2/ui/btn_grey.png"
+  },
+  {
+    "name": "btn_greyTransp.png",
+    "path": "textures2/ui/btn_greyTransp.png"
+  },
+  {
+    "name": "btn_newBlue.png",
+    "path": "textures2/ui/btn_newBlue.png"
+  },
+  {
+    "name": "btn_newBlue@2x.png",
+    "path": "textures2/ui/btn_newBlue@2x.png"
+  },
+  {
+    "name": "btn_newBlueGlow.png",
+    "path": "textures2/ui/btn_newBlueGlow.png"
+  },
+  {
+    "name": "btn_newBlueGlow@2x.png",
+    "path": "textures2/ui/btn_newBlueGlow@2x.png"
+  },
+  {
+    "name": "btn_newGrey.png",
+    "path": "textures2/ui/btn_newGrey.png"
+  },
+  {
+    "name": "btn_newGrey@2x.png",
+    "path": "textures2/ui/btn_newGrey@2x.png"
+  },
+  {
+    "name": "btn_newGreyGlow.png",
+    "path": "textures2/ui/btn_newGreyGlow.png"
+  },
+  {
+    "name": "btn_newGreyGlow@2x.png",
+    "path": "textures2/ui/btn_newGreyGlow@2x.png"
+  },
+  {
+    "name": "btn_newWhite.png",
+    "path": "textures2/ui/btn_newWhite.png"
+  },
+  {
+    "name": "btn_newWhite@2x.png",
+    "path": "textures2/ui/btn_newWhite@2x.png"
+  },
+  {
+    "name": "btn_newWhiteGlow.png",
+    "path": "textures2/ui/btn_newWhiteGlow.png"
+  },
+  {
+    "name": "btn_newWhiteGlow@2x.png",
+    "path": "textures2/ui/btn_newWhiteGlow@2x.png"
+  },
+  {
+    "name": "btn_red.png",
+    "path": "textures2/ui/btn_red.png"
+  },
+  {
+    "name": "btn_redGlow.png",
+    "path": "textures2/ui/btn_redGlow.png"
+  },
+  {
+    "name": "btn_white.png",
+    "path": "textures2/ui/btn_white.png"
+  },
+  {
+    "name": "ButtonLeft.png",
+    "path": "textures2/ui/ButtonLeft.png"
+  },
+  {
+    "name": "ButtonLeftDown.png",
+    "path": "textures2/ui/ButtonLeftDown.png"
+  },
+  {
+    "name": "ButtonRight.png",
+    "path": "textures2/ui/ButtonRight.png"
+  },
+  {
+    "name": "ButtonRightDown.png",
+    "path": "textures2/ui/ButtonRightDown.png"
+  },
+  {
+    "name": "chatBubble_blue_notify_bkg.png",
+    "path": "textures2/ui/chatBubble_blue_notify_bkg.png"
+  },
+  {
+    "name": "chatBubble_green_notify_bkg.png",
+    "path": "textures2/ui/chatBubble_green_notify_bkg.png"
+  },
+  {
+    "name": "chatBubble_red_notify_bkg.png",
+    "path": "textures2/ui/chatBubble_red_notify_bkg.png"
+  },
+  {
+    "name": "chatBubble_white_notify_bkg.png",
+    "path": "textures2/ui/chatBubble_white_notify_bkg.png"
+  },
+  {
+    "name": "chat_teamButton.png",
+    "path": "textures2/ui/chat_teamButton.png"
+  },
+  {
+    "name": "chat_teamButton@2x.png",
+    "path": "textures2/ui/chat_teamButton@2x.png"
+  },
+  {
+    "name": "clb_robux_20.png",
+    "path": "textures2/ui/clb_robux_20.png"
+  },
+  {
+    "name": "clb_robux_20@2x.png",
+    "path": "textures2/ui/clb_robux_20@2x.png"
+  },
+  {
+    "name": "clb_robux_20@3x.png",
+    "path": "textures2/ui/clb_robux_20@3x.png"
+  },
+  {
+    "name": "CloseButton.png",
+    "path": "textures2/ui/CloseButton.png"
+  },
+  {
+    "name": "CloseButton_dn.png",
+    "path": "textures2/ui/CloseButton_dn.png"
+  },
+  {
+    "name": "dialog_blue.png",
+    "path": "textures2/ui/dialog_blue.png"
+  },
+  {
+    "name": "dialog_blue@2x.png",
+    "path": "textures2/ui/dialog_blue@2x.png"
+  },
+  {
+    "name": "dialog_green.png",
+    "path": "textures2/ui/dialog_green.png"
+  },
+  {
+    "name": "dialog_green@2x.png",
+    "path": "textures2/ui/dialog_green@2x.png"
+  },
+  {
+    "name": "dialog_purpose_help.png",
+    "path": "textures2/ui/dialog_purpose_help.png"
+  },
+  {
+    "name": "dialog_purpose_quest.png",
+    "path": "textures2/ui/dialog_purpose_quest.png"
+  },
+  {
+    "name": "dialog_purpose_shop.png",
+    "path": "textures2/ui/dialog_purpose_shop.png"
+  },
+  {
+    "name": "dialog_red.png",
+    "path": "textures2/ui/dialog_red.png"
+  },
+  {
+    "name": "dialog_red@2x.png",
+    "path": "textures2/ui/dialog_red@2x.png"
+  },
+  {
+    "name": "dialog_tail.png",
+    "path": "textures2/ui/dialog_tail.png"
+  },
+  {
+    "name": "dialog_tail@2x.png",
+    "path": "textures2/ui/dialog_tail@2x.png"
+  },
+  {
+    "name": "dialog_white.png",
+    "path": "textures2/ui/dialog_white.png"
+  },
+  {
+    "name": "dialog_white@2x.png",
+    "path": "textures2/ui/dialog_white@2x.png"
+  },
+  {
+    "name": "DPadSheet.png",
+    "path": "textures2/ui/DPadSheet.png"
+  },
+  {
+    "name": "dropdown_arrow.png",
+    "path": "textures2/ui/dropdown_arrow.png"
+  },
+  {
+    "name": "dropdown_arrow@2x.png",
+    "path": "textures2/ui/dropdown_arrow@2x.png"
+  },
+  {
+    "name": "ErrorIcon.png",
+    "path": "textures2/ui/ErrorIcon.png"
+  },
+  {
+    "name": "ErrorIconSmall.png",
+    "path": "textures2/ui/ErrorIconSmall.png"
+  },
+  {
+    "name": "ExpandArrowSheet.png",
+    "path": "textures2/ui/ExpandArrowSheet.png"
+  },
+  {
+    "name": "Gear.png",
+    "path": "textures2/ui/Gear.png"
+  },
+  {
+    "name": "Gear_dn.png",
+    "path": "textures2/ui/Gear_dn.png"
+  },
+  {
+    "name": "GuiImagePlaceholder.png",
+    "path": "textures2/ui/GuiImagePlaceholder.png"
+  },
+  {
+    "name": "Health-BKG-Center.png",
+    "path": "textures2/ui/Health-BKG-Center.png"
+  },
+  {
+    "name": "Health-BKG-Center@2x.png",
+    "path": "textures2/ui/Health-BKG-Center@2x.png"
+  },
+  {
+    "name": "Health-BKG-Left-Cap.png",
+    "path": "textures2/ui/Health-BKG-Left-Cap.png"
+  },
+  {
+    "name": "Health-BKG-Left-Cap@2x.png",
+    "path": "textures2/ui/Health-BKG-Left-Cap@2x.png"
+  },
+  {
+    "name": "Health-BKG-Right-Cap.png",
+    "path": "textures2/ui/Health-BKG-Right-Cap.png"
+  },
+  {
+    "name": "Health-BKG-Right-Cap@2x.png",
+    "path": "textures2/ui/Health-BKG-Right-Cap@2x.png"
+  },
+  {
+    "name": "homeButton.png",
+    "path": "textures2/ui/homeButton.png"
+  },
+  {
+    "name": "homeButton@2x.png",
+    "path": "textures2/ui/homeButton@2x.png"
+  },
+  {
+    "name": "icon_admin-16.png",
+    "path": "textures2/ui/icon_admin-16.png"
+  },
+  {
+    "name": "icon_follower-16.png",
+    "path": "textures2/ui/icon_follower-16.png"
+  },
+  {
+    "name": "icon_following-16.png",
+    "path": "textures2/ui/icon_following-16.png"
+  },
+  {
+    "name": "icon_friendrequestrecieved-16.png",
+    "path": "textures2/ui/icon_friendrequestrecieved-16.png"
+  },
+  {
+    "name": "icon_friendrequestsent_16.png",
+    "path": "textures2/ui/icon_friendrequestsent_16.png"
+  },
+  {
+    "name": "icon_friends_16.png",
+    "path": "textures2/ui/icon_friends_16.png"
+  },
+  {
+    "name": "icon_intern-16.png",
+    "path": "textures2/ui/icon_intern-16.png"
+  },
+  {
+    "name": "icon_localization-16.png",
+    "path": "textures2/ui/icon_localization-16.png"
+  },
+  {
+    "name": "icon_mutualfollowing-16.png",
+    "path": "textures2/ui/icon_mutualfollowing-16.png"
+  },
+  {
+    "name": "icon_placeowner.png",
+    "path": "textures2/ui/icon_placeowner.png"
+  },
+  {
+    "name": "icon_premium-16.png",
+    "path": "textures2/ui/icon_premium-16.png"
+  },
+  {
+    "name": "icon_star-16.png",
+    "path": "textures2/ui/icon_star-16.png"
+  },
+  {
+    "name": "LoadingBKG.png",
+    "path": "textures2/ui/LoadingBKG.png"
+  },
+  {
+    "name": "Modal.png",
+    "path": "textures2/ui/Modal.png"
+  },
+  {
+    "name": "Motor.png",
+    "path": "textures2/ui/Motor.png"
+  },
+  {
+    "name": "mouseLock_off.png",
+    "path": "textures2/ui/mouseLock_off.png"
+  },
+  {
+    "name": "mouseLock_off@2x.png",
+    "path": "textures2/ui/mouseLock_off@2x.png"
+  },
+  {
+    "name": "mouseLock_on.png",
+    "path": "textures2/ui/mouseLock_on.png"
+  },
+  {
+    "name": "mouseLock_on@2x.png",
+    "path": "textures2/ui/mouseLock_on@2x.png"
+  },
+  {
+    "name": "move.png",
+    "path": "textures2/ui/move.png"
+  },
+  {
+    "name": "newBkg_square.png",
+    "path": "textures2/ui/newBkg_square.png"
+  },
+  {
+    "name": "newBkg_square@2x.png",
+    "path": "textures2/ui/newBkg_square@2x.png"
+  },
+  {
+    "name": "Plastic.png",
+    "path": "textures2/ui/Plastic.png"
+  },
+  {
+    "name": "RecordDown.png",
+    "path": "textures2/ui/RecordDown.png"
+  },
+  {
+    "name": "ResetIcon.png",
+    "path": "textures2/ui/ResetIcon.png"
+  },
+  {
+    "name": "RobloxNameIcon.png",
+    "path": "textures2/ui/RobloxNameIcon.png"
+  },
+  {
+    "name": "RobuxIcon.png",
+    "path": "textures2/ui/RobuxIcon.png"
+  },
+  {
+    "name": "RoundedRect8px.png",
+    "path": "textures2/ui/RoundedRect8px.png"
+  },
+  {
+    "name": "scroll-bottom.png",
+    "path": "textures2/ui/scroll-bottom.png"
+  },
+  {
+    "name": "scroll-bottom@2x.png",
+    "path": "textures2/ui/scroll-bottom@2x.png"
+  },
+  {
+    "name": "scroll-middle.png",
+    "path": "textures2/ui/scroll-middle.png"
+  },
+  {
+    "name": "scroll-middle@2x.png",
+    "path": "textures2/ui/scroll-middle@2x.png"
+  },
+  {
+    "name": "scroll-top.png",
+    "path": "textures2/ui/scroll-top.png"
+  },
+  {
+    "name": "scroll-top@2x.png",
+    "path": "textures2/ui/scroll-top@2x.png"
+  },
+  {
+    "name": "scrollbar.png",
+    "path": "textures2/ui/scrollbar.png"
+  },
+  {
+    "name": "scrollbuttonDown.png",
+    "path": "textures2/ui/scrollbuttonDown.png"
+  },
+  {
+    "name": "scrollbuttonDown_dn.png",
+    "path": "textures2/ui/scrollbuttonDown_dn.png"
+  },
+  {
+    "name": "scrollbuttonDown_ds.png",
+    "path": "textures2/ui/scrollbuttonDown_ds.png"
+  },
+  {
+    "name": "scrollbuttonDown_ovr.png",
+    "path": "textures2/ui/scrollbuttonDown_ovr.png"
+  },
+  {
+    "name": "scrollbuttonUp.png",
+    "path": "textures2/ui/scrollbuttonUp.png"
+  },
+  {
+    "name": "scrollbuttonUp_dn.png",
+    "path": "textures2/ui/scrollbuttonUp_dn.png"
+  },
+  {
+    "name": "scrollbuttonUp_ds.png",
+    "path": "textures2/ui/scrollbuttonUp_ds.png"
+  },
+  {
+    "name": "scrollbuttonUp_ovr.png",
+    "path": "textures2/ui/scrollbuttonUp_ovr.png"
+  },
+  {
+    "name": "SearchIcon.png",
+    "path": "textures2/ui/SearchIcon.png"
+  },
+  {
+    "name": "SelectionBox.png",
+    "path": "textures2/ui/SelectionBox.png"
+  },
+  {
+    "name": "SelectionBox@2x.png",
+    "path": "textures2/ui/SelectionBox@2x.png"
+  },
+  {
+    "name": "SingleButton.png",
+    "path": "textures2/ui/SingleButton.png"
+  },
+  {
+    "name": "SingleButtonDown.png",
+    "path": "textures2/ui/SingleButtonDown.png"
+  },
+  {
+    "name": "Slider-BKG-Center.png",
+    "path": "textures2/ui/Slider-BKG-Center.png"
+  },
+  {
+    "name": "Slider-BKG-Center@2x.png",
+    "path": "textures2/ui/Slider-BKG-Center@2x.png"
+  },
+  {
+    "name": "Slider-BKG-Left-Cap.png",
+    "path": "textures2/ui/Slider-BKG-Left-Cap.png"
+  },
+  {
+    "name": "Slider-BKG-Left-Cap@2x.png",
+    "path": "textures2/ui/Slider-BKG-Left-Cap@2x.png"
+  },
+  {
+    "name": "Slider-BKG-Right-Cap.png",
+    "path": "textures2/ui/Slider-BKG-Right-Cap.png"
+  },
+  {
+    "name": "Slider-BKG-Right-Cap@2x.png",
+    "path": "textures2/ui/Slider-BKG-Right-Cap@2x.png"
+  },
+  {
+    "name": "Slider-Fill-Center@2x.png",
+    "path": "textures2/ui/Slider-Fill-Center@2x.png"
+  },
+  {
+    "name": "Slider-Fill-Left-Cap.png",
+    "path": "textures2/ui/Slider-Fill-Left-Cap.png"
+  },
+  {
+    "name": "Slider-Fill-Right-Cap.png",
+    "path": "textures2/ui/Slider-Fill-Right-Cap.png"
+  },
+  {
+    "name": "Slider-Fill-Right-Cap@2x.png",
+    "path": "textures2/ui/Slider-Fill-Right-Cap@2x.png"
+  },
+  {
+    "name": "Slider.png",
+    "path": "textures2/ui/Slider.png"
+  },
+  {
+    "name": "Slider_dn.png",
+    "path": "textures2/ui/Slider_dn.png"
+  },
+  {
+    "name": "Slider_sel.png",
+    "path": "textures2/ui/Slider_sel.png"
+  },
+  {
+    "name": "TixIcon.png",
+    "path": "textures2/ui/TixIcon.png"
+  },
+  {
+    "name": "TopRoundedRect8px.png",
+    "path": "textures2/ui/TopRoundedRect8px.png"
+  },
+  {
+    "name": "traildot.png",
+    "path": "textures2/ui/traildot.png"
+  },
+  {
+    "name": "VerifiedBadgeNameIcon.png",
+    "path": "textures2/ui/VerifiedBadgeNameIcon.png"
+  },
+  {
+    "name": "vr_active.png",
+    "path": "textures2/ui/vr_active.png"
+  },
+  {
+    "name": "vr_idle.png",
+    "path": "textures2/ui/vr_idle.png"
+  },
+  {
+    "name": "WarningIcon.png",
+    "path": "textures2/ui/WarningIcon.png"
+  },
+  {
+    "name": "waypoint.png",
+    "path": "textures2/ui/waypoint.png"
+  },
+  {
+    "name": "Slider-Fill-Center.png",
+    "path": "textures2/ui/Slider-Fill-Center.png"
+  },
+  {
+    "name": "Slider-Fill-Left-Cap@2x.png",
+    "path": "textures2/ui/Slider-Fill-Left-Cap@2x.png"
+  },
+  {
+    "name": "slider_new_tab.png",
+    "path": "textures2/ui/slider_new_tab.png"
+  },
+  {
+    "name": "slider_new_tab@2x.png",
+    "path": "textures2/ui/slider_new_tab@2x.png"
+  },
+  {
+    "name": "TouchControlsSheet.png",
+    "path": "textures2/ui/TouchControlsSheet.png"
+  },
+  {
+    "name": "Backpack.png",
+    "path": "textures2/ui/Backpack/Backpack.png"
+  },
+  {
+    "name": "Backpack@2x.png",
+    "path": "textures2/ui/Backpack/Backpack@2x.png"
+  },
+  {
+    "name": "Backpack_Down.png",
+    "path": "textures2/ui/Backpack/Backpack_Down.png"
+  },
+  {
+    "name": "Backpack_Down@2x.png",
+    "path": "textures2/ui/Backpack/Backpack_Down@2x.png"
+  },
+  {
+    "name": "ScrollDownArrow.png",
+    "path": "textures2/ui/Backpack/ScrollDownArrow.png"
+  },
+  {
+    "name": "ScrollUpArrow.png",
+    "path": "textures2/ui/Backpack/ScrollUpArrow.png"
+  },
+  {
+    "name": "CloseButton.png",
+    "path": "textures2/ui/Capture/CloseButton.png"
+  },
+  {
+    "name": "Shutter.png",
+    "path": "textures2/ui/Capture/Shutter.png"
+  },
+  {
+    "name": "ShutterPressed.png",
+    "path": "textures2/ui/Capture/ShutterPressed.png"
+  },
+  {
+    "name": "robux.png",
+    "path": "textures2/ui/common/robux.png"
+  },
+  {
+    "name": "robux@2x.png",
+    "path": "textures2/ui/common/robux@2x.png"
+  },
+  {
+    "name": "robux@3x.png",
+    "path": "textures2/ui/common/robux@3x.png"
+  },
+  {
+    "name": "robux_color.png",
+    "path": "textures2/ui/common/robux_color.png"
+  },
+  {
+    "name": "robux_color@2x.png",
+    "path": "textures2/ui/common/robux_color@2x.png"
+  },
+  {
+    "name": "robux_color@3x.png",
+    "path": "textures2/ui/common/robux_color@3x.png"
+  },
+  {
+    "name": "robux_small.png",
+    "path": "textures2/ui/common/robux_small.png"
+  },
+  {
+    "name": "robux_small@2x.png",
+    "path": "textures2/ui/common/robux_small@2x.png"
+  },
+  {
+    "name": "robux_small@3x.png",
+    "path": "textures2/ui/common/robux_small@3x.png"
+  },
+  {
+    "name": "apostrophe.png",
+    "path": "textures2/ui/Controls/apostrophe.png"
+  },
+  {
+    "name": "apostrophe@2x.png",
+    "path": "textures2/ui/Controls/apostrophe@2x.png"
+  },
+  {
+    "name": "apostrophe@3x.png",
+    "path": "textures2/ui/Controls/apostrophe@3x.png"
+  },
+  {
+    "name": "backspace.png",
+    "path": "textures2/ui/Controls/backspace.png"
+  },
+  {
+    "name": "backspace@2x.png",
+    "path": "textures2/ui/Controls/backspace@2x.png"
+  },
+  {
+    "name": "backspace@3x.png",
+    "path": "textures2/ui/Controls/backspace@3x.png"
+  },
+  {
+    "name": "comma.png",
+    "path": "textures2/ui/Controls/comma.png"
+  },
+  {
+    "name": "comma@2x.png",
+    "path": "textures2/ui/Controls/comma@2x.png"
+  },
+  {
+    "name": "comma@3x.png",
+    "path": "textures2/ui/Controls/comma@3x.png"
+  },
+  {
+    "name": "command.png",
+    "path": "textures2/ui/Controls/command.png"
+  },
+  {
+    "name": "command@2x.png",
+    "path": "textures2/ui/Controls/command@2x.png"
+  },
+  {
+    "name": "command@3x.png",
+    "path": "textures2/ui/Controls/command@3x.png"
+  },
+  {
+    "name": "dpadDown.png",
+    "path": "textures2/ui/Controls/dpadDown.png"
+  },
+  {
+    "name": "dpadDown@2x.png",
+    "path": "textures2/ui/Controls/dpadDown@2x.png"
+  },
+  {
+    "name": "dpadDown@3x.png",
+    "path": "textures2/ui/Controls/dpadDown@3x.png"
+  },
+  {
+    "name": "dpadLeft.png",
+    "path": "textures2/ui/Controls/dpadLeft.png"
+  },
+  {
+    "name": "dpadLeft@2x.png",
+    "path": "textures2/ui/Controls/dpadLeft@2x.png"
+  },
+  {
+    "name": "dpadLeft@3x.png",
+    "path": "textures2/ui/Controls/dpadLeft@3x.png"
+  },
+  {
+    "name": "dpadRight.png",
+    "path": "textures2/ui/Controls/dpadRight.png"
+  },
+  {
+    "name": "dpadRight@2x.png",
+    "path": "textures2/ui/Controls/dpadRight@2x.png"
+  },
+  {
+    "name": "dpadRight@3x.png",
+    "path": "textures2/ui/Controls/dpadRight@3x.png"
+  },
+  {
+    "name": "dpadUp.png",
+    "path": "textures2/ui/Controls/dpadUp.png"
+  },
+  {
+    "name": "dpadUp@2x.png",
+    "path": "textures2/ui/Controls/dpadUp@2x.png"
+  },
+  {
+    "name": "dpadUp@3x.png",
+    "path": "textures2/ui/Controls/dpadUp@3x.png"
+  },
+  {
+    "name": "graveaccent.png",
+    "path": "textures2/ui/Controls/graveaccent.png"
+  },
+  {
+    "name": "graveaccent@2x.png",
+    "path": "textures2/ui/Controls/graveaccent@2x.png"
+  },
+  {
+    "name": "graveaccent@3x.png",
+    "path": "textures2/ui/Controls/graveaccent@3x.png"
+  },
+  {
+    "name": "InputActionLabelPlaceholder.png",
+    "path": "textures2/ui/Controls/InputActionLabelPlaceholder.png"
+  },
+  {
+    "name": "key_single.png",
+    "path": "textures2/ui/Controls/key_single.png"
+  },
+  {
+    "name": "key_single@2x.png",
+    "path": "textures2/ui/Controls/key_single@2x.png"
+  },
+  {
+    "name": "key_single@3x.png",
+    "path": "textures2/ui/Controls/key_single@3x.png"
+  },
+  {
+    "name": "option.png",
+    "path": "textures2/ui/Controls/option.png"
+  },
+  {
+    "name": "option@2x.png",
+    "path": "textures2/ui/Controls/option@2x.png"
+  },
+  {
+    "name": "option@3x.png",
+    "path": "textures2/ui/Controls/option@3x.png"
+  },
+  {
+    "name": "period.png",
+    "path": "textures2/ui/Controls/period.png"
+  },
+  {
+    "name": "period@2x.png",
+    "path": "textures2/ui/Controls/period@2x.png"
+  },
+  {
+    "name": "period@3x.png",
+    "path": "textures2/ui/Controls/period@3x.png"
+  },
+  {
+    "name": "RadialFill.png",
+    "path": "textures2/ui/Controls/RadialFill.png"
+  },
+  {
+    "name": "RadialFill@2x.png",
+    "path": "textures2/ui/Controls/RadialFill@2x.png"
+  },
+  {
+    "name": "RadialFill@3x.png",
+    "path": "textures2/ui/Controls/RadialFill@3x.png"
+  },
+  {
+    "name": "return.png",
+    "path": "textures2/ui/Controls/return.png"
+  },
+  {
+    "name": "return@2x.png",
+    "path": "textures2/ui/Controls/return@2x.png"
+  },
+  {
+    "name": "return@3x.png",
+    "path": "textures2/ui/Controls/return@3x.png"
+  },
+  {
+    "name": "shift.png",
+    "path": "textures2/ui/Controls/shift.png"
+  },
+  {
+    "name": "shift@2x.png",
+    "path": "textures2/ui/Controls/shift@2x.png"
+  },
+  {
+    "name": "shift@3x.png",
+    "path": "textures2/ui/Controls/shift@3x.png"
+  },
+  {
+    "name": "spacebar.png",
+    "path": "textures2/ui/Controls/spacebar.png"
+  },
+  {
+    "name": "spacebar@2x.png",
+    "path": "textures2/ui/Controls/spacebar@2x.png"
+  },
+  {
+    "name": "spacebar@3x.png",
+    "path": "textures2/ui/Controls/spacebar@3x.png"
+  },
+  {
+    "name": "tab.png",
+    "path": "textures2/ui/Controls/tab.png"
+  },
+  {
+    "name": "tab@2x.png",
+    "path": "textures2/ui/Controls/tab@2x.png"
+  },
+  {
+    "name": "tab@3x.png",
+    "path": "textures2/ui/Controls/tab@3x.png"
+  },
+  {
+    "name": "TouchTapIcon.png",
+    "path": "textures2/ui/Controls/TouchTapIcon.png"
+  },
+  {
+    "name": "TouchTapIcon@2x.png",
+    "path": "textures2/ui/Controls/TouchTapIcon@2x.png"
+  },
+  {
+    "name": "TouchTapIcon@3x.png",
+    "path": "textures2/ui/Controls/TouchTapIcon@3x.png"
+  },
+  {
+    "name": "xboxA.png",
+    "path": "textures2/ui/Controls/xboxA.png"
+  },
+  {
+    "name": "xboxA@2x.png",
+    "path": "textures2/ui/Controls/xboxA@2x.png"
+  },
+  {
+    "name": "xboxA@3x.png",
+    "path": "textures2/ui/Controls/xboxA@3x.png"
+  },
+  {
+    "name": "xboxB.png",
+    "path": "textures2/ui/Controls/xboxB.png"
+  },
+  {
+    "name": "xboxB@2x.png",
+    "path": "textures2/ui/Controls/xboxB@2x.png"
+  },
+  {
+    "name": "xboxB@3x.png",
+    "path": "textures2/ui/Controls/xboxB@3x.png"
+  },
+  {
+    "name": "xboxLB.png",
+    "path": "textures2/ui/Controls/xboxLB.png"
+  },
+  {
+    "name": "xboxLB@2x.png",
+    "path": "textures2/ui/Controls/xboxLB@2x.png"
+  },
+  {
+    "name": "xboxLB@3x.png",
+    "path": "textures2/ui/Controls/xboxLB@3x.png"
+  },
+  {
+    "name": "xboxLS.png",
+    "path": "textures2/ui/Controls/xboxLS.png"
+  },
+  {
+    "name": "xboxLS@2x.png",
+    "path": "textures2/ui/Controls/xboxLS@2x.png"
+  },
+  {
+    "name": "xboxLS@3x.png",
+    "path": "textures2/ui/Controls/xboxLS@3x.png"
+  },
+  {
+    "name": "xboxLSDirectional.png",
+    "path": "textures2/ui/Controls/xboxLSDirectional.png"
+  },
+  {
+    "name": "xboxLSDirectional@2x.png",
+    "path": "textures2/ui/Controls/xboxLSDirectional@2x.png"
+  },
+  {
+    "name": "xboxLSDirectional@3x.png",
+    "path": "textures2/ui/Controls/xboxLSDirectional@3x.png"
+  },
+  {
+    "name": "xboxLT.png",
+    "path": "textures2/ui/Controls/xboxLT.png"
+  },
+  {
+    "name": "xboxLT@2x.png",
+    "path": "textures2/ui/Controls/xboxLT@2x.png"
+  },
+  {
+    "name": "xboxLT@3x.png",
+    "path": "textures2/ui/Controls/xboxLT@3x.png"
+  },
+  {
+    "name": "xboxmenu.png",
+    "path": "textures2/ui/Controls/xboxmenu.png"
+  },
+  {
+    "name": "xboxmenu@2x.png",
+    "path": "textures2/ui/Controls/xboxmenu@2x.png"
+  },
+  {
+    "name": "xboxmenu@3x.png",
+    "path": "textures2/ui/Controls/xboxmenu@3x.png"
+  },
+  {
+    "name": "xboxRB.png",
+    "path": "textures2/ui/Controls/xboxRB.png"
+  },
+  {
+    "name": "xboxRB@2x.png",
+    "path": "textures2/ui/Controls/xboxRB@2x.png"
+  },
+  {
+    "name": "xboxRB@3x.png",
+    "path": "textures2/ui/Controls/xboxRB@3x.png"
+  },
+  {
+    "name": "xboxRS.png",
+    "path": "textures2/ui/Controls/xboxRS.png"
+  },
+  {
+    "name": "xboxRS@2x.png",
+    "path": "textures2/ui/Controls/xboxRS@2x.png"
+  },
+  {
+    "name": "xboxRS@3x.png",
+    "path": "textures2/ui/Controls/xboxRS@3x.png"
+  },
+  {
+    "name": "xboxRSDirectional.png",
+    "path": "textures2/ui/Controls/xboxRSDirectional.png"
+  },
+  {
+    "name": "xboxRSDirectional@2x.png",
+    "path": "textures2/ui/Controls/xboxRSDirectional@2x.png"
+  },
+  {
+    "name": "xboxRSDirectional@3x.png",
+    "path": "textures2/ui/Controls/xboxRSDirectional@3x.png"
+  },
+  {
+    "name": "xboxRT.png",
+    "path": "textures2/ui/Controls/xboxRT.png"
+  },
+  {
+    "name": "xboxRT@2x.png",
+    "path": "textures2/ui/Controls/xboxRT@2x.png"
+  },
+  {
+    "name": "xboxRT@3x.png",
+    "path": "textures2/ui/Controls/xboxRT@3x.png"
+  },
+  {
+    "name": "xboxView.png",
+    "path": "textures2/ui/Controls/xboxView.png"
+  },
+  {
+    "name": "xboxView@2x.png",
+    "path": "textures2/ui/Controls/xboxView@2x.png"
+  },
+  {
+    "name": "xboxView@3x.png",
+    "path": "textures2/ui/Controls/xboxView@3x.png"
+  },
+  {
+    "name": "xboxX.png",
+    "path": "textures2/ui/Controls/xboxX.png"
+  },
+  {
+    "name": "xboxX@2x.png",
+    "path": "textures2/ui/Controls/xboxX@2x.png"
+  },
+  {
+    "name": "xboxX@3x.png",
+    "path": "textures2/ui/Controls/xboxX@3x.png"
+  },
+  {
+    "name": "xboxY.png",
+    "path": "textures2/ui/Controls/xboxY.png"
+  },
+  {
+    "name": "xboxY@2x.png",
+    "path": "textures2/ui/Controls/xboxY@2x.png"
+  },
+  {
+    "name": "xboxY@3x.png",
+    "path": "textures2/ui/Controls/xboxY@3x.png"
+  },
+  {
+    "name": "ButtonA.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonA.png"
+  },
+  {
+    "name": "ButtonA@2x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonA@2x.png"
+  },
+  {
+    "name": "ButtonA@3x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonA@3x.png"
+  },
+  {
+    "name": "ButtonB.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonB.png"
+  },
+  {
+    "name": "ButtonB@2x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonB@2x.png"
+  },
+  {
+    "name": "ButtonB@3x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonB@3x.png"
+  },
+  {
+    "name": "ButtonL1.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonL1.png"
+  },
+  {
+    "name": "ButtonL1@2x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonL1@2x.png"
+  },
+  {
+    "name": "ButtonL1@3x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonL1@3x.png"
+  },
+  {
+    "name": "ButtonL2.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonL2.png"
+  },
+  {
+    "name": "ButtonL2@2x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonL2@2x.png"
+  },
+  {
+    "name": "ButtonL2@3x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonL2@3x.png"
+  },
+  {
+    "name": "ButtonL3.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonL3.png"
+  },
+  {
+    "name": "ButtonL3@2x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonL3@2x.png"
+  },
+  {
+    "name": "ButtonL3@3x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonL3@3x.png"
+  },
+  {
+    "name": "ButtonR1.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonR1.png"
+  },
+  {
+    "name": "ButtonR1@2x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonR1@2x.png"
+  },
+  {
+    "name": "ButtonR1@3x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonR1@3x.png"
+  },
+  {
+    "name": "ButtonR2.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonR2.png"
+  },
+  {
+    "name": "ButtonR2@2x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonR2@2x.png"
+  },
+  {
+    "name": "ButtonR2@3x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonR2@3x.png"
+  },
+  {
+    "name": "ButtonR3.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonR3.png"
+  },
+  {
+    "name": "ButtonR3@2x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonR3@2x.png"
+  },
+  {
+    "name": "ButtonR3@3x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonR3@3x.png"
+  },
+  {
+    "name": "ButtonSelect.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonSelect.png"
+  },
+  {
+    "name": "ButtonSelect@2x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonSelect@2x.png"
+  },
+  {
+    "name": "ButtonSelect@3x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonSelect@3x.png"
+  },
+  {
+    "name": "ButtonStart.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonStart.png"
+  },
+  {
+    "name": "ButtonStart@2x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonStart@2x.png"
+  },
+  {
+    "name": "ButtonStart@3x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonStart@3x.png"
+  },
+  {
+    "name": "ButtonX.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonX.png"
+  },
+  {
+    "name": "ButtonX@2x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonX@2x.png"
+  },
+  {
+    "name": "ButtonX@3x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonX@3x.png"
+  },
+  {
+    "name": "ButtonY.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonY.png"
+  },
+  {
+    "name": "ButtonY@2x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonY@2x.png"
+  },
+  {
+    "name": "ButtonY@3x.png",
+    "path": "textures2/ui/Controls/DefaultController/ButtonY@3x.png"
+  },
+  {
+    "name": "DPadDown.png",
+    "path": "textures2/ui/Controls/DefaultController/DPadDown.png"
+  },
+  {
+    "name": "DPadDown@2x.png",
+    "path": "textures2/ui/Controls/DefaultController/DPadDown@2x.png"
+  },
+  {
+    "name": "DPadDown@3x.png",
+    "path": "textures2/ui/Controls/DefaultController/DPadDown@3x.png"
+  },
+  {
+    "name": "DPadLeft.png",
+    "path": "textures2/ui/Controls/DefaultController/DPadLeft.png"
+  },
+  {
+    "name": "DPadLeft@2x.png",
+    "path": "textures2/ui/Controls/DefaultController/DPadLeft@2x.png"
+  },
+  {
+    "name": "DPadLeft@3x.png",
+    "path": "textures2/ui/Controls/DefaultController/DPadLeft@3x.png"
+  },
+  {
+    "name": "DPadRight.png",
+    "path": "textures2/ui/Controls/DefaultController/DPadRight.png"
+  },
+  {
+    "name": "DPadRight@2x.png",
+    "path": "textures2/ui/Controls/DefaultController/DPadRight@2x.png"
+  },
+  {
+    "name": "DPadRight@3x.png",
+    "path": "textures2/ui/Controls/DefaultController/DPadRight@3x.png"
+  },
+  {
+    "name": "DPadUp.png",
+    "path": "textures2/ui/Controls/DefaultController/DPadUp.png"
+  },
+  {
+    "name": "DPadUp@2x.png",
+    "path": "textures2/ui/Controls/DefaultController/DPadUp@2x.png"
+  },
+  {
+    "name": "DPadUp@3x.png",
+    "path": "textures2/ui/Controls/DefaultController/DPadUp@3x.png"
+  },
+  {
+    "name": "Thumbstick1.png",
+    "path": "textures2/ui/Controls/DefaultController/Thumbstick1.png"
+  },
+  {
+    "name": "Thumbstick1@2x.png",
+    "path": "textures2/ui/Controls/DefaultController/Thumbstick1@2x.png"
+  },
+  {
+    "name": "Thumbstick1@3x.png",
+    "path": "textures2/ui/Controls/DefaultController/Thumbstick1@3x.png"
+  },
+  {
+    "name": "Thumbstick2.png",
+    "path": "textures2/ui/Controls/DefaultController/Thumbstick2.png"
+  },
+  {
+    "name": "Thumbstick2@2x.png",
+    "path": "textures2/ui/Controls/DefaultController/Thumbstick2@2x.png"
+  },
+  {
+    "name": "Thumbstick2@3x.png",
+    "path": "textures2/ui/Controls/DefaultController/Thumbstick2@3x.png"
+  },
+  {
+    "name": "ButtonA.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonA.png"
+  },
+  {
+    "name": "ButtonA@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonA@2x.png"
+  },
+  {
+    "name": "ButtonA@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonA@3x.png"
+  },
+  {
+    "name": "ButtonB.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonB.png"
+  },
+  {
+    "name": "ButtonB@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonB@2x.png"
+  },
+  {
+    "name": "ButtonB@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonB@3x.png"
+  },
+  {
+    "name": "ButtonControls.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonControls.png"
+  },
+  {
+    "name": "ButtonControls@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonControls@2x.png"
+  },
+  {
+    "name": "ButtonControls@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonControls@3x.png"
+  },
+  {
+    "name": "ButtonL1.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonL1.png"
+  },
+  {
+    "name": "ButtonL1@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonL1@2x.png"
+  },
+  {
+    "name": "ButtonL1@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonL1@3x.png"
+  },
+  {
+    "name": "ButtonL2.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonL2.png"
+  },
+  {
+    "name": "ButtonL2@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonL2@2x.png"
+  },
+  {
+    "name": "ButtonL2@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonL2@3x.png"
+  },
+  {
+    "name": "ButtonL3.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonL3.png"
+  },
+  {
+    "name": "ButtonL3@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonL3@2x.png"
+  },
+  {
+    "name": "ButtonL3@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonL3@3x.png"
+  },
+  {
+    "name": "ButtonR1.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonR1.png"
+  },
+  {
+    "name": "ButtonR1@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonR1@2x.png"
+  },
+  {
+    "name": "ButtonR1@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonR1@3x.png"
+  },
+  {
+    "name": "ButtonR2.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonR2.png"
+  },
+  {
+    "name": "ButtonR2@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonR2@2x.png"
+  },
+  {
+    "name": "ButtonR2@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonR2@3x.png"
+  },
+  {
+    "name": "ButtonR3.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonR3.png"
+  },
+  {
+    "name": "ButtonR3@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonR3@2x.png"
+  },
+  {
+    "name": "ButtonR3@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonR3@3x.png"
+  },
+  {
+    "name": "ButtonSelect.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonSelect.png"
+  },
+  {
+    "name": "ButtonSelect@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonSelect@2x.png"
+  },
+  {
+    "name": "ButtonSelect@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonSelect@3x.png"
+  },
+  {
+    "name": "ButtonStart.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonStart.png"
+  },
+  {
+    "name": "ButtonStart@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonStart@2x.png"
+  },
+  {
+    "name": "ButtonStart@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonStart@3x.png"
+  },
+  {
+    "name": "ButtonX.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonX.png"
+  },
+  {
+    "name": "ButtonX@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonX@2x.png"
+  },
+  {
+    "name": "ButtonX@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonX@3x.png"
+  },
+  {
+    "name": "ButtonY.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonY.png"
+  },
+  {
+    "name": "ButtonY@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonY@2x.png"
+  },
+  {
+    "name": "ButtonY@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/ButtonY@3x.png"
+  },
+  {
+    "name": "DpadDown.png",
+    "path": "textures2/ui/Controls/DesignSystem/DpadDown.png"
+  },
+  {
+    "name": "DpadDown@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/DpadDown@2x.png"
+  },
+  {
+    "name": "DpadDown@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/DpadDown@3x.png"
+  },
+  {
+    "name": "DpadLeft.png",
+    "path": "textures2/ui/Controls/DesignSystem/DpadLeft.png"
+  },
+  {
+    "name": "DpadLeft@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/DpadLeft@2x.png"
+  },
+  {
+    "name": "DpadLeft@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/DpadLeft@3x.png"
+  },
+  {
+    "name": "DpadRight.png",
+    "path": "textures2/ui/Controls/DesignSystem/DpadRight.png"
+  },
+  {
+    "name": "DpadRight@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/DpadRight@2x.png"
+  },
+  {
+    "name": "DpadRight@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/DpadRight@3x.png"
+  },
+  {
+    "name": "DpadUp.png",
+    "path": "textures2/ui/Controls/DesignSystem/DpadUp.png"
+  },
+  {
+    "name": "DpadUp@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/DpadUp@2x.png"
+  },
+  {
+    "name": "DpadUp@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/DpadUp@3x.png"
+  },
+  {
+    "name": "Thumbstick1.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick1.png"
+  },
+  {
+    "name": "Thumbstick1@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick1@2x.png"
+  },
+  {
+    "name": "Thumbstick1@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick1@3x.png"
+  },
+  {
+    "name": "Thumbstick1Directional.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick1Directional.png"
+  },
+  {
+    "name": "Thumbstick1Directional@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick1Directional@2x.png"
+  },
+  {
+    "name": "Thumbstick1Directional@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick1Directional@3x.png"
+  },
+  {
+    "name": "Thumbstick1Horizontal.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick1Horizontal.png"
+  },
+  {
+    "name": "Thumbstick1Horizontal@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick1Horizontal@2x.png"
+  },
+  {
+    "name": "Thumbstick1Horizontal@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick1Horizontal@3x.png"
+  },
+  {
+    "name": "Thumbstick1Vertical.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick1Vertical.png"
+  },
+  {
+    "name": "Thumbstick1Vertical@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick1Vertical@2x.png"
+  },
+  {
+    "name": "Thumbstick1Vertical@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick1Vertical@3x.png"
+  },
+  {
+    "name": "Thumbstick2.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick2.png"
+  },
+  {
+    "name": "Thumbstick2@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick2@2x.png"
+  },
+  {
+    "name": "Thumbstick2@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick2@3x.png"
+  },
+  {
+    "name": "Thumbstick2Directional.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick2Directional.png"
+  },
+  {
+    "name": "Thumbstick2Directional@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick2Directional@2x.png"
+  },
+  {
+    "name": "Thumbstick2Directional@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick2Directional@3x.png"
+  },
+  {
+    "name": "Thumbstick2Horizontal.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick2Horizontal.png"
+  },
+  {
+    "name": "Thumbstick2Horizontal@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick2Horizontal@2x.png"
+  },
+  {
+    "name": "Thumbstick2Horizontal@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick2Horizontal@3x.png"
+  },
+  {
+    "name": "Thumbstick2Vertical.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick2Vertical.png"
+  },
+  {
+    "name": "Thumbstick2Vertical@2x.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick2Vertical@2x.png"
+  },
+  {
+    "name": "Thumbstick2Vertical@3x.png",
+    "path": "textures2/ui/Controls/DesignSystem/Thumbstick2Vertical@3x.png"
+  },
+  {
+    "name": "ButtonCircle.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonCircle.png"
+  },
+  {
+    "name": "ButtonCircle@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonCircle@2x.png"
+  },
+  {
+    "name": "ButtonCircle@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonCircle@3x.png"
+  },
+  {
+    "name": "ButtonCross.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonCross.png"
+  },
+  {
+    "name": "ButtonCross@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonCross@2x.png"
+  },
+  {
+    "name": "ButtonCross@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonCross@3x.png"
+  },
+  {
+    "name": "ButtonL1.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonL1.png"
+  },
+  {
+    "name": "ButtonL1@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonL1@2x.png"
+  },
+  {
+    "name": "ButtonL1@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonL1@3x.png"
+  },
+  {
+    "name": "ButtonL2.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonL2.png"
+  },
+  {
+    "name": "ButtonL2@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonL2@2x.png"
+  },
+  {
+    "name": "ButtonL2@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonL2@3x.png"
+  },
+  {
+    "name": "ButtonL3.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonL3.png"
+  },
+  {
+    "name": "ButtonL3@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonL3@2x.png"
+  },
+  {
+    "name": "ButtonL3@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonL3@3x.png"
+  },
+  {
+    "name": "ButtonR1.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonR1.png"
+  },
+  {
+    "name": "ButtonR1@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonR1@2x.png"
+  },
+  {
+    "name": "ButtonR1@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonR1@3x.png"
+  },
+  {
+    "name": "ButtonR2.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonR2.png"
+  },
+  {
+    "name": "ButtonR2@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonR2@2x.png"
+  },
+  {
+    "name": "ButtonR2@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonR2@3x.png"
+  },
+  {
+    "name": "ButtonR3.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonR3.png"
+  },
+  {
+    "name": "ButtonR3@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonR3@2x.png"
+  },
+  {
+    "name": "ButtonR3@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonR3@3x.png"
+  },
+  {
+    "name": "ButtonSquare.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonSquare.png"
+  },
+  {
+    "name": "ButtonSquare@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonSquare@2x.png"
+  },
+  {
+    "name": "ButtonSquare@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonSquare@3x.png"
+  },
+  {
+    "name": "ButtonTriangle.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonTriangle.png"
+  },
+  {
+    "name": "ButtonTriangle@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonTriangle@2x.png"
+  },
+  {
+    "name": "ButtonTriangle@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/ButtonTriangle@3x.png"
+  },
+  {
+    "name": "DPadDown.png",
+    "path": "textures2/ui/Controls/PlayStationController/DPadDown.png"
+  },
+  {
+    "name": "DPadDown@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/DPadDown@2x.png"
+  },
+  {
+    "name": "DPadDown@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/DPadDown@3x.png"
+  },
+  {
+    "name": "DPadLeft.png",
+    "path": "textures2/ui/Controls/PlayStationController/DPadLeft.png"
+  },
+  {
+    "name": "DPadLeft@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/DPadLeft@2x.png"
+  },
+  {
+    "name": "DPadLeft@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/DPadLeft@3x.png"
+  },
+  {
+    "name": "DPadRight.png",
+    "path": "textures2/ui/Controls/PlayStationController/DPadRight.png"
+  },
+  {
+    "name": "DPadRight@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/DPadRight@2x.png"
+  },
+  {
+    "name": "DPadRight@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/DPadRight@3x.png"
+  },
+  {
+    "name": "DPadUp.png",
+    "path": "textures2/ui/Controls/PlayStationController/DPadUp.png"
+  },
+  {
+    "name": "DPadUp@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/DPadUp@2x.png"
+  },
+  {
+    "name": "DPadUp@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/DPadUp@3x.png"
+  },
+  {
+    "name": "Thumbstick1.png",
+    "path": "textures2/ui/Controls/PlayStationController/Thumbstick1.png"
+  },
+  {
+    "name": "Thumbstick1@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/Thumbstick1@2x.png"
+  },
+  {
+    "name": "Thumbstick1@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/Thumbstick1@3x.png"
+  },
+  {
+    "name": "Thumbstick2.png",
+    "path": "textures2/ui/Controls/PlayStationController/Thumbstick2.png"
+  },
+  {
+    "name": "Thumbstick2@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/Thumbstick2@2x.png"
+  },
+  {
+    "name": "Thumbstick2@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/Thumbstick2@3x.png"
+  },
+  {
+    "name": "ButtonOptions.png",
+    "path": "textures2/ui/Controls/PlayStationController/PS4/ButtonOptions.png"
+  },
+  {
+    "name": "ButtonOptions@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/PS4/ButtonOptions@2x.png"
+  },
+  {
+    "name": "ButtonOptions@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/PS4/ButtonOptions@3x.png"
+  },
+  {
+    "name": "ButtonShare.png",
+    "path": "textures2/ui/Controls/PlayStationController/PS4/ButtonShare.png"
+  },
+  {
+    "name": "ButtonShare@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/PS4/ButtonShare@2x.png"
+  },
+  {
+    "name": "ButtonShare@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/PS4/ButtonShare@3x.png"
+  },
+  {
+    "name": "ButtonTouchpad.png",
+    "path": "textures2/ui/Controls/PlayStationController/PS4/ButtonTouchpad.png"
+  },
+  {
+    "name": "ButtonTouchpad@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/PS4/ButtonTouchpad@2x.png"
+  },
+  {
+    "name": "ButtonTouchpad@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/PS4/ButtonTouchpad@3x.png"
+  },
+  {
+    "name": "ButtonOptions.png",
+    "path": "textures2/ui/Controls/PlayStationController/PS5/ButtonOptions.png"
+  },
+  {
+    "name": "ButtonOptions@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/PS5/ButtonOptions@2x.png"
+  },
+  {
+    "name": "ButtonOptions@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/PS5/ButtonOptions@3x.png"
+  },
+  {
+    "name": "ButtonShare.png",
+    "path": "textures2/ui/Controls/PlayStationController/PS5/ButtonShare.png"
+  },
+  {
+    "name": "ButtonShare@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/PS5/ButtonShare@2x.png"
+  },
+  {
+    "name": "ButtonShare@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/PS5/ButtonShare@3x.png"
+  },
+  {
+    "name": "ButtonTouchpad.png",
+    "path": "textures2/ui/Controls/PlayStationController/PS5/ButtonTouchpad.png"
+  },
+  {
+    "name": "ButtonTouchpad@2x.png",
+    "path": "textures2/ui/Controls/PlayStationController/PS5/ButtonTouchpad@2x.png"
+  },
+  {
+    "name": "ButtonTouchpad@3x.png",
+    "path": "textures2/ui/Controls/PlayStationController/PS5/ButtonTouchpad@3x.png"
+  },
+  {
+    "name": "ButtonA.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonA.png"
+  },
+  {
+    "name": "ButtonA@2x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonA@2x.png"
+  },
+  {
+    "name": "ButtonA@3x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonA@3x.png"
+  },
+  {
+    "name": "ButtonB.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonB.png"
+  },
+  {
+    "name": "ButtonB@2x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonB@2x.png"
+  },
+  {
+    "name": "ButtonB@3x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonB@3x.png"
+  },
+  {
+    "name": "ButtonLB.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonLB.png"
+  },
+  {
+    "name": "ButtonLB@2x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonLB@2x.png"
+  },
+  {
+    "name": "ButtonLB@3x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonLB@3x.png"
+  },
+  {
+    "name": "ButtonLS.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonLS.png"
+  },
+  {
+    "name": "ButtonLS@2x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonLS@2x.png"
+  },
+  {
+    "name": "ButtonLS@3x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonLS@3x.png"
+  },
+  {
+    "name": "ButtonLT.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonLT.png"
+  },
+  {
+    "name": "ButtonLT@2x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonLT@2x.png"
+  },
+  {
+    "name": "ButtonLT@3x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonLT@3x.png"
+  },
+  {
+    "name": "ButtonRB.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonRB.png"
+  },
+  {
+    "name": "ButtonRB@2x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonRB@2x.png"
+  },
+  {
+    "name": "ButtonRB@3x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonRB@3x.png"
+  },
+  {
+    "name": "ButtonRS.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonRS.png"
+  },
+  {
+    "name": "ButtonRS@2x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonRS@2x.png"
+  },
+  {
+    "name": "ButtonRS@3x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonRS@3x.png"
+  },
+  {
+    "name": "ButtonRT.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonRT.png"
+  },
+  {
+    "name": "ButtonRT@2x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonRT@2x.png"
+  },
+  {
+    "name": "ButtonRT@3x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonRT@3x.png"
+  },
+  {
+    "name": "ButtonSelect.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonSelect.png"
+  },
+  {
+    "name": "ButtonSelect@2x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonSelect@2x.png"
+  },
+  {
+    "name": "ButtonSelect@3x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonSelect@3x.png"
+  },
+  {
+    "name": "ButtonStart.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonStart.png"
+  },
+  {
+    "name": "ButtonStart@2x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonStart@2x.png"
+  },
+  {
+    "name": "ButtonStart@3x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonStart@3x.png"
+  },
+  {
+    "name": "ButtonX.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonX.png"
+  },
+  {
+    "name": "ButtonX@2x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonX@2x.png"
+  },
+  {
+    "name": "ButtonX@3x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonX@3x.png"
+  },
+  {
+    "name": "ButtonY.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonY.png"
+  },
+  {
+    "name": "ButtonY@2x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonY@2x.png"
+  },
+  {
+    "name": "ButtonY@3x.png",
+    "path": "textures2/ui/Controls/XboxController/ButtonY@3x.png"
+  },
+  {
+    "name": "DPadDown.png",
+    "path": "textures2/ui/Controls/XboxController/DPadDown.png"
+  },
+  {
+    "name": "DPadDown@2x.png",
+    "path": "textures2/ui/Controls/XboxController/DPadDown@2x.png"
+  },
+  {
+    "name": "DPadDown@3x.png",
+    "path": "textures2/ui/Controls/XboxController/DPadDown@3x.png"
+  },
+  {
+    "name": "DPadLeft.png",
+    "path": "textures2/ui/Controls/XboxController/DPadLeft.png"
+  },
+  {
+    "name": "DPadLeft@2x.png",
+    "path": "textures2/ui/Controls/XboxController/DPadLeft@2x.png"
+  },
+  {
+    "name": "DPadLeft@3x.png",
+    "path": "textures2/ui/Controls/XboxController/DPadLeft@3x.png"
+  },
+  {
+    "name": "DPadRight.png",
+    "path": "textures2/ui/Controls/XboxController/DPadRight.png"
+  },
+  {
+    "name": "DPadRight@2x.png",
+    "path": "textures2/ui/Controls/XboxController/DPadRight@2x.png"
+  },
+  {
+    "name": "DPadRight@3x.png",
+    "path": "textures2/ui/Controls/XboxController/DPadRight@3x.png"
+  },
+  {
+    "name": "DPadUp.png",
+    "path": "textures2/ui/Controls/XboxController/DPadUp.png"
+  },
+  {
+    "name": "DPadUp@2x.png",
+    "path": "textures2/ui/Controls/XboxController/DPadUp@2x.png"
+  },
+  {
+    "name": "DPadUp@3x.png",
+    "path": "textures2/ui/Controls/XboxController/DPadUp@3x.png"
+  },
+  {
+    "name": "Thumbstick1.png",
+    "path": "textures2/ui/Controls/XboxController/Thumbstick1.png"
+  },
+  {
+    "name": "Thumbstick1@2x.png",
+    "path": "textures2/ui/Controls/XboxController/Thumbstick1@2x.png"
+  },
+  {
+    "name": "Thumbstick1@3x.png",
+    "path": "textures2/ui/Controls/XboxController/Thumbstick1@3x.png"
+  },
+  {
+    "name": "Thumbstick2.png",
+    "path": "textures2/ui/Controls/XboxController/Thumbstick2.png"
+  },
+  {
+    "name": "Thumbstick2@2x.png",
+    "path": "textures2/ui/Controls/XboxController/Thumbstick2@2x.png"
+  },
+  {
+    "name": "Thumbstick2@3x.png",
+    "path": "textures2/ui/Controls/XboxController/Thumbstick2@3x.png"
+  },
+  {
+    "name": "BackgroundGlow.png",
+    "path": "textures2/ui/InGameMenu/BackgroundGlow.png"
+  },
+  {
+    "name": "BackgroundGlow@2x.png",
+    "path": "textures2/ui/InGameMenu/BackgroundGlow@2x.png"
+  },
+  {
+    "name": "BackgroundGlow@3x.png",
+    "path": "textures2/ui/InGameMenu/BackgroundGlow@3x.png"
+  },
+  {
+    "name": "CircleCutout.png",
+    "path": "textures2/ui/InGameMenu/CircleCutout.png"
+  },
+  {
+    "name": "GenericController.png",
+    "path": "textures2/ui/InGameMenu/GenericController.png"
+  },
+  {
+    "name": "GenericController@2x.png",
+    "path": "textures2/ui/InGameMenu/GenericController@2x.png"
+  },
+  {
+    "name": "QuarterCircle.png",
+    "path": "textures2/ui/InGameMenu/QuarterCircle.png"
+  },
+  {
+    "name": "ScrollBottom.png",
+    "path": "textures2/ui/InGameMenu/ScrollBottom.png"
+  },
+  {
+    "name": "ScrollBottom@2x.png",
+    "path": "textures2/ui/InGameMenu/ScrollBottom@2x.png"
+  },
+  {
+    "name": "ScrollBottom@3x.png",
+    "path": "textures2/ui/InGameMenu/ScrollBottom@3x.png"
+  },
+  {
+    "name": "ScrollMiddle.png",
+    "path": "textures2/ui/InGameMenu/ScrollMiddle.png"
+  },
+  {
+    "name": "ScrollMiddle@2x.png",
+    "path": "textures2/ui/InGameMenu/ScrollMiddle@2x.png"
+  },
+  {
+    "name": "ScrollMiddle@3x.png",
+    "path": "textures2/ui/InGameMenu/ScrollMiddle@3x.png"
+  },
+  {
+    "name": "ScrollTop.png",
+    "path": "textures2/ui/InGameMenu/ScrollTop.png"
+  },
+  {
+    "name": "ScrollTop@2x.png",
+    "path": "textures2/ui/InGameMenu/ScrollTop@2x.png"
+  },
+  {
+    "name": "ScrollTop@3x.png",
+    "path": "textures2/ui/InGameMenu/ScrollTop@3x.png"
+  },
+  {
+    "name": "WhiteSquare.png",
+    "path": "textures2/ui/InGameMenu/WhiteSquare.png"
+  },
+  {
+    "name": "XboxController.png",
+    "path": "textures2/ui/InGameMenu/XboxController.png"
+  },
+  {
+    "name": "XboxController@2x.png",
+    "path": "textures2/ui/InGameMenu/XboxController@2x.png"
+  },
+  {
+    "name": "BackgroundDark.png",
+    "path": "textures2/ui/LoadingScreen/BackgroundDark.png"
+  },
+  {
+    "name": "BackgroundLight.png",
+    "path": "textures2/ui/LoadingScreen/BackgroundLight.png"
+  },
+  {
+    "name": "LoadingSpinner.png",
+    "path": "textures2/ui/LoadingScreen/LoadingSpinner.png"
+  },
+  {
+    "name": "glow_nine_slice.png",
+    "path": "textures2/ui/Lobby/Buttons/glow_nine_slice.png"
+  },
+  {
+    "name": "more_nine_slice_button.png",
+    "path": "textures2/ui/Lobby/Buttons/more_nine_slice_button.png"
+  },
+  {
+    "name": "nine_slice_button.png",
+    "path": "textures2/ui/Lobby/Buttons/nine_slice_button.png"
+  },
+  {
+    "name": "scroll_button.png",
+    "path": "textures2/ui/Lobby/Buttons/scroll_button.png"
+  },
+  {
+    "name": "scroll_down.png",
+    "path": "textures2/ui/Lobby/Buttons/scroll_down.png"
+  },
+  {
+    "name": "scroll_left.png",
+    "path": "textures2/ui/Lobby/Buttons/scroll_left.png"
+  },
+  {
+    "name": "scroll_right.png",
+    "path": "textures2/ui/Lobby/Buttons/scroll_right.png"
+  },
+  {
+    "name": "scroll_up.png",
+    "path": "textures2/ui/Lobby/Buttons/scroll_up.png"
+  },
+  {
+    "name": "back_icon.png",
+    "path": "textures2/ui/Lobby/Icons/back_icon.png"
+  },
+  {
+    "name": "text-color-picker.png",
+    "path": "textures2/ui/Moments/text-color-picker.png"
+  },
+  {
+    "name": "text-color-picker@2x.png",
+    "path": "textures2/ui/Moments/text-color-picker@2x.png"
+  },
+  {
+    "name": "text-color-picker@3x.png",
+    "path": "textures2/ui/Moments/text-color-picker@3x.png"
+  },
+  {
+    "name": "crying-large.png",
+    "path": "textures2/ui/Moments/Reactions/crying-large.png"
+  },
+  {
+    "name": "crying-large@2x.png",
+    "path": "textures2/ui/Moments/Reactions/crying-large@2x.png"
+  },
+  {
+    "name": "crying-large@3x.png",
+    "path": "textures2/ui/Moments/Reactions/crying-large@3x.png"
+  },
+  {
+    "name": "crying-medium.png",
+    "path": "textures2/ui/Moments/Reactions/crying-medium.png"
+  },
+  {
+    "name": "crying-medium@2x.png",
+    "path": "textures2/ui/Moments/Reactions/crying-medium@2x.png"
+  },
+  {
+    "name": "crying-medium@3x.png",
+    "path": "textures2/ui/Moments/Reactions/crying-medium@3x.png"
+  },
+  {
+    "name": "crying-small.png",
+    "path": "textures2/ui/Moments/Reactions/crying-small.png"
+  },
+  {
+    "name": "crying-small@2x.png",
+    "path": "textures2/ui/Moments/Reactions/crying-small@2x.png"
+  },
+  {
+    "name": "crying-small@3x.png",
+    "path": "textures2/ui/Moments/Reactions/crying-small@3x.png"
+  },
+  {
+    "name": "crying-xsmall.png",
+    "path": "textures2/ui/Moments/Reactions/crying-xsmall.png"
+  },
+  {
+    "name": "crying-xsmall@2x.png",
+    "path": "textures2/ui/Moments/Reactions/crying-xsmall@2x.png"
+  },
+  {
+    "name": "crying-xsmall@3x.png",
+    "path": "textures2/ui/Moments/Reactions/crying-xsmall@3x.png"
+  },
+  {
+    "name": "fire-large.png",
+    "path": "textures2/ui/Moments/Reactions/fire-large.png"
+  },
+  {
+    "name": "fire-large@2x.png",
+    "path": "textures2/ui/Moments/Reactions/fire-large@2x.png"
+  },
+  {
+    "name": "fire-large@3x.png",
+    "path": "textures2/ui/Moments/Reactions/fire-large@3x.png"
+  },
+  {
+    "name": "fire-medium.png",
+    "path": "textures2/ui/Moments/Reactions/fire-medium.png"
+  },
+  {
+    "name": "fire-medium@2x.png",
+    "path": "textures2/ui/Moments/Reactions/fire-medium@2x.png"
+  },
+  {
+    "name": "fire-medium@3x.png",
+    "path": "textures2/ui/Moments/Reactions/fire-medium@3x.png"
+  },
+  {
+    "name": "fire-small.png",
+    "path": "textures2/ui/Moments/Reactions/fire-small.png"
+  },
+  {
+    "name": "fire-small@2x.png",
+    "path": "textures2/ui/Moments/Reactions/fire-small@2x.png"
+  },
+  {
+    "name": "fire-small@3x.png",
+    "path": "textures2/ui/Moments/Reactions/fire-small@3x.png"
+  },
+  {
+    "name": "fire-xsmall.png",
+    "path": "textures2/ui/Moments/Reactions/fire-xsmall.png"
+  },
+  {
+    "name": "fire-xsmall@2x.png",
+    "path": "textures2/ui/Moments/Reactions/fire-xsmall@2x.png"
+  },
+  {
+    "name": "fire-xsmall@3x.png",
+    "path": "textures2/ui/Moments/Reactions/fire-xsmall@3x.png"
+  },
+  {
+    "name": "heart-large.png",
+    "path": "textures2/ui/Moments/Reactions/heart-large.png"
+  },
+  {
+    "name": "heart-large@2x.png",
+    "path": "textures2/ui/Moments/Reactions/heart-large@2x.png"
+  },
+  {
+    "name": "heart-large@3x.png",
+    "path": "textures2/ui/Moments/Reactions/heart-large@3x.png"
+  },
+  {
+    "name": "heart-medium.png",
+    "path": "textures2/ui/Moments/Reactions/heart-medium.png"
+  },
+  {
+    "name": "heart-medium@2x.png",
+    "path": "textures2/ui/Moments/Reactions/heart-medium@2x.png"
+  },
+  {
+    "name": "heart-medium@3x.png",
+    "path": "textures2/ui/Moments/Reactions/heart-medium@3x.png"
+  },
+  {
+    "name": "heart-small.png",
+    "path": "textures2/ui/Moments/Reactions/heart-small.png"
+  },
+  {
+    "name": "heart-small@2x.png",
+    "path": "textures2/ui/Moments/Reactions/heart-small@2x.png"
+  },
+  {
+    "name": "heart-small@3x.png",
+    "path": "textures2/ui/Moments/Reactions/heart-small@3x.png"
+  },
+  {
+    "name": "heart-xsmall.png",
+    "path": "textures2/ui/Moments/Reactions/heart-xsmall.png"
+  },
+  {
+    "name": "heart-xsmall@2x.png",
+    "path": "textures2/ui/Moments/Reactions/heart-xsmall@2x.png"
+  },
+  {
+    "name": "heart-xsmall@3x.png",
+    "path": "textures2/ui/Moments/Reactions/heart-xsmall@3x.png"
+  },
+  {
+    "name": "laugh-joy-large.png",
+    "path": "textures2/ui/Moments/Reactions/laugh-joy-large.png"
+  },
+  {
+    "name": "laugh-joy-large@2x.png",
+    "path": "textures2/ui/Moments/Reactions/laugh-joy-large@2x.png"
+  },
+  {
+    "name": "laugh-joy-large@3x.png",
+    "path": "textures2/ui/Moments/Reactions/laugh-joy-large@3x.png"
+  },
+  {
+    "name": "laugh-joy-medium.png",
+    "path": "textures2/ui/Moments/Reactions/laugh-joy-medium.png"
+  },
+  {
+    "name": "laugh-joy-medium@2x.png",
+    "path": "textures2/ui/Moments/Reactions/laugh-joy-medium@2x.png"
+  },
+  {
+    "name": "laugh-joy-medium@3x.png",
+    "path": "textures2/ui/Moments/Reactions/laugh-joy-medium@3x.png"
+  },
+  {
+    "name": "laugh-joy-small.png",
+    "path": "textures2/ui/Moments/Reactions/laugh-joy-small.png"
+  },
+  {
+    "name": "laugh-joy-small@2x.png",
+    "path": "textures2/ui/Moments/Reactions/laugh-joy-small@2x.png"
+  },
+  {
+    "name": "laugh-joy-small@3x.png",
+    "path": "textures2/ui/Moments/Reactions/laugh-joy-small@3x.png"
+  },
+  {
+    "name": "laugh-joy-xsmall.png",
+    "path": "textures2/ui/Moments/Reactions/laugh-joy-xsmall.png"
+  },
+  {
+    "name": "laugh-joy-xsmall@2x.png",
+    "path": "textures2/ui/Moments/Reactions/laugh-joy-xsmall@2x.png"
+  },
+  {
+    "name": "laugh-joy-xsmall@3x.png",
+    "path": "textures2/ui/Moments/Reactions/laugh-joy-xsmall@3x.png"
+  },
+  {
+    "name": "skull-large.png",
+    "path": "textures2/ui/Moments/Reactions/skull-large.png"
+  },
+  {
+    "name": "skull-large@2x.png",
+    "path": "textures2/ui/Moments/Reactions/skull-large@2x.png"
+  },
+  {
+    "name": "skull-large@3x.png",
+    "path": "textures2/ui/Moments/Reactions/skull-large@3x.png"
+  },
+  {
+    "name": "skull-medium.png",
+    "path": "textures2/ui/Moments/Reactions/skull-medium.png"
+  },
+  {
+    "name": "skull-medium@2x.png",
+    "path": "textures2/ui/Moments/Reactions/skull-medium@2x.png"
+  },
+  {
+    "name": "skull-medium@3x.png",
+    "path": "textures2/ui/Moments/Reactions/skull-medium@3x.png"
+  },
+  {
+    "name": "skull-small.png",
+    "path": "textures2/ui/Moments/Reactions/skull-small.png"
+  },
+  {
+    "name": "skull-small@2x.png",
+    "path": "textures2/ui/Moments/Reactions/skull-small@2x.png"
+  },
+  {
+    "name": "skull-small@3x.png",
+    "path": "textures2/ui/Moments/Reactions/skull-small@3x.png"
+  },
+  {
+    "name": "skull-xsmall.png",
+    "path": "textures2/ui/Moments/Reactions/skull-xsmall.png"
+  },
+  {
+    "name": "skull-xsmall@2x.png",
+    "path": "textures2/ui/Moments/Reactions/skull-xsmall@2x.png"
+  },
+  {
+    "name": "skull-xsmall@3x.png",
+    "path": "textures2/ui/Moments/Reactions/skull-xsmall@3x.png"
+  },
+  {
+    "name": "thumbs-up-large.png",
+    "path": "textures2/ui/Moments/Reactions/thumbs-up-large.png"
+  },
+  {
+    "name": "thumbs-up-large@2x.png",
+    "path": "textures2/ui/Moments/Reactions/thumbs-up-large@2x.png"
+  },
+  {
+    "name": "thumbs-up-large@3x.png",
+    "path": "textures2/ui/Moments/Reactions/thumbs-up-large@3x.png"
+  },
+  {
+    "name": "thumbs-up-medium.png",
+    "path": "textures2/ui/Moments/Reactions/thumbs-up-medium.png"
+  },
+  {
+    "name": "thumbs-up-medium@2x.png",
+    "path": "textures2/ui/Moments/Reactions/thumbs-up-medium@2x.png"
+  },
+  {
+    "name": "thumbs-up-medium@3x.png",
+    "path": "textures2/ui/Moments/Reactions/thumbs-up-medium@3x.png"
+  },
+  {
+    "name": "thumbs-up-small.png",
+    "path": "textures2/ui/Moments/Reactions/thumbs-up-small.png"
+  },
+  {
+    "name": "thumbs-up-small@2x.png",
+    "path": "textures2/ui/Moments/Reactions/thumbs-up-small@2x.png"
+  },
+  {
+    "name": "thumbs-up-small@3x.png",
+    "path": "textures2/ui/Moments/Reactions/thumbs-up-small@3x.png"
+  },
+  {
+    "name": "thumbs-up-xsmall.png",
+    "path": "textures2/ui/Moments/Reactions/thumbs-up-xsmall.png"
+  },
+  {
+    "name": "thumbs-up-xsmall@2x.png",
+    "path": "textures2/ui/Moments/Reactions/thumbs-up-xsmall@2x.png"
+  },
+  {
+    "name": "thumbs-up-xsmall@3x.png",
+    "path": "textures2/ui/Moments/Reactions/thumbs-up-xsmall@3x.png"
+  },
+  {
+    "name": "wow-large.png",
+    "path": "textures2/ui/Moments/Reactions/wow-large.png"
+  },
+  {
+    "name": "wow-large@2x.png",
+    "path": "textures2/ui/Moments/Reactions/wow-large@2x.png"
+  },
+  {
+    "name": "wow-large@3x.png",
+    "path": "textures2/ui/Moments/Reactions/wow-large@3x.png"
+  },
+  {
+    "name": "wow-medium.png",
+    "path": "textures2/ui/Moments/Reactions/wow-medium.png"
+  },
+  {
+    "name": "wow-medium@2x.png",
+    "path": "textures2/ui/Moments/Reactions/wow-medium@2x.png"
+  },
+  {
+    "name": "wow-medium@3x.png",
+    "path": "textures2/ui/Moments/Reactions/wow-medium@3x.png"
+  },
+  {
+    "name": "wow-small.png",
+    "path": "textures2/ui/Moments/Reactions/wow-small.png"
+  },
+  {
+    "name": "wow-small@2x.png",
+    "path": "textures2/ui/Moments/Reactions/wow-small@2x.png"
+  },
+  {
+    "name": "wow-small@3x.png",
+    "path": "textures2/ui/Moments/Reactions/wow-small@3x.png"
+  },
+  {
+    "name": "wow-xsmall.png",
+    "path": "textures2/ui/Moments/Reactions/wow-xsmall.png"
+  },
+  {
+    "name": "wow-xsmall@2x.png",
+    "path": "textures2/ui/Moments/Reactions/wow-xsmall@2x.png"
+  },
+  {
+    "name": "wow-xsmall@3x.png",
+    "path": "textures2/ui/Moments/Reactions/wow-xsmall@3x.png"
+  },
+  {
+    "name": "crying.png",
+    "path": "textures2/ui/Moments/Reactions/Animated/crying.png"
+  },
+  {
+    "name": "fire.png",
+    "path": "textures2/ui/Moments/Reactions/Animated/fire.png"
+  },
+  {
+    "name": "heart.png",
+    "path": "textures2/ui/Moments/Reactions/Animated/heart.png"
+  },
+  {
+    "name": "laugh-joy.png",
+    "path": "textures2/ui/Moments/Reactions/Animated/laugh-joy.png"
+  },
+  {
+    "name": "skull.png",
+    "path": "textures2/ui/Moments/Reactions/Animated/skull.png"
+  },
+  {
+    "name": "thumbs-up.png",
+    "path": "textures2/ui/Moments/Reactions/Animated/thumbs-up.png"
+  },
+  {
+    "name": "wow.png",
+    "path": "textures2/ui/Moments/Reactions/Animated/wow.png"
+  },
+  {
+    "name": "Accept.png",
+    "path": "textures2/ui/PlayerList/Accept.png"
+  },
+  {
+    "name": "Accept@2x.png",
+    "path": "textures2/ui/PlayerList/Accept@2x.png"
+  },
+  {
+    "name": "Accept@3x.png",
+    "path": "textures2/ui/PlayerList/Accept@3x.png"
+  },
+  {
+    "name": "AcceptButton.png",
+    "path": "textures2/ui/PlayerList/AcceptButton.png"
+  },
+  {
+    "name": "AddFriend.png",
+    "path": "textures2/ui/PlayerList/AddFriend.png"
+  },
+  {
+    "name": "AddFriend@2x.png",
+    "path": "textures2/ui/PlayerList/AddFriend@2x.png"
+  },
+  {
+    "name": "AddFriend@3x.png",
+    "path": "textures2/ui/PlayerList/AddFriend@3x.png"
+  },
+  {
+    "name": "AdminIcon.png",
+    "path": "textures2/ui/PlayerList/AdminIcon.png"
+  },
+  {
+    "name": "AdminIcon@2x.png",
+    "path": "textures2/ui/PlayerList/AdminIcon@2x.png"
+  },
+  {
+    "name": "AdminIcon@3x.png",
+    "path": "textures2/ui/PlayerList/AdminIcon@3x.png"
+  },
+  {
+    "name": "AvatarBackground.png",
+    "path": "textures2/ui/PlayerList/AvatarBackground.png"
+  },
+  {
+    "name": "AvatarBackground@2x.png",
+    "path": "textures2/ui/PlayerList/AvatarBackground@2x.png"
+  },
+  {
+    "name": "AvatarBackground@3x.png",
+    "path": "textures2/ui/PlayerList/AvatarBackground@3x.png"
+  },
+  {
+    "name": "Block.png",
+    "path": "textures2/ui/PlayerList/Block.png"
+  },
+  {
+    "name": "Block@2x.png",
+    "path": "textures2/ui/PlayerList/Block@2x.png"
+  },
+  {
+    "name": "Block@3x.png",
+    "path": "textures2/ui/PlayerList/Block@3x.png"
+  },
+  {
+    "name": "BlockedIcon.png",
+    "path": "textures2/ui/PlayerList/BlockedIcon.png"
+  },
+  {
+    "name": "CharacterImageBackground.png",
+    "path": "textures2/ui/PlayerList/CharacterImageBackground.png"
+  },
+  {
+    "name": "Clear.png",
+    "path": "textures2/ui/PlayerList/Clear.png"
+  },
+  {
+    "name": "Clear@2x.png",
+    "path": "textures2/ui/PlayerList/Clear@2x.png"
+  },
+  {
+    "name": "Clear@3x.png",
+    "path": "textures2/ui/PlayerList/Clear@3x.png"
+  },
+  {
+    "name": "developer.png",
+    "path": "textures2/ui/PlayerList/developer.png"
+  },
+  {
+    "name": "developer@2x.png",
+    "path": "textures2/ui/PlayerList/developer@2x.png"
+  },
+  {
+    "name": "developer@3x.png",
+    "path": "textures2/ui/PlayerList/developer@3x.png"
+  },
+  {
+    "name": "FollowingIcon.png",
+    "path": "textures2/ui/PlayerList/FollowingIcon.png"
+  },
+  {
+    "name": "FollowingIcon@2x.png",
+    "path": "textures2/ui/PlayerList/FollowingIcon@2x.png"
+  },
+  {
+    "name": "FollowingIcon@3x.png",
+    "path": "textures2/ui/PlayerList/FollowingIcon@3x.png"
+  },
+  {
+    "name": "FriendIcon.png",
+    "path": "textures2/ui/PlayerList/FriendIcon.png"
+  },
+  {
+    "name": "FriendIcon@2x.png",
+    "path": "textures2/ui/PlayerList/FriendIcon@2x.png"
+  },
+  {
+    "name": "FriendIcon@3x.png",
+    "path": "textures2/ui/PlayerList/FriendIcon@3x.png"
+  },
+  {
+    "name": "NewAvatarBackground.png",
+    "path": "textures2/ui/PlayerList/NewAvatarBackground.png"
+  },
+  {
+    "name": "NewAvatarBackground@2x.png",
+    "path": "textures2/ui/PlayerList/NewAvatarBackground@2x.png"
+  },
+  {
+    "name": "NewAvatarBackground@3x.png",
+    "path": "textures2/ui/PlayerList/NewAvatarBackground@3x.png"
+  },
+  {
+    "name": "NewFollowing.png",
+    "path": "textures2/ui/PlayerList/NewFollowing.png"
+  },
+  {
+    "name": "NewFollowing@2x.png",
+    "path": "textures2/ui/PlayerList/NewFollowing@2x.png"
+  },
+  {
+    "name": "NewFollowing@3x.png",
+    "path": "textures2/ui/PlayerList/NewFollowing@3x.png"
+  },
+  {
+    "name": "NotificationOff.png",
+    "path": "textures2/ui/PlayerList/NotificationOff.png"
+  },
+  {
+    "name": "NotificationOff@2x.png",
+    "path": "textures2/ui/PlayerList/NotificationOff@2x.png"
+  },
+  {
+    "name": "NotificationOff@3x.png",
+    "path": "textures2/ui/PlayerList/NotificationOff@3x.png"
+  },
+  {
+    "name": "NotificationOn.png",
+    "path": "textures2/ui/PlayerList/NotificationOn.png"
+  },
+  {
+    "name": "NotificationOn@2x.png",
+    "path": "textures2/ui/PlayerList/NotificationOn@2x.png"
+  },
+  {
+    "name": "NotificationOn@3x.png",
+    "path": "textures2/ui/PlayerList/NotificationOn@3x.png"
+  },
+  {
+    "name": "OwnerIcon.png",
+    "path": "textures2/ui/PlayerList/OwnerIcon.png"
+  },
+  {
+    "name": "OwnerIcon@2x.png",
+    "path": "textures2/ui/PlayerList/OwnerIcon@2x.png"
+  },
+  {
+    "name": "OwnerIcon@3x.png",
+    "path": "textures2/ui/PlayerList/OwnerIcon@3x.png"
+  },
+  {
+    "name": "PremiumIcon.png",
+    "path": "textures2/ui/PlayerList/PremiumIcon.png"
+  },
+  {
+    "name": "PremiumIcon@2x.png",
+    "path": "textures2/ui/PlayerList/PremiumIcon@2x.png"
+  },
+  {
+    "name": "PremiumIcon@3x.png",
+    "path": "textures2/ui/PlayerList/PremiumIcon@3x.png"
+  },
+  {
+    "name": "Report.png",
+    "path": "textures2/ui/PlayerList/Report.png"
+  },
+  {
+    "name": "Report@2x.png",
+    "path": "textures2/ui/PlayerList/Report@2x.png"
+  },
+  {
+    "name": "Report@3x.png",
+    "path": "textures2/ui/PlayerList/Report@3x.png"
+  },
+  {
+    "name": "SelectOn.png",
+    "path": "textures2/ui/PlayerList/SelectOn.png"
+  },
+  {
+    "name": "SelectOn@2x.png",
+    "path": "textures2/ui/PlayerList/SelectOn@2x.png"
+  },
+  {
+    "name": "SelectOn@3x.png",
+    "path": "textures2/ui/PlayerList/SelectOn@3x.png"
+  },
+  {
+    "name": "StarIcon.png",
+    "path": "textures2/ui/PlayerList/StarIcon.png"
+  },
+  {
+    "name": "StarIcon@2x.png",
+    "path": "textures2/ui/PlayerList/StarIcon@2x.png"
+  },
+  {
+    "name": "StarIcon@3x.png",
+    "path": "textures2/ui/PlayerList/StarIcon@3x.png"
+  },
+  {
+    "name": "TileShadowMissingTop.png",
+    "path": "textures2/ui/PlayerList/TileShadowMissingTop.png"
+  },
+  {
+    "name": "UnFriend.png",
+    "path": "textures2/ui/PlayerList/UnFriend.png"
+  },
+  {
+    "name": "UnFriend@2x.png",
+    "path": "textures2/ui/PlayerList/UnFriend@2x.png"
+  },
+  {
+    "name": "UnFriend@3x.png",
+    "path": "textures2/ui/PlayerList/UnFriend@3x.png"
+  },
+  {
+    "name": "ViewAvatar.png",
+    "path": "textures2/ui/PlayerList/ViewAvatar.png"
+  },
+  {
+    "name": "ViewAvatar@2x.png",
+    "path": "textures2/ui/PlayerList/ViewAvatar@2x.png"
+  },
+  {
+    "name": "ViewAvatar@3x.png",
+    "path": "textures2/ui/PlayerList/ViewAvatar@3x.png"
+  },
+  {
+    "name": "DropDown.png",
+    "path": "textures2/ui/Settings/DropDown/DropDown.png"
+  },
+  {
+    "name": "DropDown@2x.png",
+    "path": "textures2/ui/Settings/DropDown/DropDown@2x.png"
+  },
+  {
+    "name": "AButtonDark.png",
+    "path": "textures2/ui/Settings/Help/AButtonDark.png"
+  },
+  {
+    "name": "AButtonDark@2x.png",
+    "path": "textures2/ui/Settings/Help/AButtonDark@2x.png"
+  },
+  {
+    "name": "AButtonLight.png",
+    "path": "textures2/ui/Settings/Help/AButtonLight.png"
+  },
+  {
+    "name": "AButtonLight@2x.png",
+    "path": "textures2/ui/Settings/Help/AButtonLight@2x.png"
+  },
+  {
+    "name": "AButtonLightSmall.png",
+    "path": "textures2/ui/Settings/Help/AButtonLightSmall.png"
+  },
+  {
+    "name": "BButtonDark.png",
+    "path": "textures2/ui/Settings/Help/BButtonDark.png"
+  },
+  {
+    "name": "BButtonDark@2x.png",
+    "path": "textures2/ui/Settings/Help/BButtonDark@2x.png"
+  },
+  {
+    "name": "BButtonLight.png",
+    "path": "textures2/ui/Settings/Help/BButtonLight.png"
+  },
+  {
+    "name": "BButtonLight@2x.png",
+    "path": "textures2/ui/Settings/Help/BButtonLight@2x.png"
+  },
+  {
+    "name": "EscapeIcon.png",
+    "path": "textures2/ui/Settings/Help/EscapeIcon.png"
+  },
+  {
+    "name": "GenericController.png",
+    "path": "textures2/ui/Settings/Help/GenericController.png"
+  },
+  {
+    "name": "GenericController@2x.png",
+    "path": "textures2/ui/Settings/Help/GenericController@2x.png"
+  },
+  {
+    "name": "LeaveIcon.png",
+    "path": "textures2/ui/Settings/Help/LeaveIcon.png"
+  },
+  {
+    "name": "PlatformController.png",
+    "path": "textures2/ui/Settings/Help/PlatformController.png"
+  },
+  {
+    "name": "PlatformController@2x.png",
+    "path": "textures2/ui/Settings/Help/PlatformController@2x.png"
+  },
+  {
+    "name": "ResetIcon.png",
+    "path": "textures2/ui/Settings/Help/ResetIcon.png"
+  },
+  {
+    "name": "RotateCameraGesture.png",
+    "path": "textures2/ui/Settings/Help/RotateCameraGesture.png"
+  },
+  {
+    "name": "UseToolGesture.png",
+    "path": "textures2/ui/Settings/Help/UseToolGesture.png"
+  },
+  {
+    "name": "XboxController.png",
+    "path": "textures2/ui/Settings/Help/XboxController.png"
+  },
+  {
+    "name": "XboxController@2x.png",
+    "path": "textures2/ui/Settings/Help/XboxController@2x.png"
+  },
+  {
+    "name": "XButtonDark.png",
+    "path": "textures2/ui/Settings/Help/XButtonDark.png"
+  },
+  {
+    "name": "XButtonDark@2x.png",
+    "path": "textures2/ui/Settings/Help/XButtonDark@2x.png"
+  },
+  {
+    "name": "XButtonLight.png",
+    "path": "textures2/ui/Settings/Help/XButtonLight.png"
+  },
+  {
+    "name": "XButtonLight@2x.png",
+    "path": "textures2/ui/Settings/Help/XButtonLight@2x.png"
+  },
+  {
+    "name": "YButtonDark.png",
+    "path": "textures2/ui/Settings/Help/YButtonDark.png"
+  },
+  {
+    "name": "YButtonDark@2x.png",
+    "path": "textures2/ui/Settings/Help/YButtonDark@2x.png"
+  },
+  {
+    "name": "YButtonLight.png",
+    "path": "textures2/ui/Settings/Help/YButtonLight.png"
+  },
+  {
+    "name": "YButtonLight@2x.png",
+    "path": "textures2/ui/Settings/Help/YButtonLight@2x.png"
+  },
+  {
+    "name": "ZoomGesture.png",
+    "path": "textures2/ui/Settings/Help/ZoomGesture.png"
+  },
+  {
+    "name": "artAssets_DownArrow.png",
+    "path": "textures2/ui/Settings/LeaveGame/artAssets_DownArrow.png"
+  },
+  {
+    "name": "artAssets_DownArrow@2x.png",
+    "path": "textures2/ui/Settings/LeaveGame/artAssets_DownArrow@2x.png"
+  },
+  {
+    "name": "artAssets_DownArrow@3x.png",
+    "path": "textures2/ui/Settings/LeaveGame/artAssets_DownArrow@3x.png"
+  },
+  {
+    "name": "Button_1080.png",
+    "path": "textures2/ui/Settings/LeaveGame/Button_1080.png"
+  },
+  {
+    "name": "gr-item selector-8px corner.png",
+    "path": "textures2/ui/Settings/LeaveGame/gr-item selector-8px corner.png"
+  },
+  {
+    "name": "playernumber_strokeStyle.png",
+    "path": "textures2/ui/Settings/LeaveGame/playernumber_strokeStyle.png"
+  },
+  {
+    "name": "playernumber_strokeStyle@2x.png",
+    "path": "textures2/ui/Settings/LeaveGame/playernumber_strokeStyle@2x.png"
+  },
+  {
+    "name": "playernumber_strokeStyle@3x.png",
+    "path": "textures2/ui/Settings/LeaveGame/playernumber_strokeStyle@3x.png"
+  },
+  {
+    "name": "selectorWithIcon.png",
+    "path": "textures2/ui/Settings/LeaveGame/selectorWithIcon.png"
+  },
+  {
+    "name": "selectorWithIcon@2x.png",
+    "path": "textures2/ui/Settings/LeaveGame/selectorWithIcon@2x.png"
+  },
+  {
+    "name": "selectorWithIcon@3x.png",
+    "path": "textures2/ui/Settings/LeaveGame/selectorWithIcon@3x.png"
+  },
+  {
+    "name": "thumb_strokeStyle.png",
+    "path": "textures2/ui/Settings/LeaveGame/thumb_strokeStyle.png"
+  },
+  {
+    "name": "thumb_strokeStyle@2x.png",
+    "path": "textures2/ui/Settings/LeaveGame/thumb_strokeStyle@2x.png"
+  },
+  {
+    "name": "thumb_strokeStyle@3x.png",
+    "path": "textures2/ui/Settings/LeaveGame/thumb_strokeStyle@3x.png"
+  },
+  {
+    "name": "MenuBackground.png",
+    "path": "textures2/ui/Settings/MenuBarAssets/MenuBackground.png"
+  },
+  {
+    "name": "MenuButton.png",
+    "path": "textures2/ui/Settings/MenuBarAssets/MenuButton.png"
+  },
+  {
+    "name": "MenuButton@2x.png",
+    "path": "textures2/ui/Settings/MenuBarAssets/MenuButton@2x.png"
+  },
+  {
+    "name": "MenuButtonSelected.png",
+    "path": "textures2/ui/Settings/MenuBarAssets/MenuButtonSelected.png"
+  },
+  {
+    "name": "MenuButtonSelected@2x.png",
+    "path": "textures2/ui/Settings/MenuBarAssets/MenuButtonSelected@2x.png"
+  },
+  {
+    "name": "MenuSelection.png",
+    "path": "textures2/ui/Settings/MenuBarAssets/MenuSelection.png"
+  },
+  {
+    "name": "MenuSelection@2x.png",
+    "path": "textures2/ui/Settings/MenuBarAssets/MenuSelection@2x.png"
+  },
+  {
+    "name": "CaptureTab.png",
+    "path": "textures2/ui/Settings/MenuBarIcons/CaptureTab.png"
+  },
+  {
+    "name": "CaptureTab@2x.png",
+    "path": "textures2/ui/Settings/MenuBarIcons/CaptureTab@2x.png"
+  },
+  {
+    "name": "GameSettingsTab.png",
+    "path": "textures2/ui/Settings/MenuBarIcons/GameSettingsTab.png"
+  },
+  {
+    "name": "GameSettingsTab@2x.png",
+    "path": "textures2/ui/Settings/MenuBarIcons/GameSettingsTab@2x.png"
+  },
+  {
+    "name": "HelpTab.png",
+    "path": "textures2/ui/Settings/MenuBarIcons/HelpTab.png"
+  },
+  {
+    "name": "HelpTab@2x.png",
+    "path": "textures2/ui/Settings/MenuBarIcons/HelpTab@2x.png"
+  },
+  {
+    "name": "HomeTab.png",
+    "path": "textures2/ui/Settings/MenuBarIcons/HomeTab.png"
+  },
+  {
+    "name": "HomeTab@2x.png",
+    "path": "textures2/ui/Settings/MenuBarIcons/HomeTab@2x.png"
+  },
+  {
+    "name": "PlayersTabIcon.png",
+    "path": "textures2/ui/Settings/MenuBarIcons/PlayersTabIcon.png"
+  },
+  {
+    "name": "PlayersTabIcon@2x.png",
+    "path": "textures2/ui/Settings/MenuBarIcons/PlayersTabIcon@2x.png"
+  },
+  {
+    "name": "RecordTab.png",
+    "path": "textures2/ui/Settings/MenuBarIcons/RecordTab.png"
+  },
+  {
+    "name": "RecordTab@2x.png",
+    "path": "textures2/ui/Settings/MenuBarIcons/RecordTab@2x.png"
+  },
+  {
+    "name": "ReportAbuseTab.png",
+    "path": "textures2/ui/Settings/MenuBarIcons/ReportAbuseTab.png"
+  },
+  {
+    "name": "ReportAbuseTab@2x.png",
+    "path": "textures2/ui/Settings/MenuBarIcons/ReportAbuseTab@2x.png"
+  },
+  {
+    "name": "AddFriendIcon.png",
+    "path": "textures2/ui/Settings/Players/AddFriendIcon.png"
+  },
+  {
+    "name": "AddFriendIcon@2x.png",
+    "path": "textures2/ui/Settings/Players/AddFriendIcon@2x.png"
+  },
+  {
+    "name": "Blocked.png",
+    "path": "textures2/ui/Settings/Players/Blocked.png"
+  },
+  {
+    "name": "Blocked@2x.png",
+    "path": "textures2/ui/Settings/Players/Blocked@2x.png"
+  },
+  {
+    "name": "Blocked@3x.png",
+    "path": "textures2/ui/Settings/Players/Blocked@3x.png"
+  },
+  {
+    "name": "BlockIcon.png",
+    "path": "textures2/ui/Settings/Players/BlockIcon.png"
+  },
+  {
+    "name": "BlockIcon@2x.png",
+    "path": "textures2/ui/Settings/Players/BlockIcon@2x.png"
+  },
+  {
+    "name": "BlockIcon@3x.png",
+    "path": "textures2/ui/Settings/Players/BlockIcon@3x.png"
+  },
+  {
+    "name": "FriendIcon.png",
+    "path": "textures2/ui/Settings/Players/FriendIcon.png"
+  },
+  {
+    "name": "FriendIcon@2x.png",
+    "path": "textures2/ui/Settings/Players/FriendIcon@2x.png"
+  },
+  {
+    "name": "Muted.png",
+    "path": "textures2/ui/Settings/Players/Muted.png"
+  },
+  {
+    "name": "Muted@2x.png",
+    "path": "textures2/ui/Settings/Players/Muted@2x.png"
+  },
+  {
+    "name": "Muted@3x.png",
+    "path": "textures2/ui/Settings/Players/Muted@3x.png"
+  },
+  {
+    "name": "ReportFlagIcon.png",
+    "path": "textures2/ui/Settings/Players/ReportFlagIcon.png"
+  },
+  {
+    "name": "ReportFlagIcon@2x.png",
+    "path": "textures2/ui/Settings/Players/ReportFlagIcon@2x.png"
+  },
+  {
+    "name": "Unmute.png",
+    "path": "textures2/ui/Settings/Players/Unmute.png"
+  },
+  {
+    "name": "Unmute@2x.png",
+    "path": "textures2/ui/Settings/Players/Unmute@2x.png"
+  },
+  {
+    "name": "Unmute@3x.png",
+    "path": "textures2/ui/Settings/Players/Unmute@3x.png"
+  },
+  {
+    "name": "Unmuted-White.png",
+    "path": "textures2/ui/Settings/Players/Unmuted-White.png"
+  },
+  {
+    "name": "Unmuted-White@2x.png",
+    "path": "textures2/ui/Settings/Players/Unmuted-White@2x.png"
+  },
+  {
+    "name": "Unmuted-White@3x.png",
+    "path": "textures2/ui/Settings/Players/Unmuted-White@3x.png"
+  },
+  {
+    "name": "Alert.png",
+    "path": "textures2/ui/Settings/Radial/Alert.png"
+  },
+  {
+    "name": "Alert@2x.png",
+    "path": "textures2/ui/Settings/Radial/Alert@2x.png"
+  },
+  {
+    "name": "Backpack.png",
+    "path": "textures2/ui/Settings/Radial/Backpack.png"
+  },
+  {
+    "name": "Backpack@2x.png",
+    "path": "textures2/ui/Settings/Radial/Backpack@2x.png"
+  },
+  {
+    "name": "Bottom.png",
+    "path": "textures2/ui/Settings/Radial/Bottom.png"
+  },
+  {
+    "name": "BottomLeft.png",
+    "path": "textures2/ui/Settings/Radial/BottomLeft.png"
+  },
+  {
+    "name": "BottomLeftSelected.png",
+    "path": "textures2/ui/Settings/Radial/BottomLeftSelected.png"
+  },
+  {
+    "name": "BottomRight.png",
+    "path": "textures2/ui/Settings/Radial/BottomRight.png"
+  },
+  {
+    "name": "BottomRightSelected.png",
+    "path": "textures2/ui/Settings/Radial/BottomRightSelected.png"
+  },
+  {
+    "name": "BottomSelected.png",
+    "path": "textures2/ui/Settings/Radial/BottomSelected.png"
+  },
+  {
+    "name": "Chat.png",
+    "path": "textures2/ui/Settings/Radial/Chat.png"
+  },
+  {
+    "name": "Chat@2x.png",
+    "path": "textures2/ui/Settings/Radial/Chat@2x.png"
+  },
+  {
+    "name": "EmptyBottom.png",
+    "path": "textures2/ui/Settings/Radial/EmptyBottom.png"
+  },
+  {
+    "name": "EmptyBottomLeft.png",
+    "path": "textures2/ui/Settings/Radial/EmptyBottomLeft.png"
+  },
+  {
+    "name": "EmptyBottomRight.png",
+    "path": "textures2/ui/Settings/Radial/EmptyBottomRight.png"
+  },
+  {
+    "name": "EmptyTop.png",
+    "path": "textures2/ui/Settings/Radial/EmptyTop.png"
+  },
+  {
+    "name": "EmptyTopLeft.png",
+    "path": "textures2/ui/Settings/Radial/EmptyTopLeft.png"
+  },
+  {
+    "name": "EmptyTopRight.png",
+    "path": "textures2/ui/Settings/Radial/EmptyTopRight.png"
+  },
+  {
+    "name": "Leave.png",
+    "path": "textures2/ui/Settings/Radial/Leave.png"
+  },
+  {
+    "name": "Leave@2x.png",
+    "path": "textures2/ui/Settings/Radial/Leave@2x.png"
+  },
+  {
+    "name": "Menu.png",
+    "path": "textures2/ui/Settings/Radial/Menu.png"
+  },
+  {
+    "name": "Menu@2x.png",
+    "path": "textures2/ui/Settings/Radial/Menu@2x.png"
+  },
+  {
+    "name": "PlayerList.png",
+    "path": "textures2/ui/Settings/Radial/PlayerList.png"
+  },
+  {
+    "name": "PlayerList@2x.png",
+    "path": "textures2/ui/Settings/Radial/PlayerList@2x.png"
+  },
+  {
+    "name": "RadialLabel.png",
+    "path": "textures2/ui/Settings/Radial/RadialLabel.png"
+  },
+  {
+    "name": "RadialLabel@2x.png",
+    "path": "textures2/ui/Settings/Radial/RadialLabel@2x.png"
+  },
+  {
+    "name": "Top.png",
+    "path": "textures2/ui/Settings/Radial/Top.png"
+  },
+  {
+    "name": "TopLeft.png",
+    "path": "textures2/ui/Settings/Radial/TopLeft.png"
+  },
+  {
+    "name": "TopLeftSelected.png",
+    "path": "textures2/ui/Settings/Radial/TopLeftSelected.png"
+  },
+  {
+    "name": "TopRight.png",
+    "path": "textures2/ui/Settings/Radial/TopRight.png"
+  },
+  {
+    "name": "TopRightSelected.png",
+    "path": "textures2/ui/Settings/Radial/TopRightSelected.png"
+  },
+  {
+    "name": "TopSelected.png",
+    "path": "textures2/ui/Settings/Radial/TopSelected.png"
+  },
+  {
+    "name": "icons.png",
+    "path": "textures2/ui/Settings/ShareGame/icons.png"
+  },
+  {
+    "name": "icons@2x.png",
+    "path": "textures2/ui/Settings/ShareGame/icons@2x.png"
+  },
+  {
+    "name": "icons@3x.png",
+    "path": "textures2/ui/Settings/ShareGame/icons@3x.png"
+  },
+  {
+    "name": "BarLeft.png",
+    "path": "textures2/ui/Settings/Slider/BarLeft.png"
+  },
+  {
+    "name": "BarLeft@2x.png",
+    "path": "textures2/ui/Settings/Slider/BarLeft@2x.png"
+  },
+  {
+    "name": "BarRight.png",
+    "path": "textures2/ui/Settings/Slider/BarRight.png"
+  },
+  {
+    "name": "BarRight@2x.png",
+    "path": "textures2/ui/Settings/Slider/BarRight@2x.png"
+  },
+  {
+    "name": "Left.png",
+    "path": "textures2/ui/Settings/Slider/Left.png"
+  },
+  {
+    "name": "Left@2x.png",
+    "path": "textures2/ui/Settings/Slider/Left@2x.png"
+  },
+  {
+    "name": "Less.png",
+    "path": "textures2/ui/Settings/Slider/Less.png"
+  },
+  {
+    "name": "More.png",
+    "path": "textures2/ui/Settings/Slider/More.png"
+  },
+  {
+    "name": "Right.png",
+    "path": "textures2/ui/Settings/Slider/Right.png"
+  },
+  {
+    "name": "Right@2x.png",
+    "path": "textures2/ui/Settings/Slider/Right@2x.png"
+  },
+  {
+    "name": "SelectedBarLeft.png",
+    "path": "textures2/ui/Settings/Slider/SelectedBarLeft.png"
+  },
+  {
+    "name": "SelectedBarLeft@2x.png",
+    "path": "textures2/ui/Settings/Slider/SelectedBarLeft@2x.png"
+  },
+  {
+    "name": "SelectedBarRight.png",
+    "path": "textures2/ui/Settings/Slider/SelectedBarRight.png"
+  },
+  {
+    "name": "SelectedBarRight@2x.png",
+    "path": "textures2/ui/Settings/Slider/SelectedBarRight@2x.png"
+  },
+  {
+    "name": "SpeedBar.png",
+    "path": "textures2/ui/Vehicle/SpeedBar.png"
+  },
+  {
+    "name": "SpeedBar@2x.png",
+    "path": "textures2/ui/Vehicle/SpeedBar@2x.png"
+  },
+  {
+    "name": "SpeedBarBKG.png",
+    "path": "textures2/ui/Vehicle/SpeedBarBKG.png"
+  },
+  {
+    "name": "SpeedBarBKG@2x.png",
+    "path": "textures2/ui/Vehicle/SpeedBarBKG@2x.png"
+  },
+  {
+    "name": "SpeedBarEmpty.png",
+    "path": "textures2/ui/Vehicle/SpeedBarEmpty.png"
+  },
+  {
+    "name": "SpeedBarEmpty@2x.png",
+    "path": "textures2/ui/Vehicle/SpeedBarEmpty@2x.png"
+  },
+  {
+    "name": "cursorArrow.png",
+    "path": "textures2/ui/VirtualCursor/cursorArrow.png"
+  },
+  {
+    "name": "cursorArrow@2x.png",
+    "path": "textures2/ui/VirtualCursor/cursorArrow@2x.png"
+  },
+  {
+    "name": "cursorArrow@3x.png",
+    "path": "textures2/ui/VirtualCursor/cursorArrow@3x.png"
+  },
+  {
+    "name": "cursorDefault.png",
+    "path": "textures2/ui/VirtualCursor/cursorDefault.png"
+  },
+  {
+    "name": "cursorDefault@2x.png",
+    "path": "textures2/ui/VirtualCursor/cursorDefault@2x.png"
+  },
+  {
+    "name": "cursorDefault@3x.png",
+    "path": "textures2/ui/VirtualCursor/cursorDefault@3x.png"
+  },
+  {
+    "name": "cursorHover.png",
+    "path": "textures2/ui/VirtualCursor/cursorHover.png"
+  },
+  {
+    "name": "cursorHover@2x.png",
+    "path": "textures2/ui/VirtualCursor/cursorHover@2x.png"
+  },
+  {
+    "name": "cursorHover@3x.png",
+    "path": "textures2/ui/VirtualCursor/cursorHover@3x.png"
+  },
+  {
+    "name": "cursorPressed.png",
+    "path": "textures2/ui/VirtualCursor/cursorPressed.png"
+  },
+  {
+    "name": "cursorPressed@2x.png",
+    "path": "textures2/ui/VirtualCursor/cursorPressed@2x.png"
+  },
+  {
+    "name": "cursorPressed@3x.png",
+    "path": "textures2/ui/VirtualCursor/cursorPressed@3x.png"
+  },
+  {
+    "name": "button.png",
+    "path": "textures2/ui/VR/button.png"
+  },
+  {
+    "name": "buttonActive.png",
+    "path": "textures2/ui/VR/buttonActive.png"
+  },
+  {
+    "name": "buttonBackground.png",
+    "path": "textures2/ui/VR/buttonBackground.png"
+  },
+  {
+    "name": "buttonHover.png",
+    "path": "textures2/ui/VR/buttonHover.png"
+  },
+  {
+    "name": "buttonSelected.png",
+    "path": "textures2/ui/VR/buttonSelected.png"
+  },
+  {
+    "name": "chat.png",
+    "path": "textures2/ui/VR/chat.png"
+  },
+  {
+    "name": "circleWhite.png",
+    "path": "textures2/ui/VR/circleWhite.png"
+  },
+  {
+    "name": "closeButtonPadded.png",
+    "path": "textures2/ui/VR/closeButtonPadded.png"
+  },
+  {
+    "name": "edgeBlur.png",
+    "path": "textures2/ui/VR/edgeBlur.png"
+  },
+  {
+    "name": "hamburger.png",
+    "path": "textures2/ui/VR/hamburger.png"
+  },
+  {
+    "name": "hoverPopupLeft.png",
+    "path": "textures2/ui/VR/hoverPopupLeft.png"
+  },
+  {
+    "name": "hoverPopupMid.png",
+    "path": "textures2/ui/VR/hoverPopupMid.png"
+  },
+  {
+    "name": "hoverPopupRight.png",
+    "path": "textures2/ui/VR/hoverPopupRight.png"
+  },
+  {
+    "name": "notifications.png",
+    "path": "textures2/ui/VR/notifications.png"
+  },
+  {
+    "name": "notifier_glow.png",
+    "path": "textures2/ui/VR/notifier_glow.png"
+  },
+  {
+    "name": "recenter.png",
+    "path": "textures2/ui/VR/recenter.png"
+  },
+  {
+    "name": "recenterFrame.png",
+    "path": "textures2/ui/VR/recenterFrame.png"
+  },
+  {
+    "name": "rectBackground.png",
+    "path": "textures2/ui/VR/rectBackground.png"
+  },
+  {
+    "name": "rectBackgroundWhite.png",
+    "path": "textures2/ui/VR/rectBackgroundWhite.png"
+  },
+  {
+    "name": "toggle2D.png",
+    "path": "textures2/ui/VR/toggle2D.png"
+  },
+  {
+    "name": "VRPointerDiscBlue.png",
+    "path": "textures2/ui/VR/VRPointerDiscBlue.png"
+  },
+  {
+    "name": "VRPointerDiscRed.png",
+    "path": "textures2/ui/VR/VRPointerDiscRed.png"
+  },
+  {
+    "name": "SliceActive.png",
+    "path": "textures2/ui/VR/Radial/SliceActive.png"
+  },
+  {
+    "name": "SliceBackground.png",
+    "path": "textures2/ui/VR/Radial/SliceBackground.png"
+  },
+  {
+    "name": "SliceDisabled.png",
+    "path": "textures2/ui/VR/Radial/SliceDisabled.png"
+  },
+  {
+    "name": "2DUI.png",
+    "path": "textures2/ui/VR/Radial/Icons/2DUI.png"
+  },
+  {
+    "name": "Backpack.png",
+    "path": "textures2/ui/VR/Radial/Icons/Backpack.png"
+  },
+  {
+    "name": "Recenter.png",
+    "path": "textures2/ui/VR/Radial/Icons/Recenter.png"
+  },
+  {
+    "name": "CameraToast9Slice.png",
+    "path": "textures2/ui/Camera/CameraToast9Slice.png"
+  },
+  {
+    "name": "CameraToastIcon.png",
+    "path": "textures2/ui/Camera/CameraToastIcon.png"
+  },
+  {
+    "name": "Chat.png",
+    "path": "textures2/ui/Chat/Chat.png"
+  },
+  {
+    "name": "Chat@2x.png",
+    "path": "textures2/ui/Chat/Chat@2x.png"
+  },
+  {
+    "name": "ChatDown.png",
+    "path": "textures2/ui/Chat/ChatDown.png"
+  },
+  {
+    "name": "ChatDown@2x.png",
+    "path": "textures2/ui/Chat/ChatDown@2x.png"
+  },
+  {
+    "name": "ChatDownFlip.png",
+    "path": "textures2/ui/Chat/ChatDownFlip.png"
+  },
+  {
+    "name": "ChatDownFlip@2x.png",
+    "path": "textures2/ui/Chat/ChatDownFlip@2x.png"
+  },
+  {
+    "name": "ChatFlip.png",
+    "path": "textures2/ui/Chat/ChatFlip.png"
+  },
+  {
+    "name": "ChatFlip@2x.png",
+    "path": "textures2/ui/Chat/ChatFlip@2x.png"
+  },
+  {
+    "name": "MessageCounter.png",
+    "path": "textures2/ui/Chat/MessageCounter.png"
+  },
+  {
+    "name": "MessageCounter@2x.png",
+    "path": "textures2/ui/Chat/MessageCounter@2x.png"
+  },
+  {
+    "name": "ToggleChat.png",
+    "path": "textures2/ui/Chat/ToggleChat.png"
+  },
+  {
+    "name": "ToggleChat@2x.png",
+    "path": "textures2/ui/Chat/ToggleChat@2x.png"
+  },
+  {
+    "name": "ToggleChatDown.png",
+    "path": "textures2/ui/Chat/ToggleChatDown.png"
+  },
+  {
+    "name": "ToggleChatDown@2x.png",
+    "path": "textures2/ui/Chat/ToggleChatDown@2x.png"
+  },
+  {
+    "name": "ToggleChatDownFlip.png",
+    "path": "textures2/ui/Chat/ToggleChatDownFlip.png"
+  },
+  {
+    "name": "ToggleChatDownFlip@2x.png",
+    "path": "textures2/ui/Chat/ToggleChatDownFlip@2x.png"
+  },
+  {
+    "name": "ToggleChatFlip.png",
+    "path": "textures2/ui/Chat/ToggleChatFlip.png"
+  },
+  {
+    "name": "ToggleChatFlip@2x.png",
+    "path": "textures2/ui/Chat/ToggleChatFlip@2x.png"
+  },
+  {
+    "name": "VRChatBackground.png",
+    "path": "textures2/ui/Chat/VRChatBackground.png"
+  },
+  {
+    "name": "EmotesIcon.png",
+    "path": "textures2/ui/Emotes/EmotesIcon.png"
+  },
+  {
+    "name": "EmotesIcon@2x.png",
+    "path": "textures2/ui/Emotes/EmotesIcon@2x.png"
+  },
+  {
+    "name": "EmotesIcon@3x.png",
+    "path": "textures2/ui/Emotes/EmotesIcon@3x.png"
+  },
+  {
+    "name": "EmotesRadialIcon.png",
+    "path": "textures2/ui/Emotes/EmotesRadialIcon.png"
+  },
+  {
+    "name": "EmotesRadialIcon@2x.png",
+    "path": "textures2/ui/Emotes/EmotesRadialIcon@2x.png"
+  },
+  {
+    "name": "EmotesRadialIcon@3x.png",
+    "path": "textures2/ui/Emotes/EmotesRadialIcon@3x.png"
+  },
+  {
+    "name": "ErrorIcon.png",
+    "path": "textures2/ui/Emotes/ErrorIcon.png"
+  },
+  {
+    "name": "ErrorIcon@2x.png",
+    "path": "textures2/ui/Emotes/ErrorIcon@2x.png"
+  },
+  {
+    "name": "ErrorIcon@3x.png",
+    "path": "textures2/ui/Emotes/ErrorIcon@3x.png"
+  },
+  {
+    "name": "OrangeHighlight.png",
+    "path": "textures2/ui/Emotes/Editor/Large/OrangeHighlight.png"
+  },
+  {
+    "name": "OrangeHighlight@2x.png",
+    "path": "textures2/ui/Emotes/Editor/Large/OrangeHighlight@2x.png"
+  },
+  {
+    "name": "OrangeHighlight@3x.png",
+    "path": "textures2/ui/Emotes/Editor/Large/OrangeHighlight@3x.png"
+  },
+  {
+    "name": "Wheel.png",
+    "path": "textures2/ui/Emotes/Editor/Large/Wheel.png"
+  },
+  {
+    "name": "Wheel@2x.png",
+    "path": "textures2/ui/Emotes/Editor/Large/Wheel@2x.png"
+  },
+  {
+    "name": "Wheel@3x.png",
+    "path": "textures2/ui/Emotes/Editor/Large/Wheel@3x.png"
+  },
+  {
+    "name": "OrangeHighlight.png",
+    "path": "textures2/ui/Emotes/Editor/Small/OrangeHighlight.png"
+  },
+  {
+    "name": "OrangeHighlight@2x.png",
+    "path": "textures2/ui/Emotes/Editor/Small/OrangeHighlight@2x.png"
+  },
+  {
+    "name": "OrangeHighlight@3x.png",
+    "path": "textures2/ui/Emotes/Editor/Small/OrangeHighlight@3x.png"
+  },
+  {
+    "name": "Wheel.png",
+    "path": "textures2/ui/Emotes/Editor/Small/Wheel.png"
+  },
+  {
+    "name": "Wheel@2x.png",
+    "path": "textures2/ui/Emotes/Editor/Small/Wheel@2x.png"
+  },
+  {
+    "name": "Wheel@3x.png",
+    "path": "textures2/ui/Emotes/Editor/Small/Wheel@3x.png"
+  },
+  {
+    "name": "OrangeHighlight.png",
+    "path": "textures2/ui/Emotes/Editor/TenFoot/OrangeHighlight.png"
+  },
+  {
+    "name": "OrangeHighlight@2x.png",
+    "path": "textures2/ui/Emotes/Editor/TenFoot/OrangeHighlight@2x.png"
+  },
+  {
+    "name": "OrangeHighlight@3x.png",
+    "path": "textures2/ui/Emotes/Editor/TenFoot/OrangeHighlight@3x.png"
+  },
+  {
+    "name": "Wheel.png",
+    "path": "textures2/ui/Emotes/Editor/TenFoot/Wheel.png"
+  },
+  {
+    "name": "Wheel@2x.png",
+    "path": "textures2/ui/Emotes/Editor/TenFoot/Wheel@2x.png"
+  },
+  {
+    "name": "Wheel@3x.png",
+    "path": "textures2/ui/Emotes/Editor/TenFoot/Wheel@3x.png"
+  },
+  {
+    "name": "CircleBackground.png",
+    "path": "textures2/ui/Emotes/Large/CircleBackground.png"
+  },
+  {
+    "name": "CircleBackground@2x.png",
+    "path": "textures2/ui/Emotes/Large/CircleBackground@2x.png"
+  },
+  {
+    "name": "CircleBackground@3x.png",
+    "path": "textures2/ui/Emotes/Large/CircleBackground@3x.png"
+  },
+  {
+    "name": "SegmentedCircle.png",
+    "path": "textures2/ui/Emotes/Large/SegmentedCircle.png"
+  },
+  {
+    "name": "SegmentedCircle@2x.png",
+    "path": "textures2/ui/Emotes/Large/SegmentedCircle@2x.png"
+  },
+  {
+    "name": "SegmentedCircle@3x.png",
+    "path": "textures2/ui/Emotes/Large/SegmentedCircle@3x.png"
+  },
+  {
+    "name": "SelectedGradient.png",
+    "path": "textures2/ui/Emotes/Large/SelectedGradient.png"
+  },
+  {
+    "name": "SelectedGradient@2x.png",
+    "path": "textures2/ui/Emotes/Large/SelectedGradient@2x.png"
+  },
+  {
+    "name": "SelectedGradient@3x.png",
+    "path": "textures2/ui/Emotes/Large/SelectedGradient@3x.png"
+  },
+  {
+    "name": "SelectedLine.png",
+    "path": "textures2/ui/Emotes/Large/SelectedLine.png"
+  },
+  {
+    "name": "SelectedLine@2x.png",
+    "path": "textures2/ui/Emotes/Large/SelectedLine@2x.png"
+  },
+  {
+    "name": "SelectedLine@3x.png",
+    "path": "textures2/ui/Emotes/Large/SelectedLine@3x.png"
+  },
+  {
+    "name": "CircleBackground.png",
+    "path": "textures2/ui/Emotes/Small/CircleBackground.png"
+  },
+  {
+    "name": "CircleBackground@2x.png",
+    "path": "textures2/ui/Emotes/Small/CircleBackground@2x.png"
+  },
+  {
+    "name": "CircleBackground@3x.png",
+    "path": "textures2/ui/Emotes/Small/CircleBackground@3x.png"
+  },
+  {
+    "name": "SegmentedCircle.png",
+    "path": "textures2/ui/Emotes/Small/SegmentedCircle.png"
+  },
+  {
+    "name": "SegmentedCircle@2x.png",
+    "path": "textures2/ui/Emotes/Small/SegmentedCircle@2x.png"
+  },
+  {
+    "name": "SegmentedCircle@3x.png",
+    "path": "textures2/ui/Emotes/Small/SegmentedCircle@3x.png"
+  },
+  {
+    "name": "SelectedGradient.png",
+    "path": "textures2/ui/Emotes/Small/SelectedGradient.png"
+  },
+  {
+    "name": "SelectedGradient@2x.png",
+    "path": "textures2/ui/Emotes/Small/SelectedGradient@2x.png"
+  },
+  {
+    "name": "SelectedGradient@3x.png",
+    "path": "textures2/ui/Emotes/Small/SelectedGradient@3x.png"
+  },
+  {
+    "name": "SelectedLine.png",
+    "path": "textures2/ui/Emotes/Small/SelectedLine.png"
+  },
+  {
+    "name": "SelectedLine@2x.png",
+    "path": "textures2/ui/Emotes/Small/SelectedLine@2x.png"
+  },
+  {
+    "name": "SelectedLine@3x.png",
+    "path": "textures2/ui/Emotes/Small/SelectedLine@3x.png"
+  },
+  {
+    "name": "CircleBackground.png",
+    "path": "textures2/ui/Emotes/TenFoot/CircleBackground.png"
+  },
+  {
+    "name": "CircleBackground@2x.png",
+    "path": "textures2/ui/Emotes/TenFoot/CircleBackground@2x.png"
+  },
+  {
+    "name": "CircleBackground@3x.png",
+    "path": "textures2/ui/Emotes/TenFoot/CircleBackground@3x.png"
+  },
+  {
+    "name": "SegmentedCircle.png",
+    "path": "textures2/ui/Emotes/TenFoot/SegmentedCircle.png"
+  },
+  {
+    "name": "SegmentedCircle@2x.png",
+    "path": "textures2/ui/Emotes/TenFoot/SegmentedCircle@2x.png"
+  },
+  {
+    "name": "SegmentedCircle@3x.png",
+    "path": "textures2/ui/Emotes/TenFoot/SegmentedCircle@3x.png"
+  },
+  {
+    "name": "SelectedGradient.png",
+    "path": "textures2/ui/Emotes/TenFoot/SelectedGradient.png"
+  },
+  {
+    "name": "SelectedGradient@2x.png",
+    "path": "textures2/ui/Emotes/TenFoot/SelectedGradient@2x.png"
+  },
+  {
+    "name": "SelectedGradient@3x.png",
+    "path": "textures2/ui/Emotes/TenFoot/SelectedGradient@3x.png"
+  },
+  {
+    "name": "SelectedLine.png",
+    "path": "textures2/ui/Emotes/TenFoot/SelectedLine.png"
+  },
+  {
+    "name": "SelectedLine@2x.png",
+    "path": "textures2/ui/Emotes/TenFoot/SelectedLine@2x.png"
+  },
+  {
+    "name": "SelectedLine@3x.png",
+    "path": "textures2/ui/Emotes/TenFoot/SelectedLine@3x.png"
+  },
+  {
+    "name": "PrimaryButton.png",
+    "path": "textures2/ui/ErrorPrompt/PrimaryButton.png"
+  },
+  {
+    "name": "PrimaryButton@2x.png",
+    "path": "textures2/ui/ErrorPrompt/PrimaryButton@2x.png"
+  },
+  {
+    "name": "PrimaryButton@3x.png",
+    "path": "textures2/ui/ErrorPrompt/PrimaryButton@3x.png"
+  },
+  {
+    "name": "SecondaryButton.png",
+    "path": "textures2/ui/ErrorPrompt/SecondaryButton.png"
+  },
+  {
+    "name": "SecondaryButton@2x.png",
+    "path": "textures2/ui/ErrorPrompt/SecondaryButton@2x.png"
+  },
+  {
+    "name": "SecondaryButton@3x.png",
+    "path": "textures2/ui/ErrorPrompt/SecondaryButton@3x.png"
+  },
+  {
+    "name": "ShimmerOverlay.png",
+    "path": "textures2/ui/ErrorPrompt/ShimmerOverlay.png"
+  },
+  {
+    "name": "ShimmerOverlay@2x.png",
+    "path": "textures2/ui/ErrorPrompt/ShimmerOverlay@2x.png"
+  },
+  {
+    "name": "ShimmerOverlay@3x.png",
+    "path": "textures2/ui/ErrorPrompt/ShimmerOverlay@3x.png"
+  },
+  {
+    "name": "AimStrafeButtonPressed.png",
+    "path": "textures2/ui/Input/AimStrafeButtonPressed.png"
+  },
+  {
+    "name": "AimStrafeButtonPressed@2x.png",
+    "path": "textures2/ui/Input/AimStrafeButtonPressed@2x.png"
+  },
+  {
+    "name": "AimStrafeButtonRegular.png",
+    "path": "textures2/ui/Input/AimStrafeButtonRegular.png"
+  },
+  {
+    "name": "AimStrafeButtonRegular@2x.png",
+    "path": "textures2/ui/Input/AimStrafeButtonRegular@2x.png"
+  },
+  {
+    "name": "CrouchButtonPressed.png",
+    "path": "textures2/ui/Input/CrouchButtonPressed.png"
+  },
+  {
+    "name": "CrouchButtonPressed@2x.png",
+    "path": "textures2/ui/Input/CrouchButtonPressed@2x.png"
+  },
+  {
+    "name": "CrouchButtonRegular.png",
+    "path": "textures2/ui/Input/CrouchButtonRegular.png"
+  },
+  {
+    "name": "CrouchButtonRegular@2x.png",
+    "path": "textures2/ui/Input/CrouchButtonRegular@2x.png"
+  },
+  {
+    "name": "DashedLine.png",
+    "path": "textures2/ui/Input/DashedLine.png"
+  },
+  {
+    "name": "DashedLine90.png",
+    "path": "textures2/ui/Input/DashedLine90.png"
+  },
+  {
+    "name": "Disk_padded.png",
+    "path": "textures2/ui/Input/Disk_padded.png"
+  },
+  {
+    "name": "IntroCamera.png",
+    "path": "textures2/ui/Input/IntroCamera.png"
+  },
+  {
+    "name": "IntroCameraPinch.png",
+    "path": "textures2/ui/Input/IntroCameraPinch.png"
+  },
+  {
+    "name": "IntroMove.png",
+    "path": "textures2/ui/Input/IntroMove.png"
+  },
+  {
+    "name": "IntroMove@2x.png",
+    "path": "textures2/ui/Input/IntroMove@2x.png"
+  },
+  {
+    "name": "JumpButtonPressed.png",
+    "path": "textures2/ui/Input/JumpButtonPressed.png"
+  },
+  {
+    "name": "JumpButtonPressed@2x.png",
+    "path": "textures2/ui/Input/JumpButtonPressed@2x.png"
+  },
+  {
+    "name": "JumpButtonRegular.png",
+    "path": "textures2/ui/Input/JumpButtonRegular.png"
+  },
+  {
+    "name": "JumpButtonRegular@2x.png",
+    "path": "textures2/ui/Input/JumpButtonRegular@2x.png"
+  },
+  {
+    "name": "Ring_padded.png",
+    "path": "textures2/ui/Input/Ring_padded.png"
+  },
+  {
+    "name": "SprintButtonPressed.png",
+    "path": "textures2/ui/Input/SprintButtonPressed.png"
+  },
+  {
+    "name": "SprintButtonPressed@2x.png",
+    "path": "textures2/ui/Input/SprintButtonPressed@2x.png"
+  },
+  {
+    "name": "SprintButtonRegular.png",
+    "path": "textures2/ui/Input/SprintButtonRegular.png"
+  },
+  {
+    "name": "SprintButtonRegular@2x.png",
+    "path": "textures2/ui/Input/SprintButtonRegular@2x.png"
+  },
+  {
+    "name": "StrafeButtonPressed.png",
+    "path": "textures2/ui/Input/StrafeButtonPressed.png"
+  },
+  {
+    "name": "StrafeButtonPressed@2x.png",
+    "path": "textures2/ui/Input/StrafeButtonPressed@2x.png"
+  },
+  {
+    "name": "StrafeButtonRegular.png",
+    "path": "textures2/ui/Input/StrafeButtonRegular.png"
+  },
+  {
+    "name": "StrafeButtonRegular@2x.png",
+    "path": "textures2/ui/Input/StrafeButtonRegular@2x.png"
+  },
+  {
+    "name": "TouchControlsSheetV2.png",
+    "path": "textures2/ui/Input/TouchControlsSheetV2.png"
+  },
+  {
+    "name": "Button_outline.png",
+    "path": "textures2/ui/InspectMenu/Button_outline.png"
+  },
+  {
+    "name": "Button_outline@2x.png",
+    "path": "textures2/ui/InspectMenu/Button_outline@2x.png"
+  },
+  {
+    "name": "Button_outline@3x.png",
+    "path": "textures2/ui/InspectMenu/Button_outline@3x.png"
+  },
+  {
+    "name": "Button_white.png",
+    "path": "textures2/ui/InspectMenu/Button_white.png"
+  },
+  {
+    "name": "Button_white@2x.png",
+    "path": "textures2/ui/InspectMenu/Button_white@2x.png"
+  },
+  {
+    "name": "Button_white@3x.png",
+    "path": "textures2/ui/InspectMenu/Button_white@3x.png"
+  },
+  {
+    "name": "caret-tail-left@2x.png",
+    "path": "textures2/ui/InspectMenu/caret-tail-left@2x.png"
+  },
+  {
+    "name": "caret_tail_left.png",
+    "path": "textures2/ui/InspectMenu/caret_tail_left.png"
+  },
+  {
+    "name": "caret_tail_left@3x.png",
+    "path": "textures2/ui/InspectMenu/caret_tail_left@3x.png"
+  },
+  {
+    "name": "gr-item-selector-triangle.png",
+    "path": "textures2/ui/InspectMenu/gr-item-selector-triangle.png"
+  },
+  {
+    "name": "gr-item-selector-triangle@2x.png",
+    "path": "textures2/ui/InspectMenu/gr-item-selector-triangle@2x.png"
+  },
+  {
+    "name": "gr-item-selector-triangle@3x.png",
+    "path": "textures2/ui/InspectMenu/gr-item-selector-triangle@3x.png"
+  },
+  {
+    "name": "gr-item-selector.png",
+    "path": "textures2/ui/InspectMenu/gr-item-selector.png"
+  },
+  {
+    "name": "gr-item-selector@2x.png",
+    "path": "textures2/ui/InspectMenu/gr-item-selector@2x.png"
+  },
+  {
+    "name": "gr-item-selector@3x.png",
+    "path": "textures2/ui/InspectMenu/gr-item-selector@3x.png"
+  },
+  {
+    "name": "ico_alert_tilt.png",
+    "path": "textures2/ui/InspectMenu/ico_alert_tilt.png"
+  },
+  {
+    "name": "ico_alert_tilt@2x.png",
+    "path": "textures2/ui/InspectMenu/ico_alert_tilt@2x.png"
+  },
+  {
+    "name": "ico_alert_tilt@3x.png",
+    "path": "textures2/ui/InspectMenu/ico_alert_tilt@3x.png"
+  },
+  {
+    "name": "ico_favorite.png",
+    "path": "textures2/ui/InspectMenu/ico_favorite.png"
+  },
+  {
+    "name": "ico_favorite@2x.png",
+    "path": "textures2/ui/InspectMenu/ico_favorite@2x.png"
+  },
+  {
+    "name": "ico_favorite@3x.png",
+    "path": "textures2/ui/InspectMenu/ico_favorite@3x.png"
+  },
+  {
+    "name": "ico_favorite_off.png",
+    "path": "textures2/ui/InspectMenu/ico_favorite_off.png"
+  },
+  {
+    "name": "ico_favorite_off@2x.png",
+    "path": "textures2/ui/InspectMenu/ico_favorite_off@2x.png"
+  },
+  {
+    "name": "ico_favorite_off@3x.png",
+    "path": "textures2/ui/InspectMenu/ico_favorite_off@3x.png"
+  },
+  {
+    "name": "ico_inspect.png",
+    "path": "textures2/ui/InspectMenu/ico_inspect.png"
+  },
+  {
+    "name": "ico_inspect@2x.png",
+    "path": "textures2/ui/InspectMenu/ico_inspect@2x.png"
+  },
+  {
+    "name": "ico_inspect@3x.png",
+    "path": "textures2/ui/InspectMenu/ico_inspect@3x.png"
+  },
+  {
+    "name": "ico_isnt-wearing.png",
+    "path": "textures2/ui/InspectMenu/ico_isnt-wearing.png"
+  },
+  {
+    "name": "ico_isnt-wearing@2x.png",
+    "path": "textures2/ui/InspectMenu/ico_isnt-wearing@2x.png"
+  },
+  {
+    "name": "ico_isnt-wearing@3x.png",
+    "path": "textures2/ui/InspectMenu/ico_isnt-wearing@3x.png"
+  },
+  {
+    "name": "ico_robux.png",
+    "path": "textures2/ui/InspectMenu/ico_robux.png"
+  },
+  {
+    "name": "ico_robux@2x.png",
+    "path": "textures2/ui/InspectMenu/ico_robux@2x.png"
+  },
+  {
+    "name": "ico_robux@3x.png",
+    "path": "textures2/ui/InspectMenu/ico_robux@3x.png"
+  },
+  {
+    "name": "scroll_bar.png",
+    "path": "textures2/ui/InspectMenu/scroll_bar.png"
+  },
+  {
+    "name": "scroll_bar@2x.png",
+    "path": "textures2/ui/InspectMenu/scroll_bar@2x.png"
+  },
+  {
+    "name": "scroll_bar@3x.png",
+    "path": "textures2/ui/InspectMenu/scroll_bar@3x.png"
+  },
+  {
+    "name": "selection_regular.png",
+    "path": "textures2/ui/InspectMenu/selection_regular.png"
+  },
+  {
+    "name": "selection_regular@2x.png",
+    "path": "textures2/ui/InspectMenu/selection_regular@2x.png"
+  },
+  {
+    "name": "selection_regular@3x.png",
+    "path": "textures2/ui/InspectMenu/selection_regular@3x.png"
+  },
+  {
+    "name": "selection_rounded.png",
+    "path": "textures2/ui/InspectMenu/selection_rounded.png"
+  },
+  {
+    "name": "selection_rounded@2x.png",
+    "path": "textures2/ui/InspectMenu/selection_rounded@2x.png"
+  },
+  {
+    "name": "selection_rounded@3x.png",
+    "path": "textures2/ui/InspectMenu/selection_rounded@3x.png"
+  },
+  {
+    "name": "x.png",
+    "path": "textures2/ui/InspectMenu/x.png"
+  },
+  {
+    "name": "x@2x.png",
+    "path": "textures2/ui/InspectMenu/x@2x.png"
+  },
+  {
+    "name": "x@3x.png",
+    "path": "textures2/ui/InspectMenu/x@3x.png"
+  },
+  {
+    "name": "close_button_background.png",
+    "path": "textures2/ui/Keyboard/close_button_background.png"
+  },
+  {
+    "name": "close_button_icon.png",
+    "path": "textures2/ui/Keyboard/close_button_icon.png"
+  },
+  {
+    "name": "close_button_selection.png",
+    "path": "textures2/ui/Keyboard/close_button_selection.png"
+  },
+  {
+    "name": "key_selection_9slice.png",
+    "path": "textures2/ui/Keyboard/key_selection_9slice.png"
+  },
+  {
+    "name": "mic_icon.png",
+    "path": "textures2/ui/Keyboard/mic_icon.png"
+  },
+  {
+    "name": "Aluminium.png",
+    "path": "textures2/ui/LegacyRbxGui/Aluminium.png"
+  },
+  {
+    "name": "Asphalt.png",
+    "path": "textures2/ui/LegacyRbxGui/Asphalt.png"
+  },
+  {
+    "name": "brickSide.png",
+    "path": "textures2/ui/LegacyRbxGui/brickSide.png"
+  },
+  {
+    "name": "Cement.png",
+    "path": "textures2/ui/LegacyRbxGui/Cement.png"
+  },
+  {
+    "name": "Cinder block.png",
+    "path": "textures2/ui/LegacyRbxGui/Cinder block.png"
+  },
+  {
+    "name": "CloseButton.png",
+    "path": "textures2/ui/LegacyRbxGui/CloseButton.png"
+  },
+  {
+    "name": "ComboBoxArrow.png",
+    "path": "textures2/ui/LegacyRbxGui/ComboBoxArrow.png"
+  },
+  {
+    "name": "configIcon.png",
+    "path": "textures2/ui/LegacyRbxGui/configIcon.png"
+  },
+  {
+    "name": "Gold.png",
+    "path": "textures2/ui/LegacyRbxGui/Gold.png"
+  },
+  {
+    "name": "Granite .png",
+    "path": "textures2/ui/LegacyRbxGui/Granite .png"
+  },
+  {
+    "name": "GravelSide.png",
+    "path": "textures2/ui/LegacyRbxGui/GravelSide.png"
+  },
+  {
+    "name": "health_greenBar.png",
+    "path": "textures2/ui/LegacyRbxGui/health_greenBar.png"
+  },
+  {
+    "name": "IronSide.png",
+    "path": "textures2/ui/LegacyRbxGui/IronSide.png"
+  },
+  {
+    "name": "LogSide.png",
+    "path": "textures2/ui/LegacyRbxGui/LogSide.png"
+  },
+  {
+    "name": "M1Side.png",
+    "path": "textures2/ui/LegacyRbxGui/M1Side.png"
+  },
+  {
+    "name": "PlankSide.png",
+    "path": "textures2/ui/LegacyRbxGui/PlankSide.png"
+  },
+  {
+    "name": "PlasticBlueTop.png",
+    "path": "textures2/ui/LegacyRbxGui/PlasticBlueTop.png"
+  },
+  {
+    "name": "PlasticRedTop.png",
+    "path": "textures2/ui/LegacyRbxGui/PlasticRedTop.png"
+  },
+  {
+    "name": "popup_greenCheckCircle.png",
+    "path": "textures2/ui/LegacyRbxGui/popup_greenCheckCircle.png"
+  },
+  {
+    "name": "popup_redx.png",
+    "path": "textures2/ui/LegacyRbxGui/popup_redx.png"
+  },
+  {
+    "name": "popup_warnTriangle.png",
+    "path": "textures2/ui/LegacyRbxGui/popup_warnTriangle.png"
+  },
+  {
+    "name": "sandside.png",
+    "path": "textures2/ui/LegacyRbxGui/sandside.png"
+  },
+  {
+    "name": "scroll.png",
+    "path": "textures2/ui/LegacyRbxGui/scroll.png"
+  },
+  {
+    "name": "StoneBlockSide.png",
+    "path": "textures2/ui/LegacyRbxGui/StoneBlockSide.png"
+  },
+  {
+    "name": "x.png",
+    "path": "textures2/ui/LegacyRbxGui/x.png"
+  },
+  {
+    "name": "_preview water 03.png",
+    "path": "textures2/ui/LegacyRbxGui/_preview water 03.png"
+  },
+  {
+    "name": "buttonActive.png",
+    "path": "textures2/ui/Menu/buttonActive.png"
+  },
+  {
+    "name": "buttonBackground.png",
+    "path": "textures2/ui/Menu/buttonBackground.png"
+  },
+  {
+    "name": "buttonHover.png",
+    "path": "textures2/ui/Menu/buttonHover.png"
+  },
+  {
+    "name": "Hamburger.png",
+    "path": "textures2/ui/Menu/Hamburger.png"
+  },
+  {
+    "name": "hamburger3D.png",
+    "path": "textures2/ui/Menu/hamburger3D.png"
+  },
+  {
+    "name": "Hamburger@2x.png",
+    "path": "textures2/ui/Menu/Hamburger@2x.png"
+  },
+  {
+    "name": "HamburgerDown.png",
+    "path": "textures2/ui/Menu/HamburgerDown.png"
+  },
+  {
+    "name": "HamburgerDown@2x.png",
+    "path": "textures2/ui/Menu/HamburgerDown@2x.png"
+  },
+  {
+    "name": "hoverPopupLeft.png",
+    "path": "textures2/ui/Menu/hoverPopupLeft.png"
+  },
+  {
+    "name": "hoverPopupMid.png",
+    "path": "textures2/ui/Menu/hoverPopupMid.png"
+  },
+  {
+    "name": "hoverPopupRight.png",
+    "path": "textures2/ui/Menu/hoverPopupRight.png"
+  },
+  {
+    "name": "rectBackground.png",
+    "path": "textures2/ui/Menu/rectBackground.png"
+  },
+  {
+    "name": "rectBackgroundWhite.png",
+    "path": "textures2/ui/Menu/rectBackgroundWhite.png"
+  },
+  {
+    "name": "arrow_down.png",
+    "path": "textures2/ui/MenuBar/arrow_down.png"
+  },
+  {
+    "name": "arrow_left.png",
+    "path": "textures2/ui/MenuBar/arrow_left.png"
+  },
+  {
+    "name": "arrow_right.png",
+    "path": "textures2/ui/MenuBar/arrow_right.png"
+  },
+  {
+    "name": "arrow_up.png",
+    "path": "textures2/ui/MenuBar/arrow_up.png"
+  },
+  {
+    "name": "divider.png",
+    "path": "textures2/ui/MenuBar/divider.png"
+  },
+  {
+    "name": "dropdown-arrow.png",
+    "path": "textures2/ui/MenuBar/dropdown-arrow.png"
+  },
+  {
+    "name": "icon_chat.png",
+    "path": "textures2/ui/MenuBar/icon_chat.png"
+  },
+  {
+    "name": "icon_emote.png",
+    "path": "textures2/ui/MenuBar/icon_emote.png"
+  },
+  {
+    "name": "icon_home.png",
+    "path": "textures2/ui/MenuBar/icon_home.png"
+  },
+  {
+    "name": "icon_leaderboard.png",
+    "path": "textures2/ui/MenuBar/icon_leaderboard.png"
+  },
+  {
+    "name": "icon_leave.png",
+    "path": "textures2/ui/MenuBar/icon_leave.png"
+  },
+  {
+    "name": "icon_leave_highlighted.png",
+    "path": "textures2/ui/MenuBar/icon_leave_highlighted.png"
+  },
+  {
+    "name": "icon_maximize.png",
+    "path": "textures2/ui/MenuBar/icon_maximize.png"
+  },
+  {
+    "name": "icon_menu.png",
+    "path": "textures2/ui/MenuBar/icon_menu.png"
+  },
+  {
+    "name": "icon_minimize.png",
+    "path": "textures2/ui/MenuBar/icon_minimize.png"
+  },
+  {
+    "name": "icon_more.png",
+    "path": "textures2/ui/MenuBar/icon_more.png"
+  },
+  {
+    "name": "icon_safety_off.png",
+    "path": "textures2/ui/MenuBar/icon_safety_off.png"
+  },
+  {
+    "name": "icon_safety_on.png",
+    "path": "textures2/ui/MenuBar/icon_safety_on.png"
+  },
+  {
+    "name": "icon_seated.png",
+    "path": "textures2/ui/MenuBar/icon_seated.png"
+  },
+  {
+    "name": "icon_standing.png",
+    "path": "textures2/ui/MenuBar/icon_standing.png"
+  },
+  {
+    "name": "icon__backpack.png",
+    "path": "textures2/ui/MenuBar/icon__backpack.png"
+  },
+  {
+    "name": "no connection.png",
+    "path": "textures2/ui/NetworkPause/no connection.png"
+  },
+  {
+    "name": "no connection@2x.png",
+    "path": "textures2/ui/NetworkPause/no connection@2x.png"
+  },
+  {
+    "name": "no connection@3x.png",
+    "path": "textures2/ui/NetworkPause/no connection@3x.png"
+  },
+  {
+    "name": "BackgroundRounded.png",
+    "path": "textures2/ui/PerformanceStats/BackgroundRounded.png"
+  },
+  {
+    "name": "OvalKey.png",
+    "path": "textures2/ui/PerformanceStats/OvalKey.png"
+  },
+  {
+    "name": "TargetFiller.png",
+    "path": "textures2/ui/PerformanceStats/TargetFiller.png"
+  },
+  {
+    "name": "TargetKey.png",
+    "path": "textures2/ui/PerformanceStats/TargetKey.png"
+  },
+  {
+    "name": "TargetLine.png",
+    "path": "textures2/ui/PerformanceStats/TargetLine.png"
+  },
+  {
+    "name": "LeftButton.png",
+    "path": "textures2/ui/PurchasePrompt/LeftButton.png"
+  },
+  {
+    "name": "LeftButton@2x.png",
+    "path": "textures2/ui/PurchasePrompt/LeftButton@2x.png"
+  },
+  {
+    "name": "LeftButtonDown.png",
+    "path": "textures2/ui/PurchasePrompt/LeftButtonDown.png"
+  },
+  {
+    "name": "LeftButtonDown@2x.png",
+    "path": "textures2/ui/PurchasePrompt/LeftButtonDown@2x.png"
+  },
+  {
+    "name": "LoadingBG.png",
+    "path": "textures2/ui/PurchasePrompt/LoadingBG.png"
+  },
+  {
+    "name": "LoadingBG@2x.png",
+    "path": "textures2/ui/PurchasePrompt/LoadingBG@2x.png"
+  },
+  {
+    "name": "Premium.png",
+    "path": "textures2/ui/PurchasePrompt/Premium.png"
+  },
+  {
+    "name": "PurchasePromptBG.png",
+    "path": "textures2/ui/PurchasePrompt/PurchasePromptBG.png"
+  },
+  {
+    "name": "PurchasePromptBG@2x.png",
+    "path": "textures2/ui/PurchasePrompt/PurchasePromptBG@2x.png"
+  },
+  {
+    "name": "RightButton.png",
+    "path": "textures2/ui/PurchasePrompt/RightButton.png"
+  },
+  {
+    "name": "RightButton@2x.png",
+    "path": "textures2/ui/PurchasePrompt/RightButton@2x.png"
+  },
+  {
+    "name": "RightButtonDown.png",
+    "path": "textures2/ui/PurchasePrompt/RightButtonDown.png"
+  },
+  {
+    "name": "RightButtonDown@2x.png",
+    "path": "textures2/ui/PurchasePrompt/RightButtonDown@2x.png"
+  },
+  {
+    "name": "SingleButton.png",
+    "path": "textures2/ui/PurchasePrompt/SingleButton.png"
+  },
+  {
+    "name": "SingleButton@2x.png",
+    "path": "textures2/ui/PurchasePrompt/SingleButton@2x.png"
+  },
+  {
+    "name": "SingleButtonDown.png",
+    "path": "textures2/ui/PurchasePrompt/SingleButtonDown.png"
+  },
+  {
+    "name": "SingleButtonDown@2x.png",
+    "path": "textures2/ui/PurchasePrompt/SingleButtonDown@2x.png"
+  },
+  {
+    "name": "Camera.png",
+    "path": "textures2/ui/ScreenshotHud/Camera.png"
+  },
+  {
+    "name": "Camera@2x.png",
+    "path": "textures2/ui/ScreenshotHud/Camera@2x.png"
+  },
+  {
+    "name": "Camera@3x.png",
+    "path": "textures2/ui/ScreenshotHud/Camera@3x.png"
+  },
+  {
+    "name": "Close.png",
+    "path": "textures2/ui/ScreenshotHud/Close.png"
+  },
+  {
+    "name": "Close@2x.png",
+    "path": "textures2/ui/ScreenshotHud/Close@2x.png"
+  },
+  {
+    "name": "Close@3x.png",
+    "path": "textures2/ui/ScreenshotHud/Close@3x.png"
+  },
+  {
+    "name": "RobloxLogo.png",
+    "path": "textures2/ui/ScreenshotHud/RobloxLogo.png"
+  },
+  {
+    "name": "RobloxLogo@2x.png",
+    "path": "textures2/ui/ScreenshotHud/RobloxLogo@2x.png"
+  },
+  {
+    "name": "RobloxLogo@3x.png",
+    "path": "textures2/ui/ScreenshotHud/RobloxLogo@3x.png"
+  },
+  {
+    "name": "scroll-bottom.png",
+    "path": "textures2/ui/Scroll/scroll-bottom.png"
+  },
+  {
+    "name": "scroll-bottom@2x.png",
+    "path": "textures2/ui/Scroll/scroll-bottom@2x.png"
+  },
+  {
+    "name": "scroll-middle.png",
+    "path": "textures2/ui/Scroll/scroll-middle.png"
+  },
+  {
+    "name": "scroll-middle@2x.png",
+    "path": "textures2/ui/Scroll/scroll-middle@2x.png"
+  },
+  {
+    "name": "scroll-top.png",
+    "path": "textures2/ui/Scroll/scroll-top.png"
+  },
+  {
+    "name": "scroll-top@2x.png",
+    "path": "textures2/ui/Scroll/scroll-top@2x.png"
+  },
+  {
+    "name": "chatOff.png",
+    "path": "textures2/ui/TopBar/chatOff.png"
+  },
+  {
+    "name": "chatOff@2x.png",
+    "path": "textures2/ui/TopBar/chatOff@2x.png"
+  },
+  {
+    "name": "chatOff@3x.png",
+    "path": "textures2/ui/TopBar/chatOff@3x.png"
+  },
+  {
+    "name": "chatOn.png",
+    "path": "textures2/ui/TopBar/chatOn.png"
+  },
+  {
+    "name": "chatOn@2x.png",
+    "path": "textures2/ui/TopBar/chatOn@2x.png"
+  },
+  {
+    "name": "chatOn@3x.png",
+    "path": "textures2/ui/TopBar/chatOn@3x.png"
+  },
+  {
+    "name": "close.png",
+    "path": "textures2/ui/TopBar/close.png"
+  },
+  {
+    "name": "close@2x.png",
+    "path": "textures2/ui/TopBar/close@2x.png"
+  },
+  {
+    "name": "close@3x.png",
+    "path": "textures2/ui/TopBar/close@3x.png"
+  },
+  {
+    "name": "coloredlogo.png",
+    "path": "textures2/ui/TopBar/coloredlogo.png"
+  },
+  {
+    "name": "coloredlogo@2x.png",
+    "path": "textures2/ui/TopBar/coloredlogo@2x.png"
+  },
+  {
+    "name": "coloredlogo@3x.png",
+    "path": "textures2/ui/TopBar/coloredlogo@3x.png"
+  },
+  {
+    "name": "dropshadow.png",
+    "path": "textures2/ui/TopBar/dropshadow.png"
+  },
+  {
+    "name": "dropshadow@2x.png",
+    "path": "textures2/ui/TopBar/dropshadow@2x.png"
+  },
+  {
+    "name": "emotesOff.png",
+    "path": "textures2/ui/TopBar/emotesOff.png"
+  },
+  {
+    "name": "emotesOff@2x.png",
+    "path": "textures2/ui/TopBar/emotesOff@2x.png"
+  },
+  {
+    "name": "emotesOff@3x.png",
+    "path": "textures2/ui/TopBar/emotesOff@3x.png"
+  },
+  {
+    "name": "emotesOn.png",
+    "path": "textures2/ui/TopBar/emotesOn.png"
+  },
+  {
+    "name": "emotesOn@2x.png",
+    "path": "textures2/ui/TopBar/emotesOn@2x.png"
+  },
+  {
+    "name": "emotesOn@3x.png",
+    "path": "textures2/ui/TopBar/emotesOn@3x.png"
+  },
+  {
+    "name": "HealthBar.png",
+    "path": "textures2/ui/TopBar/HealthBar.png"
+  },
+  {
+    "name": "HealthBarBase.png",
+    "path": "textures2/ui/TopBar/HealthBarBase.png"
+  },
+  {
+    "name": "HealthBarBaseTV.png",
+    "path": "textures2/ui/TopBar/HealthBarBaseTV.png"
+  },
+  {
+    "name": "HealthBarTV.png",
+    "path": "textures2/ui/TopBar/HealthBarTV.png"
+  },
+  {
+    "name": "HurtOverlayAsset.png",
+    "path": "textures2/ui/TopBar/HurtOverlayAsset.png"
+  },
+  {
+    "name": "iconBase.png",
+    "path": "textures2/ui/TopBar/iconBase.png"
+  },
+  {
+    "name": "iconBase@2x.png",
+    "path": "textures2/ui/TopBar/iconBase@2x.png"
+  },
+  {
+    "name": "iconBase@3x.png",
+    "path": "textures2/ui/TopBar/iconBase@3x.png"
+  },
+  {
+    "name": "inventoryOff.png",
+    "path": "textures2/ui/TopBar/inventoryOff.png"
+  },
+  {
+    "name": "inventoryOff@2x.png",
+    "path": "textures2/ui/TopBar/inventoryOff@2x.png"
+  },
+  {
+    "name": "inventoryOff@3x.png",
+    "path": "textures2/ui/TopBar/inventoryOff@3x.png"
+  },
+  {
+    "name": "inventoryOn.png",
+    "path": "textures2/ui/TopBar/inventoryOn.png"
+  },
+  {
+    "name": "inventoryOn@2x.png",
+    "path": "textures2/ui/TopBar/inventoryOn@2x.png"
+  },
+  {
+    "name": "inventoryOn@3x.png",
+    "path": "textures2/ui/TopBar/inventoryOn@3x.png"
+  },
+  {
+    "name": "leaderboardOff.png",
+    "path": "textures2/ui/TopBar/leaderboardOff.png"
+  },
+  {
+    "name": "leaderboardOff@2x.png",
+    "path": "textures2/ui/TopBar/leaderboardOff@2x.png"
+  },
+  {
+    "name": "leaderboardOff@3x.png",
+    "path": "textures2/ui/TopBar/leaderboardOff@3x.png"
+  },
+  {
+    "name": "leaderboardOn.png",
+    "path": "textures2/ui/TopBar/leaderboardOn.png"
+  },
+  {
+    "name": "leaderboardOn@2x.png",
+    "path": "textures2/ui/TopBar/leaderboardOn@2x.png"
+  },
+  {
+    "name": "leaderboardOn@3x.png",
+    "path": "textures2/ui/TopBar/leaderboardOn@3x.png"
+  },
+  {
+    "name": "moreOff.png",
+    "path": "textures2/ui/TopBar/moreOff.png"
+  },
+  {
+    "name": "moreOff@2x.png",
+    "path": "textures2/ui/TopBar/moreOff@2x.png"
+  },
+  {
+    "name": "moreOff@3x.png",
+    "path": "textures2/ui/TopBar/moreOff@3x.png"
+  },
+  {
+    "name": "moreOn.png",
+    "path": "textures2/ui/TopBar/moreOn.png"
+  },
+  {
+    "name": "moreOn@2x.png",
+    "path": "textures2/ui/TopBar/moreOn@2x.png"
+  },
+  {
+    "name": "moreOn@3x.png",
+    "path": "textures2/ui/TopBar/moreOn@3x.png"
+  },
+  {
+    "name": "Round.png",
+    "path": "textures2/ui/TopBar/Round.png"
+  },
+  {
+    "name": "WhiteOverlayAsset.png",
+    "path": "textures2/ui/TopBar/WhiteOverlayAsset.png"
+  },
+  {
+    "name": "bug.png",
+    "path": "textures2/ui/VideoServerScreen/bug.png"
+  },
+  {
+    "name": "Blank.png",
+    "path": "textures2/ui/VoiceChat/Blank.png"
+  },
+  {
+    "name": "Blank@2x.png",
+    "path": "textures2/ui/VoiceChat/Blank@2x.png"
+  },
+  {
+    "name": "Blank@3x.png",
+    "path": "textures2/ui/VoiceChat/Blank@3x.png"
+  },
+  {
+    "name": "Connecting.png",
+    "path": "textures2/ui/VoiceChat/Connecting.png"
+  },
+  {
+    "name": "Connecting@2x.png",
+    "path": "textures2/ui/VoiceChat/Connecting@2x.png"
+  },
+  {
+    "name": "Connecting@3x.png",
+    "path": "textures2/ui/VoiceChat/Connecting@3x.png"
+  },
+  {
+    "name": "Error.png",
+    "path": "textures2/ui/VoiceChat/Error.png"
+  },
+  {
+    "name": "Error@2x.png",
+    "path": "textures2/ui/VoiceChat/Error@2x.png"
+  },
+  {
+    "name": "Error@3x.png",
+    "path": "textures2/ui/VoiceChat/Error@3x.png"
+  },
+  {
+    "name": "Muted.png",
+    "path": "textures2/ui/VoiceChat/Muted.png"
+  },
+  {
+    "name": "Muted@2x.png",
+    "path": "textures2/ui/VoiceChat/Muted@2x.png"
+  },
+  {
+    "name": "Muted@3x.png",
+    "path": "textures2/ui/VoiceChat/Muted@3x.png"
+  },
+  {
+    "name": "Unmuted0.png",
+    "path": "textures2/ui/VoiceChat/Unmuted0.png"
+  },
+  {
+    "name": "Unmuted0@2x.png",
+    "path": "textures2/ui/VoiceChat/Unmuted0@2x.png"
+  },
+  {
+    "name": "Unmuted0@3x.png",
+    "path": "textures2/ui/VoiceChat/Unmuted0@3x.png"
+  },
+  {
+    "name": "Unmuted100.png",
+    "path": "textures2/ui/VoiceChat/Unmuted100.png"
+  },
+  {
+    "name": "Unmuted100@2x.png",
+    "path": "textures2/ui/VoiceChat/Unmuted100@2x.png"
+  },
+  {
+    "name": "Unmuted100@3x.png",
+    "path": "textures2/ui/VoiceChat/Unmuted100@3x.png"
+  },
+  {
+    "name": "Unmuted20.png",
+    "path": "textures2/ui/VoiceChat/Unmuted20.png"
+  },
+  {
+    "name": "Unmuted20@2x.png",
+    "path": "textures2/ui/VoiceChat/Unmuted20@2x.png"
+  },
+  {
+    "name": "Unmuted20@3x.png",
+    "path": "textures2/ui/VoiceChat/Unmuted20@3x.png"
+  },
+  {
+    "name": "Unmuted40.png",
+    "path": "textures2/ui/VoiceChat/Unmuted40.png"
+  },
+  {
+    "name": "Unmuted40@2x.png",
+    "path": "textures2/ui/VoiceChat/Unmuted40@2x.png"
+  },
+  {
+    "name": "Unmuted40@3x.png",
+    "path": "textures2/ui/VoiceChat/Unmuted40@3x.png"
+  },
+  {
+    "name": "Unmuted60.png",
+    "path": "textures2/ui/VoiceChat/Unmuted60.png"
+  },
+  {
+    "name": "Unmuted60@2x.png",
+    "path": "textures2/ui/VoiceChat/Unmuted60@2x.png"
+  },
+  {
+    "name": "Unmuted60@3x.png",
+    "path": "textures2/ui/VoiceChat/Unmuted60@3x.png"
+  },
+  {
+    "name": "Unmuted80.png",
+    "path": "textures2/ui/VoiceChat/Unmuted80.png"
+  },
+  {
+    "name": "Unmuted80@2x.png",
+    "path": "textures2/ui/VoiceChat/Unmuted80@2x.png"
+  },
+  {
+    "name": "Unmuted80@3x.png",
+    "path": "textures2/ui/VoiceChat/Unmuted80@3x.png"
+  },
+  {
+    "name": "Connecting.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Connecting.png"
+  },
+  {
+    "name": "Connecting@2x.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Connecting@2x.png"
+  },
+  {
+    "name": "Connecting@3x.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Connecting@3x.png"
+  },
+  {
+    "name": "Error.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Error.png"
+  },
+  {
+    "name": "Error@2x.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Error@2x.png"
+  },
+  {
+    "name": "Error@3x.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Error@3x.png"
+  },
+  {
+    "name": "Muted.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Muted.png"
+  },
+  {
+    "name": "Muted@2x.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Muted@2x.png"
+  },
+  {
+    "name": "Muted@3x.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Muted@3x.png"
+  },
+  {
+    "name": "Unmuted0.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Unmuted0.png"
+  },
+  {
+    "name": "Unmuted0@2x.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Unmuted0@2x.png"
+  },
+  {
+    "name": "Unmuted0@3x.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Unmuted0@3x.png"
+  },
+  {
+    "name": "Unmuted100.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Unmuted100.png"
+  },
+  {
+    "name": "Unmuted100@2x.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Unmuted100@2x.png"
+  },
+  {
+    "name": "Unmuted100@3x.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Unmuted100@3x.png"
+  },
+  {
+    "name": "Unmuted20.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Unmuted20.png"
+  },
+  {
+    "name": "Unmuted20@2x.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Unmuted20@2x.png"
+  },
+  {
+    "name": "Unmuted20@3x.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Unmuted20@3x.png"
+  },
+  {
+    "name": "Unmuted40.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Unmuted40.png"
+  },
+  {
+    "name": "Unmuted40@2x.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Unmuted40@2x.png"
+  },
+  {
+    "name": "Unmuted40@3x.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Unmuted40@3x.png"
+  },
+  {
+    "name": "Unmuted60.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Unmuted60.png"
+  },
+  {
+    "name": "Unmuted60@2x.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Unmuted60@2x.png"
+  },
+  {
+    "name": "Unmuted60@3x.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Unmuted60@3x.png"
+  },
+  {
+    "name": "Unmuted80.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Unmuted80.png"
+  },
+  {
+    "name": "Unmuted80@2x.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Unmuted80@2x.png"
+  },
+  {
+    "name": "Unmuted80@3x.png",
+    "path": "textures2/ui/VoiceChat/MicDark/Unmuted80@3x.png"
+  },
+  {
+    "name": "Connecting.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Connecting.png"
+  },
+  {
+    "name": "Connecting@2x.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Connecting@2x.png"
+  },
+  {
+    "name": "Connecting@3x.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Connecting@3x.png"
+  },
+  {
+    "name": "Error.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Error.png"
+  },
+  {
+    "name": "Error@2x.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Error@2x.png"
+  },
+  {
+    "name": "Error@3x.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Error@3x.png"
+  },
+  {
+    "name": "Muted.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Muted.png"
+  },
+  {
+    "name": "Muted@2x.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Muted@2x.png"
+  },
+  {
+    "name": "Muted@3x.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Muted@3x.png"
+  },
+  {
+    "name": "Unmuted0.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Unmuted0.png"
+  },
+  {
+    "name": "Unmuted0@2x.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Unmuted0@2x.png"
+  },
+  {
+    "name": "Unmuted0@3x.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Unmuted0@3x.png"
+  },
+  {
+    "name": "Unmuted100.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Unmuted100.png"
+  },
+  {
+    "name": "Unmuted100@2x.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Unmuted100@2x.png"
+  },
+  {
+    "name": "Unmuted100@3x.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Unmuted100@3x.png"
+  },
+  {
+    "name": "Unmuted20.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Unmuted20.png"
+  },
+  {
+    "name": "Unmuted20@2x.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Unmuted20@2x.png"
+  },
+  {
+    "name": "Unmuted20@3x.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Unmuted20@3x.png"
+  },
+  {
+    "name": "Unmuted40.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Unmuted40.png"
+  },
+  {
+    "name": "Unmuted40@2x.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Unmuted40@2x.png"
+  },
+  {
+    "name": "Unmuted40@3x.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Unmuted40@3x.png"
+  },
+  {
+    "name": "Unmuted60.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Unmuted60.png"
+  },
+  {
+    "name": "Unmuted60@2x.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Unmuted60@2x.png"
+  },
+  {
+    "name": "Unmuted60@3x.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Unmuted60@3x.png"
+  },
+  {
+    "name": "Unmuted80.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Unmuted80.png"
+  },
+  {
+    "name": "Unmuted80@2x.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Unmuted80@2x.png"
+  },
+  {
+    "name": "Unmuted80@3x.png",
+    "path": "textures2/ui/VoiceChat/MicLight/Unmuted80@3x.png"
+  },
+  {
+    "name": "Mute.png",
+    "path": "textures2/ui/VoiceChat/Misc/Mute.png"
+  },
+  {
+    "name": "Mute@2x.png",
+    "path": "textures2/ui/VoiceChat/Misc/Mute@2x.png"
+  },
+  {
+    "name": "Mute@3x.png",
+    "path": "textures2/ui/VoiceChat/Misc/Mute@3x.png"
+  },
+  {
+    "name": "MuteAll.png",
+    "path": "textures2/ui/VoiceChat/Misc/MuteAll.png"
+  },
+  {
+    "name": "MuteAll@2x.png",
+    "path": "textures2/ui/VoiceChat/Misc/MuteAll@2x.png"
+  },
+  {
+    "name": "MuteAll@3x.png",
+    "path": "textures2/ui/VoiceChat/Misc/MuteAll@3x.png"
+  },
+  {
+    "name": "MuteAllSpeaker.png",
+    "path": "textures2/ui/VoiceChat/Misc/MuteAllSpeaker.png"
+  },
+  {
+    "name": "MuteAllSpeaker@2x.png",
+    "path": "textures2/ui/VoiceChat/Misc/MuteAllSpeaker@2x.png"
+  },
+  {
+    "name": "MuteAllSpeaker@3x.png",
+    "path": "textures2/ui/VoiceChat/Misc/MuteAllSpeaker@3x.png"
+  },
+  {
+    "name": "Unmute.png",
+    "path": "textures2/ui/VoiceChat/Misc/Unmute.png"
+  },
+  {
+    "name": "Unmute@2x.png",
+    "path": "textures2/ui/VoiceChat/Misc/Unmute@2x.png"
+  },
+  {
+    "name": "Unmute@3x.png",
+    "path": "textures2/ui/VoiceChat/Misc/Unmute@3x.png"
+  },
+  {
+    "name": "UnmuteAll.png",
+    "path": "textures2/ui/VoiceChat/Misc/UnmuteAll.png"
+  },
+  {
+    "name": "UnmuteAll@2x.png",
+    "path": "textures2/ui/VoiceChat/Misc/UnmuteAll@2x.png"
+  },
+  {
+    "name": "UnmuteAll@3x.png",
+    "path": "textures2/ui/VoiceChat/Misc/UnmuteAll@3x.png"
+  },
+  {
+    "name": "Blank.png",
+    "path": "textures2/ui/VoiceChat/New/Blank.png"
+  },
+  {
+    "name": "Blank@2x.png",
+    "path": "textures2/ui/VoiceChat/New/Blank@2x.png"
+  },
+  {
+    "name": "Blank@3x.png",
+    "path": "textures2/ui/VoiceChat/New/Blank@3x.png"
+  },
+  {
+    "name": "Connecting.png",
+    "path": "textures2/ui/VoiceChat/New/Connecting.png"
+  },
+  {
+    "name": "Connecting@2x.png",
+    "path": "textures2/ui/VoiceChat/New/Connecting@2x.png"
+  },
+  {
+    "name": "Connecting@3x.png",
+    "path": "textures2/ui/VoiceChat/New/Connecting@3x.png"
+  },
+  {
+    "name": "Error.png",
+    "path": "textures2/ui/VoiceChat/New/Error.png"
+  },
+  {
+    "name": "Error@2x.png",
+    "path": "textures2/ui/VoiceChat/New/Error@2x.png"
+  },
+  {
+    "name": "Error@3x.png",
+    "path": "textures2/ui/VoiceChat/New/Error@3x.png"
+  },
+  {
+    "name": "Unmuted0.png",
+    "path": "textures2/ui/VoiceChat/New/Unmuted0.png"
+  },
+  {
+    "name": "Unmuted0@2x.png",
+    "path": "textures2/ui/VoiceChat/New/Unmuted0@2x.png"
+  },
+  {
+    "name": "Unmuted0@3x.png",
+    "path": "textures2/ui/VoiceChat/New/Unmuted0@3x.png"
+  },
+  {
+    "name": "Unmuted100.png",
+    "path": "textures2/ui/VoiceChat/New/Unmuted100.png"
+  },
+  {
+    "name": "Unmuted100@2x.png",
+    "path": "textures2/ui/VoiceChat/New/Unmuted100@2x.png"
+  },
+  {
+    "name": "Unmuted100@3x.png",
+    "path": "textures2/ui/VoiceChat/New/Unmuted100@3x.png"
+  },
+  {
+    "name": "Unmuted20.png",
+    "path": "textures2/ui/VoiceChat/New/Unmuted20.png"
+  },
+  {
+    "name": "Unmuted20@2x.png",
+    "path": "textures2/ui/VoiceChat/New/Unmuted20@2x.png"
+  },
+  {
+    "name": "Unmuted20@3x.png",
+    "path": "textures2/ui/VoiceChat/New/Unmuted20@3x.png"
+  },
+  {
+    "name": "Unmuted40.png",
+    "path": "textures2/ui/VoiceChat/New/Unmuted40.png"
+  },
+  {
+    "name": "Unmuted40@2x.png",
+    "path": "textures2/ui/VoiceChat/New/Unmuted40@2x.png"
+  },
+  {
+    "name": "Unmuted40@3x.png",
+    "path": "textures2/ui/VoiceChat/New/Unmuted40@3x.png"
+  },
+  {
+    "name": "Unmuted60.png",
+    "path": "textures2/ui/VoiceChat/New/Unmuted60.png"
+  },
+  {
+    "name": "Unmuted60@2x.png",
+    "path": "textures2/ui/VoiceChat/New/Unmuted60@2x.png"
+  },
+  {
+    "name": "Unmuted60@3x.png",
+    "path": "textures2/ui/VoiceChat/New/Unmuted60@3x.png"
+  },
+  {
+    "name": "Unmuted80.png",
+    "path": "textures2/ui/VoiceChat/New/Unmuted80.png"
+  },
+  {
+    "name": "Unmuted80@2x.png",
+    "path": "textures2/ui/VoiceChat/New/Unmuted80@2x.png"
+  },
+  {
+    "name": "Unmuted80@3x.png",
+    "path": "textures2/ui/VoiceChat/New/Unmuted80@3x.png"
+  },
+  {
+    "name": "Unmuted0.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerDark/Unmuted0.png"
+  },
+  {
+    "name": "Unmuted0@2x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerDark/Unmuted0@2x.png"
+  },
+  {
+    "name": "Unmuted0@3x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerDark/Unmuted0@3x.png"
+  },
+  {
+    "name": "Unmuted100.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerDark/Unmuted100.png"
+  },
+  {
+    "name": "Unmuted100@2x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerDark/Unmuted100@2x.png"
+  },
+  {
+    "name": "Unmuted100@3x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerDark/Unmuted100@3x.png"
+  },
+  {
+    "name": "Unmuted20.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerDark/Unmuted20.png"
+  },
+  {
+    "name": "Unmuted20@2x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerDark/Unmuted20@2x.png"
+  },
+  {
+    "name": "Unmuted20@3x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerDark/Unmuted20@3x.png"
+  },
+  {
+    "name": "Unmuted40.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerDark/Unmuted40.png"
+  },
+  {
+    "name": "Unmuted40@2x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerDark/Unmuted40@2x.png"
+  },
+  {
+    "name": "Unmuted40@3x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerDark/Unmuted40@3x.png"
+  },
+  {
+    "name": "Unmuted60.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerDark/Unmuted60.png"
+  },
+  {
+    "name": "Unmuted60@2x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerDark/Unmuted60@2x.png"
+  },
+  {
+    "name": "Unmuted60@3x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerDark/Unmuted60@3x.png"
+  },
+  {
+    "name": "Unmuted80.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerDark/Unmuted80.png"
+  },
+  {
+    "name": "Unmuted80@2x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerDark/Unmuted80@2x.png"
+  },
+  {
+    "name": "Unmuted80@3x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerDark/Unmuted80@3x.png"
+  },
+  {
+    "name": "Unmuted0.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerLight/Unmuted0.png"
+  },
+  {
+    "name": "Unmuted0@2x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerLight/Unmuted0@2x.png"
+  },
+  {
+    "name": "Unmuted0@3x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerLight/Unmuted0@3x.png"
+  },
+  {
+    "name": "Unmuted100.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerLight/Unmuted100.png"
+  },
+  {
+    "name": "Unmuted100@2x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerLight/Unmuted100@2x.png"
+  },
+  {
+    "name": "Unmuted100@3x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerLight/Unmuted100@3x.png"
+  },
+  {
+    "name": "Unmuted20.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerLight/Unmuted20.png"
+  },
+  {
+    "name": "Unmuted20@2x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerLight/Unmuted20@2x.png"
+  },
+  {
+    "name": "Unmuted20@3.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerLight/Unmuted20@3.png"
+  },
+  {
+    "name": "Unmuted40.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerLight/Unmuted40.png"
+  },
+  {
+    "name": "Unmuted40@2x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerLight/Unmuted40@2x.png"
+  },
+  {
+    "name": "Unmuted40@3x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerLight/Unmuted40@3x.png"
+  },
+  {
+    "name": "Unmuted60.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerLight/Unmuted60.png"
+  },
+  {
+    "name": "Unmuted60@2x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerLight/Unmuted60@2x.png"
+  },
+  {
+    "name": "Unmuted60@3x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerLight/Unmuted60@3x.png"
+  },
+  {
+    "name": "Unmuted80.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerLight/Unmuted80.png"
+  },
+  {
+    "name": "Unmuted80@2x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerLight/Unmuted80@2x.png"
+  },
+  {
+    "name": "Unmuted80@3x.png",
+    "path": "textures2/ui/VoiceChat/RedSpeakerLight/Unmuted80@3x.png"
+  },
+  {
+    "name": "Connecting.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Connecting.png"
+  },
+  {
+    "name": "Connecting@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Connecting@2x.png"
+  },
+  {
+    "name": "Connecting@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Connecting@3x.png"
+  },
+  {
+    "name": "Error.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Error.png"
+  },
+  {
+    "name": "Error@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Error@2x.png"
+  },
+  {
+    "name": "Error@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Error@3x.png"
+  },
+  {
+    "name": "Muted.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Muted.png"
+  },
+  {
+    "name": "Muted@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Muted@2x.png"
+  },
+  {
+    "name": "Muted@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Muted@3x.png"
+  },
+  {
+    "name": "Unmuted0.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Unmuted0.png"
+  },
+  {
+    "name": "Unmuted0@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Unmuted0@2x.png"
+  },
+  {
+    "name": "Unmuted0@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Unmuted0@3x.png"
+  },
+  {
+    "name": "Unmuted100.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Unmuted100.png"
+  },
+  {
+    "name": "Unmuted100@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Unmuted100@2x.png"
+  },
+  {
+    "name": "Unmuted100@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Unmuted100@3x.png"
+  },
+  {
+    "name": "Unmuted20.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Unmuted20.png"
+  },
+  {
+    "name": "Unmuted20@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Unmuted20@2x.png"
+  },
+  {
+    "name": "Unmuted20@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Unmuted20@3x.png"
+  },
+  {
+    "name": "Unmuted40.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Unmuted40.png"
+  },
+  {
+    "name": "Unmuted40@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Unmuted40@2x.png"
+  },
+  {
+    "name": "Unmuted40@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Unmuted40@3x.png"
+  },
+  {
+    "name": "Unmuted60.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Unmuted60.png"
+  },
+  {
+    "name": "Unmuted60@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Unmuted60@2x.png"
+  },
+  {
+    "name": "Unmuted60@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Unmuted60@3x.png"
+  },
+  {
+    "name": "Unmuted80.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Unmuted80.png"
+  },
+  {
+    "name": "Unmuted80@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Unmuted80@2x.png"
+  },
+  {
+    "name": "Unmuted80@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerDark/Unmuted80@3x.png"
+  },
+  {
+    "name": "Connecting.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Connecting.png"
+  },
+  {
+    "name": "Connecting@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Connecting@2x.png"
+  },
+  {
+    "name": "Connecting@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Connecting@3x.png"
+  },
+  {
+    "name": "Error.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Error.png"
+  },
+  {
+    "name": "Error@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Error@2x.png"
+  },
+  {
+    "name": "Error@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Error@3x.png"
+  },
+  {
+    "name": "Muted.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Muted.png"
+  },
+  {
+    "name": "Muted@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Muted@2x.png"
+  },
+  {
+    "name": "Muted@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Muted@3x.png"
+  },
+  {
+    "name": "Unmuted0.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Unmuted0.png"
+  },
+  {
+    "name": "Unmuted0@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Unmuted0@2x.png"
+  },
+  {
+    "name": "Unmuted0@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Unmuted0@3x.png"
+  },
+  {
+    "name": "Unmuted100.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Unmuted100.png"
+  },
+  {
+    "name": "Unmuted100@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Unmuted100@2x.png"
+  },
+  {
+    "name": "Unmuted100@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Unmuted100@3x.png"
+  },
+  {
+    "name": "Unmuted20.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Unmuted20.png"
+  },
+  {
+    "name": "Unmuted20@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Unmuted20@2x.png"
+  },
+  {
+    "name": "Unmuted20@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Unmuted20@3x.png"
+  },
+  {
+    "name": "Unmuted40.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Unmuted40.png"
+  },
+  {
+    "name": "Unmuted40@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Unmuted40@2x.png"
+  },
+  {
+    "name": "Unmuted40@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Unmuted40@3x.png"
+  },
+  {
+    "name": "Unmuted60.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Unmuted60.png"
+  },
+  {
+    "name": "Unmuted60@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Unmuted60@2x.png"
+  },
+  {
+    "name": "Unmuted60@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Unmuted60@3x.png"
+  },
+  {
+    "name": "Unmuted80.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Unmuted80.png"
+  },
+  {
+    "name": "Unmuted80@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Unmuted80@2x.png"
+  },
+  {
+    "name": "Unmuted80@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerLight/Unmuted80@3x.png"
+  },
+  {
+    "name": "Connecting.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Connecting.png"
+  },
+  {
+    "name": "Connecting@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Connecting@2x.png"
+  },
+  {
+    "name": "Connecting@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Connecting@3x.png"
+  },
+  {
+    "name": "Error.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Error.png"
+  },
+  {
+    "name": "Error@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Error@2x.png"
+  },
+  {
+    "name": "Error@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Error@3x.png"
+  },
+  {
+    "name": "Muted.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Muted.png"
+  },
+  {
+    "name": "Muted@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Muted@2x.png"
+  },
+  {
+    "name": "Muted@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Muted@3x.png"
+  },
+  {
+    "name": "Unmuted0.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Unmuted0.png"
+  },
+  {
+    "name": "Unmuted0@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Unmuted0@2x.png"
+  },
+  {
+    "name": "Unmuted0@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Unmuted0@3x.png"
+  },
+  {
+    "name": "Unmuted100.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Unmuted100.png"
+  },
+  {
+    "name": "Unmuted100@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Unmuted100@2x.png"
+  },
+  {
+    "name": "Unmuted100@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Unmuted100@3x.png"
+  },
+  {
+    "name": "Unmuted20.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Unmuted20.png"
+  },
+  {
+    "name": "Unmuted20@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Unmuted20@2x.png"
+  },
+  {
+    "name": "Unmuted20@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Unmuted20@3x.png"
+  },
+  {
+    "name": "Unmuted40.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Unmuted40.png"
+  },
+  {
+    "name": "Unmuted40@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Unmuted40@2x.png"
+  },
+  {
+    "name": "Unmuted40@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Unmuted40@3x.png"
+  },
+  {
+    "name": "Unmuted60.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Unmuted60.png"
+  },
+  {
+    "name": "Unmuted60@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Unmuted60@2x.png"
+  },
+  {
+    "name": "Unmuted60@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Unmuted60@3x.png"
+  },
+  {
+    "name": "Unmuted80.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Unmuted80.png"
+  },
+  {
+    "name": "Unmuted80@2x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Unmuted80@2x.png"
+  },
+  {
+    "name": "Unmuted80@3x.png",
+    "path": "textures2/ui/VoiceChat/SpeakerNew/Unmuted80@3x.png"
+  },
+  {
+    "name": "error.png",
+    "path": "textures2/VRStatus/error.png"
+  },
+  {
+    "name": "ok.png",
+    "path": "textures2/VRStatus/ok.png"
+  },
+  {
+    "name": "warning.png",
+    "path": "textures2/VRStatus/warning.png"
+  },
+  {
+    "name": "ArrowDown.png",
+    "path": "textures2/WindControl/ArrowDown.png"
+  },
+  {
+    "name": "ArrowUp.png",
+    "path": "textures2/WindControl/ArrowUp.png"
+  }
+]
