@@ -5,25 +5,52 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RbxTexture Library</title>
+
 <style>
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   background: #101411;
   color: #e8f0e9;
   font-family: Arial, sans-serif;
 }
+
 header {
   padding: 28px 18px;
   text-align: center;
   background: #18231c;
   border-bottom: 1px solid #293b2e;
 }
-h1 { margin: 0 0 8px; color: #72df91; }
-header p { color: #aab9ad; }
-main { max-width: 1100px; margin: auto; padding: 20px; }
+
+h1 {
+  margin: 0 0 8px;
+  color: #72df91;
+}
+
+header p {
+  color: #aab9ad;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Navigation */
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
 #search {
-  width: 100%;
+  flex: 1;
+  min-width: 0;
   padding: 15px;
   border: 1px solid #34483a;
   border-radius: 12px;
@@ -32,12 +59,42 @@ main { max-width: 1100px; margin: auto; padding: 20px; }
   font-size: 16px;
   outline: none;
 }
-#status { color: #aab9ad; margin: 16px 0; }
+
+.tab {
+  width: auto;
+  min-height: 48px;
+  padding: 10px 15px;
+  white-space: nowrap;
+  border: 1px solid #34483a;
+  border-radius: 10px;
+  background: #19221c;
+  color: #cbd8ce;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: #286d3e;
+  border-color: #398c53;
+  color: white;
+}
+
+button:active {
+  filter: brightness(1.2);
+}
+
+/* Gallery */
+
+#status {
+  color: #aab9ad;
+  margin: 16px 0;
+}
+
 #gallery {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
   gap: 14px;
 }
+
 .card {
   background: #1b251e;
   border: 1px solid #304235;
@@ -45,6 +102,7 @@ main { max-width: 1100px; margin: auto; padding: 20px; }
   padding: 10px;
   min-width: 0;
 }
+
 .preview {
   width: 100%;
   height: 125px;
@@ -52,12 +110,14 @@ main { max-width: 1100px; margin: auto; padding: 20px; }
   background: #111813;
   border-radius: 8px;
 }
+
 .name {
   font-size: 13px;
   overflow-wrap: anywhere;
   margin: 10px 0;
 }
-button {
+
+.copy-button {
   width: 100%;
   padding: 9px;
   border: 0;
@@ -66,25 +126,273 @@ button {
   color: white;
   cursor: pointer;
 }
-button:active { background: #398c53; }
+
 #more {
   display: block;
+  width: 100%;
   max-width: 220px;
   margin: 22px auto;
+  padding: 12px;
+  border: 0;
+  border-radius: 8px;
+  background: #286d3e;
+  color: white;
+  cursor: pointer;
+}
+
+/* Tutorial */
+
+#tutorial {
+  display: none;
+}
+
+.tutorial-section {
+  margin-top: 18px;
+  padding: 18px;
+  background: #1b251e;
+  border: 1px solid #304235;
+  border-radius: 12px;
+}
+
+.tutorial-section h2 {
+  color: #72df91;
+  font-size: 20px;
+  margin-top: 0;
+}
+
+.tutorial-section h3 {
+  color: #d9e9dc;
+  font-size: 16px;
+}
+
+.tutorial-section p,
+.tutorial-section li {
+  color: #bdcabe;
+  line-height: 1.6;
+}
+
+.tutorial-section code {
+  color: #9cebb0;
+  overflow-wrap: anywhere;
+}
+
+.code-container {
+  position: relative;
+  margin-top: 12px;
+}
+
+pre {
+  padding: 16px;
+  padding-top: 42px;
+  overflow-x: auto;
+  background: #101813;
+  border: 1px solid #34483a;
+  border-radius: 10px;
+  color: #d8e8db;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.copy-code {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: auto;
+  padding: 6px 10px;
+  border: 0;
+  border-radius: 6px;
+  background: #286d3e;
+  color: white;
+  cursor: pointer;
+}
+
+.note {
+  padding: 12px;
+  background: #17251b;
+  border-left: 3px solid #72df91;
+  border-radius: 6px;
+}
+
+/* Mobile */
+
+@media (max-width: 520px) {
+  .toolbar {
+    flex-wrap: wrap;
+  }
+
+  #search {
+    flex-basis: 100%;
+  }
+
+  .tab {
+    flex: 1;
+  }
+
+  main {
+    padding: 14px;
+  }
 }
 </style>
 </head>
+
 <body>
+
 <header>
   <h1>RbxTexture Library</h1>
   <p>Explore Roblox texture resources</p>
 </header>
 
 <main>
-  <input id="search" placeholder="Search textures..." autocomplete="off">
-  <p id="status">Loading texture catalog...</p>
-  <section id="gallery"></section>
-  <button id="more" hidden>Load more</button>
+
+  <div class="toolbar">
+    <input
+      id="search"
+      placeholder="Search textures..."
+      autocomplete="off"
+    >
+
+    <button class="tab" id="tutorialTab">
+      How to use it?
+    </button>
+  </div>
+
+  <!-- Gallery page -->
+
+  <section id="galleryPage">
+    <p id="status">Loading texture catalog...</p>
+
+    <section id="gallery"></section>
+
+    <button id="more" hidden>Load more</button>
+  </section>
+
+  <!-- Tutorial page -->
+
+  <section id="tutorial">
+
+    <div class="tutorial-section">
+      <h2>How to use Roblox textures</h2>
+
+      <p>
+        Roblox has built-in content that can be referenced using
+        the <code>rbxasset://</code> URI scheme.
+      </p>
+
+      <p>
+        A texture path follows this format:
+      </p>
+
+      <pre>rbxasset://textures/asset.png</pre>
+
+      <p>
+        The path after <code>textures/</code> must match the
+        texture's location in the Roblox content folder.
+      </p>
+    </div>
+
+    <div class="tutorial-section">
+      <h2>1. Display a texture in an ImageLabel</h2>
+
+      <p>
+        Insert an ImageLabel into a ScreenGui, then put a
+        LocalScript inside the ImageLabel.
+      </p>
+
+      <p>
+        This example uses ArrowCursor.png from this library.
+      </p>
+
+      <div class="code-container">
+        <button class="copy-code">Copy</button>
+        <pre><code>local imageLabel = script.Parent
+
+imageLabel.Image = "rbxasset://textures/ArrowCursor.png"
+imageLabel.BackgroundTransparency = 1</code></pre>
+      </div>
+    </div>
+
+    <div class="tutorial-section">
+      <h2>2. Change an ImageButton's image</h2>
+
+      <p>
+        Insert an ImageButton into a ScreenGui and put a
+        LocalScript inside it.
+      </p>
+
+      <p>
+        This example switches between two texture images
+        when the button is pressed.
+      </p>
+
+      <div class="code-container">
+        <button class="copy-code">Copy</button>
+        <pre><code>local button = script.Parent
+
+local LOCKED_IMAGE = "rbxasset://textures/LockCursor.png"
+local UNLOCKED_IMAGE = "rbxasset://textures/UnlockCursor.png"
+
+local locked = false
+
+local function update()
+    if locked then
+        button.Image = LOCKED_IMAGE
+    else
+        button.Image = UNLOCKED_IMAGE
+    end
+end
+
+button.Activated:Connect(function()
+    locked = not locked
+    update()
+end)
+
+update()</code></pre>
+      </div>
+
+      <p class="note">
+        This example only changes the displayed image.
+        It does not lock or unlock the player's cursor.
+      </p>
+    </div>
+
+    <div class="tutorial-section">
+      <h2>3. Using a texture from the library</h2>
+
+      <ol>
+        <li>Find the texture you want in the gallery.</li>
+        <li>Press its Copy Roblox Path button.</li>
+        <li>Copy the generated path.</li>
+        <li>Use that path in your Luau script.</li>
+      </ol>
+
+      <p>For example:</p>
+
+      <pre>rbxasset://textures/ArrowCursor.png</pre>
+    </div>
+
+    <div class="tutorial-section">
+      <h2>Important notes</h2>
+
+      <ul>
+        <li>
+          <code>rbxasset://</code> references content in the
+          Roblox application package.
+        </li>
+        <li>
+          The path must match the actual content folder structure.
+        </li>
+        <li>
+          These paths are not uploaded Roblox asset IDs.
+        </li>
+        <li>
+          A texture appearing in this library does not guarantee
+          that it will load in every Roblox experience or context.
+        </li>
+      </ul>
+    </div>
+
+  </section>
+
 </main>
 
 <script>
@@ -93,10 +401,49 @@ const search = document.getElementById("search");
 const status = document.getElementById("status");
 const more = document.getElementById("more");
 
+const galleryPage = document.getElementById("galleryPage");
+const tutorial = document.getElementById("tutorial");
+const tutorialTab = document.getElementById("tutorialTab");
+
 let textures = [];
 let filtered = [];
 let shown = 0;
+
 const PAGE_SIZE = 60;
+
+/* Page navigation */
+
+tutorialTab.addEventListener("click", () => {
+  const openingTutorial = tutorial.style.display !== "block";
+
+  if (openingTutorial) {
+    galleryPage.style.display = "none";
+    tutorial.style.display = "block";
+    search.style.display = "none";
+
+    tutorialTab.textContent = "Back to textures";
+    tutorialTab.classList.add("active");
+  } else {
+    galleryPage.style.display = "block";
+    tutorial.style.display = "none";
+    search.style.display = "block";
+
+    tutorialTab.textContent = "How to use it?";
+    tutorialTab.classList.remove("active");
+  }
+});
+
+/* Generate Roblox path */
+
+function getRobloxPath(item) {
+  const relativePath = item.path
+    .replace(/^textures2\//, "")
+    .replace(/^\/+/, "");
+
+  return "rbxasset://textures/" + relativePath;
+}
+
+/* Render gallery */
 
 function render() {
   gallery.replaceChildren();
@@ -111,7 +458,7 @@ function render() {
     img.className = "preview";
     img.loading = "lazy";
     img.alt = item.name;
-    img.src = new URL(item.path, location.href).href;
+    img.src = new URL(item.path, document.baseURI).href;
 
     img.onerror = () => {
       img.alt = "Image unavailable";
@@ -123,16 +470,22 @@ function render() {
     name.textContent = item.name;
 
     const button = document.createElement("button");
-    button.textContent = "Copy image URL";
+    button.className = "copy-button";
+    button.textContent = "Copy Roblox Path";
 
     button.onclick = async () => {
-      const url = new URL(item.path, location.href).href;
+      const robloxPath = getRobloxPath(item);
+
       try {
-        await navigator.clipboard.writeText(url);
+        await navigator.clipboard.writeText(robloxPath);
         button.textContent = "Copied!";
       } catch {
         button.textContent = "Copy unavailable";
       }
+
+      setTimeout(() => {
+        button.textContent = "Copy Roblox Path";
+      }, 1500);
     };
 
     card.append(img, name, button);
@@ -145,6 +498,8 @@ function render() {
   more.hidden = shown >= filtered.length;
 }
 
+/* Search */
+
 function filterTextures() {
   const query = search.value.toLowerCase().trim();
 
@@ -154,6 +509,7 @@ function filterTextures() {
   );
 
   shown = Math.min(PAGE_SIZE, filtered.length);
+
   render();
 }
 
@@ -164,9 +520,14 @@ more.onclick = () => {
 
 search.addEventListener("input", filterTextures);
 
+/* Load catalog */
+
 fetch("./catalog.json")
   .then(response => {
-    if (!response.ok) throw new Error("Catalog not found");
+    if (!response.ok) {
+      throw new Error("Catalog not found");
+    }
+
     return response.json();
   })
   .then(data => {
@@ -174,9 +535,30 @@ fetch("./catalog.json")
     filterTextures();
   })
   .catch(error => {
-    status.textContent = "Could not load catalog: " + error.message;
+    status.textContent =
+      "Could not load catalog: " + error.message;
   });
+
+/* Copy tutorial code */
+
+document.querySelectorAll(".copy-code").forEach(button => {
+  button.addEventListener("click", async () => {
+    const code = button.parentElement.querySelector("code").textContent;
+
+    try {
+      await navigator.clipboard.writeText(code);
+      button.textContent = "Copied!";
+    } catch {
+      button.textContent = "Copy failed";
+    }
+
+    setTimeout(() => {
+      button.textContent = "Copy";
+    }, 1500);
+  });
+});
 </script>
+
 </body>
 </html>
 
