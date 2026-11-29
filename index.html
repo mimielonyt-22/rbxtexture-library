@@ -422,23 +422,55 @@ pre {
     </div>
 
     <div class="tutorial-section">
-      <h2>1. Display a texture in an ImageLabel</h2>
+  <h2>1. Display a texture in an <code>ImageLabel</code> or <code>ImageButton</code></h2>
 
-      <p>
-        Insert an ImageLabel into a ScreenGui, then put a
-        LocalScript inside the ImageLabel.
-      </p>
+  <p>
+    You can display Roblox built-in textures in your
+    GUI using an ImageLabel or ImageButton.
+  </p>
 
-      <p>This example uses ArrowCursor.png from this library.</p>
+  <p>
+    Use <code>ImageLabel</code> if you just want to
+    display an image, such as an icon or decoration.
+  </p>
 
-      <div class="code-container">
-        <button class="copy-code">Copy</button>
-        <pre><code>local imageLabel = script.Parent
+  <p>
+    Use <code>ImageButton</code> if you want an image
+    that players can click or tap, such as a settings
+    button or menu button.
+  </p>
 
-imageLabel.Image = "rbxasset://textures/ArrowCursor.png"
-imageLabel.BackgroundTransparency = 1</code></pre>
-      </div>
-    </div>
+  <ol>
+    <li>
+      Open Roblox Studio and insert a
+      <code>ScreenGui</code> into StarterGui.
+    </li>
+    <li>
+      Click the plus (+) button beside the ScreenGui.
+    </li>
+    <li>
+      Search for <code>ImageLabel</code> or
+      <code>ImageButton</code> and insert it.
+    </li>
+    <li>
+      Select the object and find its
+      <code>Image</code> property.
+    </li>
+    <li>
+      Copy a texture path from RBXTexture-Library
+      and paste it into the Image property.
+    </li>
+  </ol>
+
+  <p>
+    Example texture:
+    <code>rbxasset://textures/advancedMove.png</code>
+  </p>
+
+  <p>
+    The texture will appear in your GUI.
+  </p>
+</div>
 
     <div class="tutorial-section">
       <h2>2. Change an ImageButton's image</h2>
